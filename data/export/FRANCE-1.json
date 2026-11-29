@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-28T18:48:07.583Z",
+ "updated": "2026-11-29T01:01:31.617Z",
  "standings": [
   {
    "position": 1,
@@ -591,15 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T19:45:00.000Z",
-   "home": "Brest",
-   "away": "Paris FC",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-28",
    "kickoff_utc": "2026-11-28T16:15:00.000Z",

@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-28T18:48:13.498Z",
+ "updated": "2026-11-29T01:01:37.878Z",
  "standings": [
   {
    "position": 1,
@@ -626,15 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T20:00:00.000Z",
-   "home": "Levante",
-   "away": "Santander",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-11-28",
    "kickoff_utc": "2026-11-28T13:00:00.000Z",
    "home": "Betis",
@@ -891,6 +882,15 @@
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
    "home": "Betis",
    "away": "Santander",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Real Madrid",
+   "away": "Osasuna",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

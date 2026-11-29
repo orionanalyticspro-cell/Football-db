@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-28T18:48:11.228Z",
+ "updated": "2026-11-29T01:01:35.485Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T17:00:00.000Z",
-   "home": "Rakow",
-   "away": "Piast Gliwice",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T19:30:00.000Z",
-   "home": "Gornik Zabrze",
-   "away": "Wisla Plock",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-28",
    "kickoff_utc": "2026-11-28T13:45:00.000Z",

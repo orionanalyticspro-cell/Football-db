@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-28T18:48:11.794Z",
+ "updated": "2026-11-29T01:01:36.092Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T15:30:00.000Z",
-   "home": "U. Cluj",
-   "away": "Sepsi Sf. Gheorghe",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T18:30:00.000Z",
-   "home": "Petrolul",
-   "away": "FC Arges",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-28",
    "kickoff_utc": "2026-11-28T12:30:00.000Z",

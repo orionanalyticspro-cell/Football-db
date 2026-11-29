@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-28T18:48:09.263Z",
+ "updated": "2026-11-29T01:01:33.385Z",
  "standings": [
   {
    "position": 1,
@@ -626,15 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T19:45:00.000Z",
-   "home": "Venezia",
-   "away": "Bologna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-11-28",
    "kickoff_utc": "2026-11-28T14:00:00.000Z",
    "home": "Frosinone",
@@ -891,6 +882,15 @@
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
    "home": "Napoli",
    "away": "Milan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Cagliari",
+   "away": "Venezia",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
