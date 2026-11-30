@@ -7,19 +7,19 @@
   "level": 5
  },
  "season": "2026/2027",
- "updated": "2026-11-30T07:32:22.329Z",
+ "updated": "2026-11-30T13:12:54.566Z",
  "standings": [
   {
    "position": 1,
    "team": "Boreham Wood",
-   "played": 19,
-   "won": 16,
+   "played": 20,
+   "won": 17,
    "drawn": 3,
    "lost": 0,
-   "goals_for": 53,
-   "goals_against": 22,
-   "goal_diff": 31,
-   "points": 51,
+   "goals_for": 56,
+   "goals_against": 23,
+   "goal_diff": 33,
+   "points": 54,
    "flag": null
   },
   {
@@ -37,6 +37,19 @@
   },
   {
    "position": 3,
+   "team": "Southend",
+   "played": 20,
+   "won": 11,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 46,
+   "goals_against": 32,
+   "goal_diff": 14,
+   "points": 38,
+   "flag": null
+  },
+  {
+   "position": 4,
    "team": "Yeovil",
    "played": 19,
    "won": 10,
@@ -49,194 +62,181 @@
    "flag": null
   },
   {
-   "position": 4,
-   "team": "Southend",
-   "played": 19,
+   "position": 5,
+   "team": "Carlisle",
+   "played": 20,
    "won": 10,
    "drawn": 5,
-   "lost": 4,
-   "goals_for": 44,
-   "goals_against": 31,
-   "goal_diff": 13,
+   "lost": 5,
+   "goals_for": 40,
+   "goals_against": 25,
+   "goal_diff": 15,
    "points": 35,
    "flag": null
   },
   {
-   "position": 5,
-   "team": "Fylde",
+   "position": 6,
+   "team": "Barrow",
    "played": 19,
    "won": 10,
-   "drawn": 3,
-   "lost": 6,
-   "goals_for": 34,
-   "goals_against": 29,
-   "goal_diff": 5,
-   "points": 33,
-   "flag": null
-  },
-  {
-   "position": 6,
-   "team": "Carlisle",
-   "played": 19,
-   "won": 9,
-   "drawn": 5,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 37,
-   "goals_against": 25,
-   "goal_diff": 12,
-   "points": 32,
+   "goals_for": 32,
+   "goals_against": 22,
+   "goal_diff": 10,
+   "points": 34,
    "flag": null
   },
   {
    "position": 7,
    "team": "Worthing",
-   "played": 19,
+   "played": 20,
    "won": 9,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 5,
-   "goals_for": 38,
-   "goals_against": 31,
+   "goals_for": 40,
+   "goals_against": 33,
    "goal_diff": 7,
-   "points": 32,
+   "points": 33,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Halifax",
-   "played": 19,
-   "won": 9,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 36,
-   "goals_against": 21,
-   "goal_diff": 15,
-   "points": 31,
+   "team": "Fylde",
+   "played": 20,
+   "won": 10,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 34,
+   "goals_against": 30,
+   "goal_diff": 4,
+   "points": 33,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Barrow",
-   "played": 18,
-   "won": 9,
-   "drawn": 4,
-   "lost": 5,
+   "team": "Altrincham",
+   "played": 20,
+   "won": 10,
+   "drawn": 2,
+   "lost": 8,
    "goals_for": 30,
-   "goals_against": 21,
-   "goal_diff": 9,
-   "points": 31,
+   "goals_against": 32,
+   "goal_diff": -2,
+   "points": 32,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Altrincham",
-   "played": 19,
-   "won": 10,
-   "drawn": 1,
-   "lost": 8,
-   "goals_for": 28,
-   "goals_against": 30,
-   "goal_diff": -2,
+   "team": "Halifax",
+   "played": 20,
+   "won": 9,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 37,
+   "goals_against": 24,
+   "goal_diff": 13,
    "points": 31,
    "flag": null
   },
   {
    "position": 11,
    "team": "Sutton",
-   "played": 19,
+   "played": 20,
    "won": 8,
    "drawn": 4,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 21,
-   "goals_against": 23,
-   "goal_diff": -2,
+   "goals_against": 26,
+   "goal_diff": -5,
    "points": 28,
    "flag": null
   },
   {
    "position": 12,
    "team": "Hornchurch",
-   "played": 19,
-   "won": 8,
+   "played": 20,
+   "won": 9,
    "drawn": 1,
    "lost": 10,
-   "goals_for": 20,
+   "goals_for": 21,
    "goals_against": 31,
-   "goal_diff": -11,
-   "points": 25,
+   "goal_diff": -10,
+   "points": 28,
    "flag": null
   },
   {
    "position": 13,
    "team": "Aldershot",
-   "played": 19,
-   "won": 7,
+   "played": 20,
+   "won": 8,
    "drawn": 3,
    "lost": 9,
-   "goals_for": 23,
+   "goals_for": 24,
    "goals_against": 25,
-   "goal_diff": -2,
-   "points": 24,
+   "goal_diff": -1,
+   "points": 27,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Woking",
-   "played": 18,
-   "won": 7,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 29,
-   "goals_against": 32,
-   "goal_diff": -3,
-   "points": 24,
+   "team": "Kidderminster",
+   "played": 20,
+   "won": 6,
+   "drawn": 8,
+   "lost": 6,
+   "goals_for": 23,
+   "goals_against": 22,
+   "goal_diff": 1,
+   "points": 26,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Kidderminster",
-   "played": 19,
-   "won": 5,
-   "drawn": 8,
-   "lost": 6,
-   "goals_for": 21,
-   "goals_against": 22,
-   "goal_diff": -1,
-   "points": 23,
+   "team": "Eastleigh",
+   "played": 20,
+   "won": 7,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 27,
+   "goals_against": 32,
+   "goal_diff": -5,
+   "points": 25,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Wealdstone",
+   "team": "Woking",
    "played": 19,
-   "won": 6,
-   "drawn": 4,
+   "won": 7,
+   "drawn": 3,
    "lost": 9,
-   "goals_for": 28,
-   "goals_against": 33,
-   "goal_diff": -5,
-   "points": 22,
+   "goals_for": 30,
+   "goals_against": 34,
+   "goal_diff": -4,
+   "points": 24,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Hartlepool",
-   "played": 19,
-   "won": 7,
-   "drawn": 1,
-   "lost": 11,
-   "goals_for": 23,
-   "goals_against": 29,
-   "goal_diff": -6,
+   "team": "Forest Green",
+   "played": 17,
+   "won": 6,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 28,
+   "goals_against": 30,
+   "goal_diff": -2,
    "points": 22,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Eastleigh",
-   "played": 19,
-   "won": 6,
-   "drawn": 4,
-   "lost": 9,
+   "team": "Hartlepool",
+   "played": 20,
+   "won": 7,
+   "drawn": 1,
+   "lost": 12,
    "goals_for": 24,
    "goals_against": 31,
    "goal_diff": -7,
@@ -245,79 +245,79 @@
   },
   {
    "position": 19,
-   "team": "Tamworth",
-   "played": 18,
+   "team": "Wealdstone",
+   "played": 20,
    "won": 6,
-   "drawn": 2,
+   "drawn": 4,
    "lost": 10,
    "goals_for": 29,
-   "goals_against": 38,
-   "goal_diff": -9,
-   "points": 20,
+   "goals_against": 37,
+   "goal_diff": -8,
+   "points": 22,
    "flag": null
   },
   {
    "position": 20,
-   "team": "Forest Green",
-   "played": 16,
-   "won": 5,
-   "drawn": 4,
-   "lost": 7,
-   "goals_for": 25,
-   "goals_against": 29,
-   "goal_diff": -4,
-   "points": 19,
+   "team": "Tamworth",
+   "played": 19,
+   "won": 6,
+   "drawn": 2,
+   "lost": 11,
+   "goals_for": 30,
+   "goals_against": 41,
+   "goal_diff": -11,
+   "points": 20,
    "flag": null
   },
   {
    "position": 21,
    "team": "Solihull",
-   "played": 19,
+   "played": 20,
    "won": 6,
    "drawn": 1,
-   "lost": 12,
+   "lost": 13,
    "goals_for": 23,
-   "goals_against": 43,
-   "goal_diff": -20,
+   "goals_against": 44,
+   "goal_diff": -21,
    "points": 19,
    "flag": null
   },
   {
    "position": 22,
    "team": "Boston Utd",
-   "played": 19,
+   "played": 20,
    "won": 5,
    "drawn": 3,
-   "lost": 11,
+   "lost": 12,
    "goals_for": 21,
-   "goals_against": 33,
-   "goal_diff": -12,
+   "goals_against": 35,
+   "goal_diff": -14,
    "points": 18,
    "flag": null
   },
   {
    "position": 23,
    "team": "Scunthorpe",
-   "played": 18,
-   "won": 3,
+   "played": 19,
+   "won": 4,
    "drawn": 2,
    "lost": 13,
-   "goals_for": 21,
-   "goals_against": 35,
-   "goal_diff": -14,
-   "points": 11,
+   "goals_for": 25,
+   "goals_against": 36,
+   "goal_diff": -11,
+   "points": 14,
    "flag": null
   },
   {
    "position": 24,
    "team": "Gateshead",
-   "played": 18,
+   "played": 19,
    "won": 2,
    "drawn": 1,
-   "lost": 15,
-   "goals_for": 12,
-   "goals_against": 40,
-   "goal_diff": -28,
+   "lost": 16,
+   "goals_for": 13,
+   "goals_against": 43,
+   "goal_diff": -30,
    "points": 7,
    "flag": null
   }
@@ -325,11 +325,11 @@
  "form": [
   {
    "team": "Barrow",
-   "last5": "WLWDW"
+   "last5": "WWLWD"
   },
   {
    "team": "Carlisle",
-   "last5": "LWWWW"
+   "last5": "WLWWW"
   },
   {
    "team": "Harrogate",
@@ -337,59 +337,59 @@
   },
   {
    "team": "Aldershot",
-   "last5": "LWLWL"
-  },
-  {
-   "team": "Forest Green",
-   "last5": "LLDWL"
-  },
-  {
-   "team": "Altrincham",
-   "last5": "WLLLD"
-  },
-  {
-   "team": "Woking",
    "last5": "WLWLW"
   },
   {
+   "team": "Forest Green",
+   "last5": "WLLDW"
+  },
+  {
+   "team": "Altrincham",
+   "last5": "DWLLL"
+  },
+  {
+   "team": "Woking",
+   "last5": "LWLWL"
+  },
+  {
    "team": "Boston Utd",
-   "last5": "LLLWW"
+   "last5": "LLLLW"
   },
   {
    "team": "Wealdstone",
-   "last5": "LWDWL"
+   "last5": "LLWDW"
   },
   {
    "team": "Fylde",
-   "last5": "LDWWW"
+   "last5": "LLDWW"
   },
   {
    "team": "Solihull",
-   "last5": "LWWWW"
+   "last5": "LLWWW"
   },
   {
    "team": "Gateshead",
-   "last5": "WLLLL"
+   "last5": "LWLLL"
   },
   {
    "team": "Halifax",
-   "last5": "WWDWL"
+   "last5": "LWWDW"
   },
   {
    "team": "Eastleigh",
-   "last5": "LWLDL"
-  },
-  {
-   "team": "Southend",
    "last5": "WLWLD"
   },
   {
+   "team": "Southend",
+   "last5": "WWLWL"
+  },
+  {
    "team": "Tamworth",
-   "last5": "WLLLW"
+   "last5": "LWLLL"
   },
   {
    "team": "Sutton",
-   "last5": "DWLWW"
+   "last5": "LDWLW"
   },
   {
    "team": "Yeovil",
@@ -397,30 +397,129 @@
   },
   {
    "team": "Hartlepool",
-   "last5": "WWDLL"
+   "last5": "LWWDL"
   },
   {
    "team": "Boreham Wood",
-   "last5": "WWDWW"
+   "last5": "WWWDW"
   },
   {
    "team": "Scunthorpe",
-   "last5": "LLDLL"
+   "last5": "WLLDL"
   },
   {
    "team": "Worthing",
-   "last5": "LWDLD"
+   "last5": "DLWDL"
   },
   {
    "team": "Hornchurch",
-   "last5": "DLWLL"
+   "last5": "WDLWL"
   },
   {
    "team": "Kidderminster",
-   "last5": "LDDLD"
+   "last5": "WLDDL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T17:30:00.000Z",
+   "home": "Hartlepool",
+   "away": "Southend",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Carlisle",
+   "away": "Sutton",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Forest Green",
+   "away": "Tamworth",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Altrincham",
+   "away": "Worthing",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Boston Utd",
+   "away": "Kidderminster",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Eastleigh",
+   "away": "Halifax",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Boreham Wood",
+   "away": "Gateshead",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Hornchurch",
+   "away": "Solihull",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T12:30:00.000Z",
+   "home": "Woking",
+   "away": "Barrow",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T12:30:00.000Z",
+   "home": "Fylde",
+   "away": "Aldershot",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-27",
+   "kickoff_utc": "2026-11-27T19:45:00.000Z",
+   "home": "Scunthorpe",
+   "away": "Wealdstone",
+   "home_goals": 4,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-11-25",
    "kickoff_utc": "2026-11-25T19:45:00.000Z",
@@ -590,105 +689,6 @@
    "away": "Boston Utd",
    "home_goals": 1,
    "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Worthing",
-   "away": "Harrogate",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Kidderminster",
-   "away": "Fylde",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T12:30:00.000Z",
-   "home": "Solihull",
-   "away": "Altrincham",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T12:30:00.000Z",
-   "home": "Tamworth",
-   "away": "Eastleigh",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-20",
-   "kickoff_utc": "2026-11-20T19:45:00.000Z",
-   "home": "Southend",
-   "away": "Boreham Wood",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Carlisle",
-   "away": "Boston Utd",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Harrogate",
-   "away": "Altrincham",
-   "home_goals": 4,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Gateshead",
-   "away": "Barrow",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Eastleigh",
-   "away": "Fylde",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Southend",
-   "away": "Aldershot",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:00:00.000Z",
-   "home": "Sutton",
-   "away": "Solihull",
-   "home_goals": 0,
-   "away_goals": 2,
    "status": "finished"
   }
  ],

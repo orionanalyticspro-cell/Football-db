@@ -7,318 +7,399 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-30T07:32:22.968Z",
+ "updated": "2026-11-30T13:12:55.744Z",
  "standings": [
   {
    "position": 1,
    "team": "Borussia Dortmund",
-   "played": 10,
+   "played": 11,
    "won": 7,
    "drawn": 3,
-   "lost": 0,
-   "goals_for": 17,
-   "goals_against": 7,
-   "goal_diff": 10,
+   "lost": 1,
+   "goals_for": 18,
+   "goals_against": 9,
+   "goal_diff": 9,
    "points": 24,
    "flag": null
   },
   {
    "position": 2,
    "team": "Bayern Munich",
-   "played": 10,
+   "played": 11,
    "won": 6,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 0,
    "goals_for": 30,
    "goals_against": 10,
    "goal_diff": 20,
-   "points": 22,
+   "points": 23,
    "flag": null
   },
   {
    "position": 3,
    "team": "Freiburg",
-   "played": 10,
+   "played": 11,
    "won": 7,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 2,
-   "goals_for": 21,
-   "goals_against": 10,
+   "goals_for": 23,
+   "goals_against": 12,
    "goal_diff": 11,
-   "points": 22,
+   "points": 23,
    "flag": null
   },
   {
    "position": 4,
    "team": "RB Leipzig",
-   "played": 10,
+   "played": 11,
    "won": 7,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 3,
-   "goals_for": 32,
-   "goals_against": 14,
+   "goals_for": 34,
+   "goals_against": 16,
    "goal_diff": 18,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 5,
    "team": "Bayer Leverkusen",
-   "played": 10,
-   "won": 6,
+   "played": 11,
+   "won": 7,
    "drawn": 1,
    "lost": 3,
-   "goals_for": 24,
-   "goals_against": 17,
-   "goal_diff": 7,
-   "points": 19,
+   "goals_for": 26,
+   "goals_against": 18,
+   "goal_diff": 8,
+   "points": 22,
    "flag": null
   },
   {
    "position": 6,
    "team": "Werder Bremen",
-   "played": 10,
+   "played": 11,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 2,
-   "goals_for": 21,
-   "goals_against": 15,
+   "goals_for": 24,
+   "goals_against": 18,
    "goal_diff": 6,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 7,
    "team": "Eintracht Frankfurt",
-   "played": 10,
+   "played": 11,
    "won": 4,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
-   "goals_for": 16,
-   "goals_against": 20,
+   "goals_for": 18,
+   "goals_against": 22,
    "goal_diff": -4,
-   "points": 15,
+   "points": 16,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Stuttgart",
-   "played": 10,
+   "team": "Augsburg",
+   "played": 11,
    "won": 4,
-   "drawn": 1,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 27,
+   "goals_against": 21,
+   "goal_diff": 6,
+   "points": 15,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Stuttgart",
+   "played": 11,
+   "won": 4,
+   "drawn": 2,
    "lost": 5,
-   "goals_for": 15,
+   "goals_for": 17,
+   "goals_against": 17,
+   "goal_diff": 0,
+   "points": 14,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "1. FC Köln",
+   "played": 11,
+   "won": 3,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 16,
    "goals_against": 15,
+   "goal_diff": 1,
+   "points": 13,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Paderborn",
+   "played": 11,
+   "won": 3,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 16,
+   "goals_against": 16,
    "goal_diff": 0,
    "points": 13,
    "flag": null
   },
   {
-   "position": 9,
-   "team": "Elversberg",
-   "played": 10,
+   "position": 12,
+   "team": "Mainz",
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goals_for": 17,
-   "goals_against": 19,
+   "lost": 6,
+   "goals_for": 21,
+   "goals_against": 23,
    "goal_diff": -2,
    "points": 13,
    "flag": null
   },
   {
-   "position": 10,
-   "team": "Augsburg",
-   "played": 10,
-   "won": 3,
-   "drawn": 3,
-   "lost": 4,
-   "goals_for": 23,
-   "goals_against": 21,
-   "goal_diff": 2,
-   "points": 12,
-   "flag": null
-  },
-  {
-   "position": 11,
-   "team": "Hoffenheim",
-   "played": 10,
-   "won": 4,
-   "drawn": 0,
-   "lost": 6,
-   "goals_for": 16,
-   "goals_against": 18,
-   "goal_diff": -2,
-   "points": 12,
-   "flag": null
-  },
-  {
-   "position": 12,
-   "team": "Hamburg",
-   "played": 10,
-   "won": 4,
-   "drawn": 0,
-   "lost": 6,
-   "goals_for": 10,
-   "goals_against": 24,
-   "goal_diff": -14,
-   "points": 12,
-   "flag": null
-  },
-  {
    "position": 13,
-   "team": "Mainz",
-   "played": 10,
-   "won": 3,
+   "team": "Elversberg",
+   "played": 11,
+   "won": 4,
    "drawn": 1,
    "lost": 6,
-   "goals_for": 19,
-   "goals_against": 22,
-   "goal_diff": -3,
-   "points": 10,
+   "goals_for": 17,
+   "goals_against": 24,
+   "goal_diff": -7,
+   "points": 13,
    "flag": null
   },
   {
    "position": 14,
-   "team": "1. FC Köln",
-   "played": 10,
-   "won": 2,
-   "drawn": 4,
-   "lost": 4,
-   "goals_for": 11,
-   "goals_against": 15,
-   "goal_diff": -4,
-   "points": 10,
+   "team": "Hamburg",
+   "played": 11,
+   "won": 4,
+   "drawn": 1,
+   "lost": 6,
+   "goals_for": 10,
+   "goals_against": 24,
+   "goal_diff": -14,
+   "points": 13,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Paderborn",
-   "played": 10,
-   "won": 2,
-   "drawn": 4,
-   "lost": 4,
-   "goals_for": 8,
-   "goals_against": 15,
-   "goal_diff": -7,
-   "points": 10,
+   "team": "Hoffenheim",
+   "played": 11,
+   "won": 4,
+   "drawn": 0,
+   "lost": 7,
+   "goals_for": 16,
+   "goals_against": 22,
+   "goal_diff": -6,
+   "points": 12,
    "flag": null
   },
   {
    "position": 16,
    "team": "Schalke 04",
-   "played": 10,
+   "played": 11,
    "won": 1,
    "drawn": 4,
-   "lost": 5,
-   "goals_for": 5,
-   "goals_against": 11,
-   "goal_diff": -6,
+   "lost": 6,
+   "goals_for": 6,
+   "goals_against": 19,
+   "goal_diff": -13,
    "points": 7,
    "flag": null
   },
   {
    "position": 17,
    "team": "Union Berlin",
-   "played": 10,
+   "played": 11,
    "won": 1,
    "drawn": 4,
-   "lost": 5,
-   "goals_for": 8,
-   "goals_against": 26,
-   "goal_diff": -18,
+   "lost": 6,
+   "goals_for": 9,
+   "goals_against": 28,
+   "goal_diff": -19,
    "points": 7,
    "flag": null
   },
   {
    "position": 18,
    "team": "Borussia Mönchengladbach",
-   "played": 10,
+   "played": 11,
    "won": 1,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 8,
-   "goals_for": 12,
-   "goals_against": 26,
+   "goals_for": 15,
+   "goals_against": 29,
    "goal_diff": -14,
-   "points": 4,
+   "points": 5,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Borussia Dortmund",
-   "last5": "WWDWD"
+   "last5": "LWWDW"
   },
   {
    "team": "Borussia Mönchengladbach",
-   "last5": "LLDWL"
+   "last5": "DLLDW"
   },
   {
    "team": "Eintracht Frankfurt",
-   "last5": "WDWLW"
+   "last5": "DWDWL"
   },
   {
    "team": "1. FC Köln",
-   "last5": "DLDDL"
+   "last5": "WDLDD"
   },
   {
    "team": "Bayer Leverkusen",
-   "last5": "WWLLW"
-  },
-  {
-   "team": "Bayern Munich",
-   "last5": "DWDWW"
-  },
-  {
-   "team": "Augsburg",
-   "last5": "WLLDL"
-  },
-  {
-   "team": "Werder Bremen",
-   "last5": "WLWWD"
-  },
-  {
-   "team": "Freiburg",
    "last5": "WWWLL"
   },
   {
+   "team": "Bayern Munich",
+   "last5": "DDWDW"
+  },
+  {
+   "team": "Augsburg",
+   "last5": "WWLLD"
+  },
+  {
+   "team": "Werder Bremen",
+   "last5": "DWLWW"
+  },
+  {
+   "team": "Freiburg",
+   "last5": "DWWWL"
+  },
+  {
    "team": "Stuttgart",
-   "last5": "DWWLL"
+   "last5": "DDWWL"
   },
   {
    "team": "Hoffenheim",
-   "last5": "LWLWW"
-  },
-  {
-   "team": "Mainz",
-   "last5": "LLLLW"
-  },
-  {
-   "team": "Union Berlin",
-   "last5": "LLDDD"
-  },
-  {
-   "team": "RB Leipzig",
-   "last5": "WWWWL"
-  },
-  {
-   "team": "Hamburg",
-   "last5": "LWLLW"
-  },
-  {
-   "team": "Elversberg",
    "last5": "LLWLW"
   },
   {
+   "team": "Mainz",
+   "last5": "WLLLL"
+  },
+  {
+   "team": "Union Berlin",
+   "last5": "LLLDD"
+  },
+  {
+   "team": "RB Leipzig",
+   "last5": "DWWWW"
+  },
+  {
+   "team": "Hamburg",
+   "last5": "DLWLL"
+  },
+  {
+   "team": "Elversberg",
+   "last5": "LLLWL"
+  },
+  {
    "team": "Paderborn",
-   "last5": "LDDWD"
+   "last5": "WLDDW"
   },
   {
    "team": "Schalke 04",
-   "last5": "DLLDL"
+   "last5": "LDLLD"
   }
  ],
  "recent": [
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T18:30:00.000Z",
+   "home": "Borussia Dortmund",
+   "away": "Bayer Leverkusen",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T16:30:00.000Z",
+   "home": "Hoffenheim",
+   "away": "Augsburg",
+   "home_goals": 0,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:30:00.000Z",
+   "home": "Freiburg",
+   "away": "RB Leipzig",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T17:30:00.000Z",
+   "home": "Stuttgart",
+   "away": "Eintracht Frankfurt",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T14:30:00.000Z",
+   "home": "1. FC Köln",
+   "away": "Elversberg",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T11:00:00.000Z",
+   "home": "Mainz",
+   "away": "Union Berlin",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T11:00:00.000Z",
+   "home": "Hamburg",
+   "away": "Bayern Munich",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T11:00:00.000Z",
+   "home": "Paderborn",
+   "away": "Schalke 04",
+   "home_goals": 8,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-27",
+   "kickoff_utc": "2026-11-27T19:30:00.000Z",
+   "home": "Werder Bremen",
+   "away": "Borussia Mönchengladbach",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
   {
    "date": "2026-11-22",
    "kickoff_utc": "2026-11-22T16:30:00.000Z",
@@ -507,117 +588,9 @@
    "home_goals": 2,
    "away_goals": 2,
    "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T14:30:00.000Z",
-   "home": "Borussia Mönchengladbach",
-   "away": "Paderborn",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T11:00:00.000Z",
-   "home": "Bayer Leverkusen",
-   "away": "Stuttgart",
-   "home_goals": 2,
-   "away_goals": 4,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T11:00:00.000Z",
-   "home": "Augsburg",
-   "away": "Freiburg",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T11:00:00.000Z",
-   "home": "Werder Bremen",
-   "away": "Hoffenheim",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T11:00:00.000Z",
-   "home": "Schalke 04",
-   "away": "RB Leipzig",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-30",
-   "kickoff_utc": "2026-10-30T19:30:00.000Z",
-   "home": "Elversberg",
-   "away": "Mainz",
-   "home_goals": 4,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T16:30:00.000Z",
-   "home": "Freiburg",
-   "away": "Bayern Munich",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T14:30:00.000Z",
-   "home": "Hoffenheim",
-   "away": "Bayer Leverkusen",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-24",
-   "kickoff_utc": "2026-10-24T16:30:00.000Z",
-   "home": "Borussia Dortmund",
-   "away": "Eintracht Frankfurt",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:30:00.000Z",
-   "home": "Freiburg",
-   "away": "RB Leipzig",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T16:30:00.000Z",
-   "home": "Hoffenheim",
-   "away": "Augsburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T18:30:00.000Z",
-   "home": "Borussia Dortmund",
-   "away": "Bayer Leverkusen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T11:00:00.000Z",
@@ -857,6 +830,33 @@
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T11:00:00.000Z",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T11:00:00.000Z",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern Munich",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T11:00:00.000Z",
+   "home": "Eintracht Frankfurt",
+   "away": "Schalke 04",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
