@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-29T18:50:25.284Z",
+ "updated": "2026-11-30T01:09:06.596Z",
  "standings": [
   {
    "position": 1,
@@ -591,42 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Westerlo",
-   "away": "RAAL La Louviere",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:15:00.000Z",
-   "home": "Cercle Brugge",
-   "away": "Mechelen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:45:00.000Z",
-   "home": "Charleroi",
-   "away": "Beveren",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:45:00.000Z",
-   "home": "Lommel SK",
-   "away": "Waregem",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T12:30:00.000Z",

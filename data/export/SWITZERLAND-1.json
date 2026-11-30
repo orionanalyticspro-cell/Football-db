@@ -7,38 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-29T18:50:31.186Z",
+ "updated": "2026-11-30T01:09:15.802Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:00:00.000Z",
-   "home": "Grasshoppers",
-   "away": "Basel",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:00:00.000Z",
-   "home": "Vaduz",
-   "away": "Zurich",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:30:00.000Z",
-   "home": "Servette",
-   "away": "Lausanne",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T13:00:00.000Z",

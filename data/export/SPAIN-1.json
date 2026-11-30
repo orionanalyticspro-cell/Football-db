@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-29T18:50:30.702Z",
+ "updated": "2026-11-30T01:09:15.034Z",
  "standings": [
   {
    "position": 1,
@@ -626,42 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T13:00:00.000Z",
-   "home": "Betis",
-   "away": "Rayo Vallecano",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:15:00.000Z",
-   "home": "Malaga",
-   "away": "Athletic Club",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:30:00.000Z",
-   "home": "Elche",
-   "away": "Atlético Madrid",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T20:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T11:00:00.000Z",
    "home": "Celta Vigo",
@@ -891,6 +855,42 @@
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
    "home": "Real Madrid",
    "away": "Osasuna",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Levante",
+   "away": "Alavés",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Elche",
+   "away": "Sevilla",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "La Coruna",
+   "away": "Athletic Club",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

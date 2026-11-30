@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-29T18:50:27.851Z",
+ "updated": "2026-11-30T01:09:10.624Z",
  "standings": [
   {
    "position": 1,
@@ -523,33 +523,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Volos NFC",
-   "away": "Asteras Tripolis",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Iraklis",
-   "away": "Panetolikos",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T18:00:00.000Z",
-   "home": "Kifisia",
-   "away": "Kalamata",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T15:00:00.000Z",

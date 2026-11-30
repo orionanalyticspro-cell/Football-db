@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-29T18:50:27.525Z",
+ "updated": "2026-11-30T01:09:10.098Z",
  "standings": [
   {
    "position": 1,
@@ -592,51 +592,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T11:00:00.000Z",
-   "home": "Mainz",
-   "away": "Union Berlin",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T11:00:00.000Z",
-   "home": "Hamburg",
-   "away": "Bayern Munich",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T11:00:00.000Z",
-   "home": "Paderborn",
-   "away": "Schalke 04",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T14:30:00.000Z",
-   "home": "1. FC Köln",
-   "away": "Elversberg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:30:00.000Z",
-   "home": "Stuttgart",
-   "away": "Eintracht Frankfurt",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T14:30:00.000Z",
    "home": "Freiburg",
@@ -857,6 +812,51 @@
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
    "home": "Freiburg",
    "away": "Stuttgart",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "Mainz",
+   "away": "1. FC Köln",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "Elversberg",
+   "away": "Hamburg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "Schalke 04",
+   "away": "Borussia Mönchengladbach",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

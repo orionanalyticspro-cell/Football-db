@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-29T18:50:29.077Z",
+ "updated": "2026-11-30T01:09:12.449Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Bodo/Glimt",
-   "away": "KFUM Oslo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:00:00.000Z",
-   "home": "Rosenborg",
-   "away": "Molde",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T13:30:00.000Z",
