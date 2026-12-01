@@ -7,37 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-30T19:04:58.859Z",
+ "updated": "2026-12-01T01:35:06.403Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T01:00:00.000Z",
-   "home": "Instituto",
-   "away": "River Plate",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T20:00:00.000Z",
-   "home": "Rosario Central",
-   "away": "Barracas Central",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T23:30:00.000Z",
-   "home": "Boca Juniors",
-   "away": "Gimnasia L.P.",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

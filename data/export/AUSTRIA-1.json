@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-30T19:04:59.045Z",
+ "updated": "2026-12-01T01:35:06.615Z",
  "standings": [
   {
    "position": 1,
@@ -490,33 +490,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Ried",
-   "away": "Hartberg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T13:30:00.000Z",
-   "home": "Sturm Graz",
-   "away": "Tirol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T16:00:00.000Z",
-   "home": "Salzburg",
-   "away": "LASK Linz",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-04",
    "kickoff_utc": "2026-12-04T18:30:00.000Z",
    "home": "Altach",
@@ -755,6 +728,33 @@
    "kickoff_utc": "2027-02-06T11:00:00.000Z",
    "home": "Tirol",
    "away": "Rapid Wien",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-06",
+   "kickoff_utc": "2027-02-06T11:00:00.000Z",
+   "home": "A. Lustenau",
+   "away": "Sturm Graz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-06",
+   "kickoff_utc": "2027-02-06T11:00:00.000Z",
+   "home": "Grazer AK",
+   "away": "Ried",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-06",
+   "kickoff_utc": "2027-02-06T11:00:00.000Z",
+   "home": "LASK Linz",
+   "away": "Wolfsberger AC",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

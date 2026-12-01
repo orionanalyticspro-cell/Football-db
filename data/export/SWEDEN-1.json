@@ -7,82 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-11-30T19:05:06.035Z",
+ "updated": "2026-12-01T01:35:14.474Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Elfsborg",
-   "away": "GAIS",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Djurgarden",
-   "away": "Hacken",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Kalmar",
-   "away": "AIK",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Goteborg",
-   "away": "Sirius",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Malmo FF",
-   "away": "Brommapojkarna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Halmstad",
-   "away": "Mjallby",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Degerfors",
-   "away": "Orgryte",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "home": "Vasteras SK",
-   "away": "Hammarby",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

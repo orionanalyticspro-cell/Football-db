@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-11-30T19:05:05.637Z",
+ "updated": "2026-12-01T01:35:14.013Z",
  "standings": [
   {
    "position": 1,
@@ -626,60 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Espanyol",
-   "away": "Getafe",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Betis",
-   "away": "Rayo Vallecano",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Levante",
-   "away": "Santander",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Elche",
-   "away": "Atlético Madrid",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T11:00:00.000Z",
-   "home": "Malaga",
-   "away": "Athletic Club",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T20:00:00.000Z",
    "home": "Espanyol",
@@ -891,6 +837,60 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Rayo Vallecano",
    "away": "Malaga",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Alavés",
+   "away": "Elche",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Getafe",
+   "away": "Levante",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Sevilla",
+   "away": "Santander",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
