@@ -6,10 +6,555 @@
   "country": "Sweden",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-01T08:27:08.513Z",
- "standings": [],
- "form": [],
- "recent": [],
+ "season": "2026",
+ "updated": "2026-12-01T14:04:22.214Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "Sirius",
+   "played": 30,
+   "won": 20,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 60,
+   "goals_against": 35,
+   "goal_diff": 25,
+   "points": 64,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "Hammarby",
+   "played": 30,
+   "won": 19,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 63,
+   "goals_against": 25,
+   "goal_diff": 38,
+   "points": 61,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Djurgarden",
+   "played": 30,
+   "won": 17,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 57,
+   "goals_against": 28,
+   "goal_diff": 29,
+   "points": 55,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Hacken",
+   "played": 30,
+   "won": 14,
+   "drawn": 10,
+   "lost": 6,
+   "goals_for": 52,
+   "goals_against": 35,
+   "goal_diff": 17,
+   "points": 52,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Vasteras SK",
+   "played": 30,
+   "won": 14,
+   "drawn": 6,
+   "lost": 10,
+   "goals_for": 42,
+   "goals_against": 41,
+   "goal_diff": 1,
+   "points": 48,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Elfsborg",
+   "played": 30,
+   "won": 12,
+   "drawn": 11,
+   "lost": 7,
+   "goals_for": 44,
+   "goals_against": 34,
+   "goal_diff": 10,
+   "points": 47,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "GAIS",
+   "played": 30,
+   "won": 12,
+   "drawn": 8,
+   "lost": 10,
+   "goals_for": 40,
+   "goals_against": 30,
+   "goal_diff": 10,
+   "points": 44,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Malmo FF",
+   "played": 30,
+   "won": 12,
+   "drawn": 7,
+   "lost": 11,
+   "goals_for": 44,
+   "goals_against": 38,
+   "goal_diff": 6,
+   "points": 43,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "AIK",
+   "played": 30,
+   "won": 11,
+   "drawn": 9,
+   "lost": 10,
+   "goals_for": 46,
+   "goals_against": 54,
+   "goal_diff": -8,
+   "points": 42,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Goteborg",
+   "played": 30,
+   "won": 10,
+   "drawn": 9,
+   "lost": 11,
+   "goals_for": 37,
+   "goals_against": 50,
+   "goal_diff": -13,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Brommapojkarna",
+   "played": 30,
+   "won": 9,
+   "drawn": 9,
+   "lost": 12,
+   "goals_for": 40,
+   "goals_against": 48,
+   "goal_diff": -8,
+   "points": 36,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Mjallby",
+   "played": 30,
+   "won": 6,
+   "drawn": 11,
+   "lost": 13,
+   "goals_for": 32,
+   "goals_against": 46,
+   "goal_diff": -14,
+   "points": 29,
+   "flag": null
+  },
+  {
+   "position": 13,
+   "team": "Kalmar",
+   "played": 30,
+   "won": 8,
+   "drawn": 5,
+   "lost": 17,
+   "goals_for": 31,
+   "goals_against": 45,
+   "goal_diff": -14,
+   "points": 29,
+   "flag": null
+  },
+  {
+   "position": 14,
+   "team": "Orgryte",
+   "played": 30,
+   "won": 6,
+   "drawn": 8,
+   "lost": 16,
+   "goals_for": 38,
+   "goals_against": 62,
+   "goal_diff": -24,
+   "points": 26,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "Halmstad",
+   "played": 30,
+   "won": 7,
+   "drawn": 5,
+   "lost": 18,
+   "goals_for": 25,
+   "goals_against": 53,
+   "goal_diff": -28,
+   "points": 26,
+   "flag": null
+  },
+  {
+   "position": 16,
+   "team": "Degerfors",
+   "played": 30,
+   "won": 5,
+   "drawn": 6,
+   "lost": 19,
+   "goals_for": 23,
+   "goals_against": 50,
+   "goal_diff": -27,
+   "points": 21,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Elfsborg",
+   "last5": "DLLWD"
+  },
+  {
+   "team": "Djurgarden",
+   "last5": "WLLWD"
+  },
+  {
+   "team": "GAIS",
+   "last5": "DWWWW"
+  },
+  {
+   "team": "Hacken",
+   "last5": "LWLWD"
+  },
+  {
+   "team": "Kalmar",
+   "last5": "WLWDL"
+  },
+  {
+   "team": "AIK",
+   "last5": "LDWLD"
+  },
+  {
+   "team": "Mjallby",
+   "last5": "LDDDW"
+  },
+  {
+   "team": "Goteborg",
+   "last5": "LLDLD"
+  },
+  {
+   "team": "Malmo FF",
+   "last5": "DDDLW"
+  },
+  {
+   "team": "Halmstad",
+   "last5": "WWWLL"
+  },
+  {
+   "team": "Brommapojkarna",
+   "last5": "DLDLD"
+  },
+  {
+   "team": "Hammarby",
+   "last5": "LWWWW"
+  },
+  {
+   "team": "Sirius",
+   "last5": "WWLWL"
+  },
+  {
+   "team": "Degerfors",
+   "last5": "LDLLL"
+  },
+  {
+   "team": "Vasteras SK",
+   "last5": "WLDWW"
+  },
+  {
+   "team": "Orgryte",
+   "last5": "WWDLL"
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Elfsborg",
+   "away": "GAIS",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Djurgarden",
+   "away": "Hacken",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Kalmar",
+   "away": "AIK",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Goteborg",
+   "away": "Sirius",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Malmo FF",
+   "away": "Brommapojkarna",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Halmstad",
+   "away": "Mjallby",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Degerfors",
+   "away": "Orgryte",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "home": "Vasteras SK",
+   "away": "Hammarby",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T18:00:00.000Z",
+   "home": "Hammarby",
+   "away": "Goteborg",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T18:00:00.000Z",
+   "home": "Orgryte",
+   "away": "Kalmar",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T15:30:00.000Z",
+   "home": "Brommapojkarna",
+   "away": "Halmstad",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": "Hacken",
+   "away": "Elfsborg",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": "Sirius",
+   "away": "Djurgarden",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T16:30:00.000Z",
+   "home": "GAIS",
+   "away": "Vasteras SK",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T14:00:00.000Z",
+   "home": "AIK",
+   "away": "Degerfors",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T14:00:00.000Z",
+   "home": "Mjallby",
+   "away": "Malmo FF",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T15:30:00.000Z",
+   "home": "Kalmar",
+   "away": "Sirius",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T15:30:00.000Z",
+   "home": "AIK",
+   "away": "Hacken",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T15:30:00.000Z",
+   "home": "Brommapojkarna",
+   "away": "Mjallby",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T13:00:00.000Z",
+   "home": "Goteborg",
+   "away": "Malmo FF",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T13:00:00.000Z",
+   "home": "Halmstad",
+   "away": "Djurgarden",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T16:30:00.000Z",
+   "home": "Degerfors",
+   "away": "GAIS",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T16:30:00.000Z",
+   "home": "Orgryte",
+   "away": "Vasteras SK",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T18:00:00.000Z",
+   "home": "Hammarby",
+   "away": "Elfsborg",
+   "home_goals": 4,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-03",
+   "kickoff_utc": "2026-11-03T18:00:00.000Z",
+   "home": "Sirius",
+   "away": "Halmstad",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-02",
+   "kickoff_utc": "2026-11-02T18:00:00.000Z",
+   "home": "GAIS",
+   "away": "AIK",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-02",
+   "kickoff_utc": "2026-11-02T18:00:00.000Z",
+   "home": "Mjallby",
+   "away": "Kalmar",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T15:30:00.000Z",
+   "home": "Elfsborg",
+   "away": "Orgryte",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T15:30:00.000Z",
+   "home": "Hacken",
+   "away": "Goteborg",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T15:30:00.000Z",
+   "home": "Vasteras SK",
+   "away": "Brommapojkarna",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  }
+ ],
  "upcoming": []
 }

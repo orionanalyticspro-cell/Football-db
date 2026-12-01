@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-01T08:27:08.290Z",
+ "updated": "2026-12-01T14:04:22.056Z",
  "standings": [
   {
    "position": 1,
@@ -155,14 +155,14 @@
   {
    "position": 12,
    "team": "Oviedo",
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 6,
-   "goals_for": 20,
-   "goals_against": 21,
+   "goals_for": 22,
+   "goals_against": 23,
    "goal_diff": -1,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
@@ -232,6 +232,19 @@
   },
   {
    "position": 18,
+   "team": "Celta B",
+   "played": 16,
+   "won": 3,
+   "drawn": 6,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 29,
+   "goal_diff": -7,
+   "points": 15,
+   "flag": null
+  },
+  {
+   "position": 19,
    "team": "Cadiz",
    "played": 16,
    "won": 3,
@@ -240,19 +253,6 @@
    "goals_for": 21,
    "goals_against": 22,
    "goal_diff": -1,
-   "points": 14,
-   "flag": null
-  },
-  {
-   "position": 19,
-   "team": "Celta B",
-   "played": 15,
-   "won": 3,
-   "drawn": 5,
-   "lost": 7,
-   "goals_for": 20,
-   "goals_against": 27,
-   "goal_diff": -7,
    "points": 14,
    "flag": null
   },
@@ -319,7 +319,7 @@
   },
   {
    "team": "Oviedo",
-   "last5": "LLWLD"
+   "last5": "DLLWL"
   },
   {
    "team": "Granada",
@@ -379,7 +379,7 @@
   },
   {
    "team": "Celta B",
-   "last5": "DLLDL"
+   "last5": "DDLLD"
   },
   {
    "team": "Sabadell",
@@ -387,6 +387,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T19:30:00.000Z",
+   "home": "Oviedo",
+   "away": "Celta B",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T20:00:00.000Z",
@@ -647,26 +656,7 @@
    "home_goals": 2,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T15:15:00.000Z",
-   "home": "Sociedad B",
-   "away": "Sp Gijon",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-11-30",
-   "kickoff_utc": "2026-11-30T19:30:00.000Z",
-   "home": "Oviedo",
-   "away": "Celta B",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-01T08:27:04.780Z",
+ "updated": "2026-12-01T14:04:19.526Z",
  "standings": [
   {
    "position": 1,
@@ -50,6 +50,19 @@
   },
   {
    "position": 4,
+   "team": "Milan",
+   "played": 13,
+   "won": 9,
+   "drawn": 3,
+   "lost": 1,
+   "goals_for": 29,
+   "goals_against": 14,
+   "goal_diff": 15,
+   "points": 30,
+   "flag": null
+  },
+  {
+   "position": 5,
    "team": "Como",
    "played": 13,
    "won": 9,
@@ -59,19 +72,6 @@
    "goals_against": 10,
    "goal_diff": 13,
    "points": 29,
-   "flag": null
-  },
-  {
-   "position": 5,
-   "team": "Milan",
-   "played": 12,
-   "won": 8,
-   "drawn": 3,
-   "lost": 1,
-   "goals_for": 28,
-   "goals_against": 14,
-   "goal_diff": 14,
-   "points": 27,
    "flag": null
   },
   {
@@ -128,6 +128,19 @@
   },
   {
    "position": 10,
+   "team": "Atalanta",
+   "played": 13,
+   "won": 5,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 23,
+   "goals_against": 25,
+   "goal_diff": -2,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 11,
    "team": "Genoa",
    "played": 13,
    "won": 5,
@@ -140,29 +153,16 @@
    "flag": null
   },
   {
-   "position": 11,
+   "position": 12,
    "team": "Cagliari",
-   "played": 12,
+   "played": 13,
    "won": 5,
    "drawn": 1,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 10,
-   "goals_against": 17,
-   "goal_diff": -7,
+   "goals_against": 18,
+   "goal_diff": -8,
    "points": 16,
-   "flag": null
-  },
-  {
-   "position": 12,
-   "team": "Atalanta",
-   "played": 12,
-   "won": 4,
-   "drawn": 3,
-   "lost": 5,
-   "goals_for": 21,
-   "goals_against": 24,
-   "goal_diff": -3,
-   "points": 15,
    "flag": null
   },
   {
@@ -194,13 +194,13 @@
   {
    "position": 15,
    "team": "Lecce",
-   "played": 12,
+   "played": 13,
    "won": 3,
    "drawn": 1,
-   "lost": 8,
-   "goals_for": 12,
-   "goals_against": 25,
-   "goal_diff": -13,
+   "lost": 9,
+   "goals_for": 13,
+   "goals_against": 27,
+   "goal_diff": -14,
    "points": 10,
    "flag": null
   },
@@ -293,7 +293,7 @@
   },
   {
    "team": "Milan",
-   "last5": "WWWLW"
+   "last5": "WWWWL"
   },
   {
    "team": "Torino",
@@ -313,7 +313,7 @@
   },
   {
    "team": "Cagliari",
-   "last5": "LWLLL"
+   "last5": "LLWLL"
   },
   {
    "team": "Roma",
@@ -329,11 +329,11 @@
   },
   {
    "team": "Lecce",
-   "last5": "LDLLL"
+   "last5": "LLDLL"
   },
   {
    "team": "Atalanta",
-   "last5": "DWLDD"
+   "last5": "WDWLD"
   },
   {
    "team": "Juventus",
@@ -353,6 +353,24 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T19:45:00.000Z",
+   "home": "Cagliari",
+   "away": "Milan",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T17:30:00.000Z",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T11:00:00.000Z",
@@ -604,45 +622,9 @@
    "home_goals": 2,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T19:45:00.000Z",
-   "home": "Atalanta",
-   "away": "Parma",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T17:30:00.000Z",
-   "home": "Sassuolo",
-   "away": "Fiorentina",
-   "home_goals": 2,
-   "away_goals": 4,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-30",
-   "kickoff_utc": "2026-11-30T17:30:00.000Z",
-   "home": "Lecce",
-   "away": "Atalanta",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-11-30",
-   "kickoff_utc": "2026-11-30T19:45:00.000Z",
-   "home": "Cagliari",
-   "away": "Milan",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T11:00:00.000Z",
@@ -891,6 +873,24 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Atalanta",
    "away": "Napoli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Frosinone",
+   "away": "Lazio",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

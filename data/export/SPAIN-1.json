@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-01T08:27:08.059Z",
+ "updated": "2026-12-01T14:04:21.896Z",
  "standings": [
   {
    "position": 1,
@@ -141,6 +141,19 @@
   },
   {
    "position": 11,
+   "team": "Espanyol",
+   "played": 14,
+   "won": 4,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 14,
+   "goals_against": 14,
+   "goal_diff": 0,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 12,
    "team": "Osasuna",
    "played": 14,
    "won": 4,
@@ -150,19 +163,6 @@
    "goals_against": 24,
    "goal_diff": -10,
    "points": 16,
-   "flag": null
-  },
-  {
-   "position": 12,
-   "team": "Espanyol",
-   "played": 13,
-   "won": 4,
-   "drawn": 3,
-   "lost": 6,
-   "goals_for": 14,
-   "goals_against": 14,
-   "goal_diff": 0,
-   "points": 15,
    "flag": null
   },
   {
@@ -219,6 +219,19 @@
   },
   {
    "position": 17,
+   "team": "Getafe",
+   "played": 14,
+   "won": 3,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 8,
+   "goals_against": 21,
+   "goal_diff": -13,
+   "points": 13,
+   "flag": null
+  },
+  {
+   "position": 18,
    "team": "Levante",
    "played": 14,
    "won": 2,
@@ -227,19 +240,6 @@
    "goals_for": 18,
    "goals_against": 25,
    "goal_diff": -7,
-   "points": 12,
-   "flag": null
-  },
-  {
-   "position": 18,
-   "team": "Getafe",
-   "played": 13,
-   "won": 3,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 8,
-   "goals_against": 21,
-   "goal_diff": -13,
    "points": 12,
    "flag": null
   },
@@ -293,7 +293,7 @@
   },
   {
    "team": "Espanyol",
-   "last5": "WDWLL"
+   "last5": "DWDWL"
   },
   {
    "team": "Alavés",
@@ -301,7 +301,7 @@
   },
   {
    "team": "Getafe",
-   "last5": "LLWLD"
+   "last5": "DLLWL"
   },
   {
    "team": "Betis",
@@ -353,6 +353,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T20:00:00.000Z",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T11:00:00.000Z",
@@ -613,23 +622,23 @@
    "home_goals": 0,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T20:00:00.000Z",
-   "home": "La Coruna",
-   "away": "Osasuna",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
   {
-   "date": "2026-11-30",
-   "kickoff_utc": "2026-11-30T20:00:00.000Z",
-   "home": "Espanyol",
-   "away": "Getafe",
+   "date": "2026-12-02",
+   "kickoff_utc": "2026-12-02T18:00:00.000Z",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-02",
+   "kickoff_utc": "2026-12-02T20:30:00.000Z",
+   "home": "Barcelona",
+   "away": "Atlético Madrid",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
@@ -882,15 +891,6 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Valencia",
    "away": "Espanyol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-20",
-   "kickoff_utc": "2026-12-20T11:00:00.000Z",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

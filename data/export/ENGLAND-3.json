@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-01T08:27:02.617Z",
+ "updated": "2026-12-01T14:04:17.923Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,114 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:00:00.000Z",
+   "home": "Leyton Orient",
+   "away": "Peterboro",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Oxford",
+   "away": "Sheffield Wednesday",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Plymouth",
+   "away": "Bromley",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Barnsley",
+   "away": "Wycombe",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Mansfield",
+   "away": "Stockport",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Burton",
+   "away": "Wigan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Blackpool",
+   "away": "Luton",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Huddersfield",
+   "away": "Stevenage",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Cambridge",
+   "away": "Leicester",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Bradford",
+   "away": "Milton Keynes Dons",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Notts County",
+   "away": "AFC Wimbledon",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T20:00:00.000Z",
+   "home": "Reading",
+   "away": "Doncaster",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

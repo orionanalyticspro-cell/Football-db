@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-01T08:27:07.404Z",
+ "updated": "2026-12-01T14:04:21.435Z",
  "standings": [
   {
    "position": 1,
@@ -454,5 +454,24 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Dunfermline",
+   "away": "Arbroath",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-01",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "home": "Morton",
+   "away": "Ayr",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
