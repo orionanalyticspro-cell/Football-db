@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-04T07:16:21.571Z",
+ "updated": "2026-12-04T13:18:53.768Z",
  "standings": [],
  "form": [],
  "recent": [],
@@ -26,6 +26,24 @@
    "kickoff_utc": "2026-12-04T03:00:00.000Z",
    "home": "Monterrey",
    "away": "Guadalajara Chivas",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T03:00:00.000Z",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T02:07:00.000Z",
+   "home": "Guadalajara Chivas",
+   "away": "Monterrey",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

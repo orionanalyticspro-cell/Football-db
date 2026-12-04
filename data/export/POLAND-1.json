@@ -6,589 +6,92 @@
   "country": "Poland",
   "level": 1
  },
- "season": "2026/2027",
- "updated": "2026-12-04T07:16:22.451Z",
- "standings": [
+ "season": "unknown",
+ "updated": "2026-12-04T13:18:54.968Z",
+ "standings": [],
+ "form": [],
+ "recent": [],
+ "upcoming": [
   {
-   "position": 1,
-   "team": "Lech Poznan",
-   "played": 15,
-   "won": 11,
-   "drawn": 2,
-   "lost": 2,
-   "goals_for": 35,
-   "goals_against": 16,
-   "goal_diff": 19,
-   "points": 35,
-   "flag": null
-  },
-  {
-   "position": 2,
-   "team": "Gornik Zabrze",
-   "played": 16,
-   "won": 10,
-   "drawn": 4,
-   "lost": 2,
-   "goals_for": 26,
-   "goals_against": 16,
-   "goal_diff": 10,
-   "points": 34,
-   "flag": null
-  },
-  {
-   "position": 3,
-   "team": "Legia Warszawa",
-   "played": 16,
-   "won": 8,
-   "drawn": 6,
-   "lost": 2,
-   "goals_for": 28,
-   "goals_against": 15,
-   "goal_diff": 13,
-   "points": 30,
-   "flag": null
-  },
-  {
-   "position": 4,
-   "team": "Piast Gliwice",
-   "played": 16,
-   "won": 8,
-   "drawn": 4,
-   "lost": 4,
-   "goals_for": 28,
-   "goals_against": 21,
-   "goal_diff": 7,
-   "points": 28,
-   "flag": null
-  },
-  {
-   "position": 5,
-   "team": "Pogon Szczecin",
-   "played": 15,
-   "won": 8,
-   "drawn": 3,
-   "lost": 4,
-   "goals_for": 24,
-   "goals_against": 17,
-   "goal_diff": 7,
-   "points": 27,
-   "flag": null
-  },
-  {
-   "position": 6,
-   "team": "Wisla",
-   "played": 16,
-   "won": 7,
-   "drawn": 5,
-   "lost": 4,
-   "goals_for": 23,
-   "goals_against": 20,
-   "goal_diff": 3,
-   "points": 26,
-   "flag": null
-  },
-  {
-   "position": 7,
-   "team": "Zaglebie",
-   "played": 16,
-   "won": 7,
-   "drawn": 5,
-   "lost": 4,
-   "goals_for": 20,
-   "goals_against": 19,
-   "goal_diff": 1,
-   "points": 26,
-   "flag": null
-  },
-  {
-   "position": 8,
-   "team": "GKS Katowice",
-   "played": 16,
-   "won": 8,
-   "drawn": 0,
-   "lost": 8,
-   "goals_for": 28,
-   "goals_against": 21,
-   "goal_diff": 7,
-   "points": 24,
-   "flag": null
-  },
-  {
-   "position": 9,
-   "team": "Jagiellonia",
-   "played": 15,
-   "won": 8,
-   "drawn": 0,
-   "lost": 7,
-   "goals_for": 21,
-   "goals_against": 22,
-   "goal_diff": -1,
-   "points": 24,
-   "flag": null
-  },
-  {
-   "position": 10,
-   "team": "Motor Lublin",
-   "played": 16,
-   "won": 5,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 24,
-   "goals_against": 27,
-   "goal_diff": -3,
-   "points": 20,
-   "flag": null
-  },
-  {
-   "position": 11,
-   "team": "Cracovia",
-   "played": 16,
-   "won": 5,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 20,
-   "goals_against": 24,
-   "goal_diff": -4,
-   "points": 18,
-   "flag": null
-  },
-  {
-   "position": 12,
-   "team": "Korona Kielce",
-   "played": 16,
-   "won": 5,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 14,
-   "goals_against": 24,
-   "goal_diff": -10,
-   "points": 18,
-   "flag": null
-  },
-  {
-   "position": 13,
-   "team": "Widzew Lodz",
-   "played": 16,
-   "won": 3,
-   "drawn": 8,
-   "lost": 5,
-   "goals_for": 23,
-   "goals_against": 22,
-   "goal_diff": 1,
-   "points": 17,
-   "flag": null
-  },
-  {
-   "position": 14,
-   "team": "Rakow",
-   "played": 16,
-   "won": 5,
-   "drawn": 0,
-   "lost": 11,
-   "goals_for": 27,
-   "goals_against": 34,
-   "goal_diff": -7,
-   "points": 15,
-   "flag": null
-  },
-  {
-   "position": 15,
-   "team": "Wisla Plock",
-   "played": 15,
-   "won": 4,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 16,
-   "goals_against": 25,
-   "goal_diff": -9,
-   "points": 15,
-   "flag": null
-  },
-  {
-   "position": 16,
-   "team": "Radomiak Radom",
-   "played": 16,
-   "won": 4,
-   "drawn": 3,
-   "lost": 9,
-   "goals_for": 18,
-   "goals_against": 31,
-   "goal_diff": -13,
-   "points": 15,
-   "flag": null
-  },
-  {
-   "position": 17,
-   "team": "Slask Wroclaw",
-   "played": 16,
-   "won": 3,
-   "drawn": 4,
-   "lost": 9,
-   "goals_for": 19,
-   "goals_against": 29,
-   "goal_diff": -10,
-   "points": 13,
-   "flag": null
-  },
-  {
-   "position": 18,
-   "team": "Wieczysta Krakow",
-   "played": 16,
-   "won": 3,
-   "drawn": 2,
-   "lost": 11,
-   "goals_for": 20,
-   "goals_against": 31,
-   "goal_diff": -11,
-   "points": 11,
-   "flag": null
-  }
- ],
- "form": [
-  {
-   "team": "Legia Warszawa",
-   "last5": "WWLDL"
-  },
-  {
-   "team": "Pogon Szczecin",
-   "last5": "WLLLW"
-  },
-  {
-   "team": "Zaglebie",
-   "last5": "LWDWD"
-  },
-  {
-   "team": "Piast Gliwice",
-   "last5": "WWDDW"
-  },
-  {
-   "team": "Jagiellonia",
-   "last5": "WLWWW"
-  },
-  {
-   "team": "Widzew Lodz",
-   "last5": "WLWLD"
-  },
-  {
-   "team": "Slask Wroclaw",
-   "last5": "LWDLW"
-  },
-  {
-   "team": "Lech Poznan",
-   "last5": "LWDWW"
-  },
-  {
-   "team": "Wisla",
-   "last5": "DDWLW"
-  },
-  {
-   "team": "Korona Kielce",
-   "last5": "LLLLW"
-  },
-  {
-   "team": "Cracovia",
-   "last5": "WWLLL"
-  },
-  {
-   "team": "Wisla Plock",
-   "last5": "LLLDL"
-  },
-  {
-   "team": "Rakow",
-   "last5": "LWWWL"
-  },
-  {
-   "team": "Radomiak Radom",
-   "last5": "LDWWL"
-  },
-  {
-   "team": "Gornik Zabrze",
-   "last5": "WLWDD"
-  },
-  {
-   "team": "GKS Katowice",
-   "last5": "WLLWL"
-  },
-  {
-   "team": "Motor Lublin",
-   "last5": "DLWWD"
-  },
-  {
-   "team": "Wieczysta Krakow",
-   "last5": "LWLLL"
-  }
- ],
- "recent": [
-  {
-   "date": "2026-11-30",
-   "kickoff_utc": "2026-11-30T18:00:00.000Z",
-   "home": "Korona Kielce",
-   "away": "Cracovia",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T19:15:00.000Z",
-   "home": "Jagiellonia",
-   "away": "Radomiak Radom",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T16:30:00.000Z",
-   "home": "Legia Warszawa",
-   "away": "Wieczysta Krakow",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T13:45:00.000Z",
-   "home": "Lech Poznan",
-   "away": "Pogon Szczecin",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:15:00.000Z",
-   "home": "Wisla",
-   "away": "Motor Lublin",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T16:30:00.000Z",
-   "home": "Slask Wroclaw",
-   "away": "GKS Katowice",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T13:45:00.000Z",
-   "home": "Widzew Lodz",
-   "away": "Zaglebie",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T19:30:00.000Z",
-   "home": "Gornik Zabrze",
-   "away": "Wisla Plock",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T17:00:00.000Z",
-   "home": "Rakow",
-   "away": "Piast Gliwice",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-23",
-   "kickoff_utc": "2026-11-23T18:00:00.000Z",
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T17:00:00.000Z",
    "home": "Wieczysta Krakow",
-   "away": "Motor Lublin",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
+   "away": "Korona Kielce",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   },
   {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T16:30:00.000Z",
-   "home": "Wisla Plock",
-   "away": "Legia Warszawa",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T13:45:00.000Z",
-   "home": "GKS Katowice",
-   "away": "Lech Poznan",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T11:15:00.000Z",
-   "home": "Rakow",
-   "away": "Widzew Lodz",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T19:15:00.000Z",
-   "home": "Radomiak Radom",
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:30:00.000Z",
+   "home": "Zaglebie",
    "away": "Wisla",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   },
   {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T16:30:00.000Z",
-   "home": "Zaglebie",
-   "away": "Gornik Zabrze",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T13:45:00.000Z",
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T13:45:00.000Z",
    "home": "Cracovia",
-   "away": "Jagiellonia",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
+   "away": "Widzew Lodz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   },
   {
-   "date": "2026-11-20",
-   "kickoff_utc": "2026-11-20T19:30:00.000Z",
-   "home": "Pogon Szczecin",
-   "away": "Slask Wroclaw",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-20",
-   "kickoff_utc": "2026-11-20T17:00:00.000Z",
-   "home": "Piast Gliwice",
-   "away": "Korona Kielce",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T19:15:00.000Z",
-   "home": "Lech Poznan",
-   "away": "Zaglebie",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T16:30:00.000Z",
-   "home": "Legia Warszawa",
-   "away": "Rakow",
-   "home_goals": 2,
-   "away_goals": 4,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T13:45:00.000Z",
-   "home": "Jagiellonia",
-   "away": "GKS Katowice",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T19:15:00.000Z",
-   "home": "Widzew Lodz",
-   "away": "Pogon Szczecin",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T16:30:00.000Z",
-   "home": "Gornik Zabrze",
-   "away": "Wieczysta Krakow",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T13:45:00.000Z",
-   "home": "Slask Wroclaw",
-   "away": "Piast Gliwice",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T11:15:00.000Z",
-   "home": "Korona Kielce",
-   "away": "Radomiak Radom",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:30:00.000Z",
-   "home": "Wisla",
-   "away": "Cracovia",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T17:00:00.000Z",
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:30:00.000Z",
    "home": "Motor Lublin",
-   "away": "Wisla Plock",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
+   "away": "Lech Poznan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   },
   {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T19:30:00.000Z",
-   "home": "Rakow",
-   "away": "Pogon Szczecin",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:15:00.000Z",
+   "home": "GKS Katowice",
+   "away": "Legia Warszawa",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   },
   {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T17:00:00.000Z",
-   "home": "Zaglebie",
-   "away": "Korona Kielce",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T17:00:00.000Z",
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:15:00.000Z",
    "home": "Radomiak Radom",
+   "away": "Rakow",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:45:00.000Z",
+   "home": "Pogon Szczecin",
+   "away": "Gornik Zabrze",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:30:00.000Z",
+   "home": "Piast Gliwice",
+   "away": "Jagiellonia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T18:00:00.000Z",
+   "home": "Wisla Plock",
    "away": "Slask Wroclaw",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
   }
- ],
- "upcoming": []
+ ]
 }
