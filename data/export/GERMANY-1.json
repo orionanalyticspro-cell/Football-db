@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:51.699Z",
+ "updated": "2026-12-04T19:02:56.152Z",
  "standings": [
   {
    "position": 1,
@@ -592,6 +592,15 @@
  ],
  "upcoming": [
   {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:30:00.000Z",
+   "home": "Bayern Munich",
+   "away": "Paderborn",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T11:00:00.000Z",
    "home": "Eintracht Frankfurt",
@@ -668,6 +677,24 @@
    "kickoff_utc": "2026-12-05T11:00:00.000Z",
    "home": "Schalke 04",
    "away": "Borussia Dortmund",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:30:00.000Z",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:30:00.000Z",
+   "home": "Elversberg",
+   "away": "Stuttgart",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
@@ -830,33 +857,6 @@
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T11:00:00.000Z",
-   "home": "Borussia Dortmund",
-   "away": "Mainz",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T11:00:00.000Z",
-   "home": "Borussia Mönchengladbach",
-   "away": "Bayern Munich",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T11:00:00.000Z",
-   "home": "Eintracht Frankfurt",
-   "away": "Schalke 04",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

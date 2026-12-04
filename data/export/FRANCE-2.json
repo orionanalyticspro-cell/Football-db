@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:51.406Z",
+ "updated": "2026-12-04T19:02:55.991Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Montpellier",
+   "away": "Nantes",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Clermont",
+   "away": "Metz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Annecy",
+   "away": "Laval",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Grenoble",
+   "away": "Guingamp",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Boulogne",
+   "away": "Pau FC",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Dijon",
+   "away": "Sochaux",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T13:00:00.000Z",
+   "home": "Dunkerque",
+   "away": "Red Star",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Saint-Étienne",
+   "away": "Nancy",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T19:45:00.000Z",
+   "home": "Rodez",
+   "away": "Reims",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:49.937Z",
+ "updated": "2026-12-04T19:02:55.218Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,15 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Peterboro",
+   "away": "Oxford",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

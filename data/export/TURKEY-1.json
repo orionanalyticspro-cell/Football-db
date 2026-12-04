@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:58.536Z",
+ "updated": "2026-12-04T19:02:59.848Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T17:00:00.000Z",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T10:30:00.000Z",
+   "home": "Konyaspor",
+   "away": "Gaziantep",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T13:00:00.000Z",
+   "home": "Amedspor",
+   "away": "Alanyaspor",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:00:00.000Z",
+   "home": "Buyuksehyr",
+   "away": "Fenerbahce",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T10:30:00.000Z",
+   "home": "Erzurumspor",
+   "away": "Kocaelispor",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Genclerbirligi",
+   "away": "Eyupspor",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "Trabzonspor",
+   "away": "Corum",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T17:00:00.000Z",
+   "home": "Kasimpasa",
+   "away": "Goztep",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

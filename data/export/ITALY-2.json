@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:53.177Z",
+ "updated": "2026-12-04T19:02:56.946Z",
  "standings": [
   {
    "position": 1,
@@ -624,5 +624,96 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:30:00.000Z",
+   "home": "Pisa",
+   "away": "Sampdoria",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Modena",
+   "away": "Arezzo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Cesena",
+   "away": "Carrarese",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Mantova",
+   "away": "Ascoli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:15:00.000Z",
+   "home": "Padova",
+   "away": "Vicenza",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T18:30:00.000Z",
+   "home": "Juve Stabia",
+   "away": "Benevento",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Avellino",
+   "away": "Sudtirol",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:15:00.000Z",
+   "home": "Verona",
+   "away": "Palermo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T18:30:00.000Z",
+   "home": "Virtus Entella",
+   "away": "Empoli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

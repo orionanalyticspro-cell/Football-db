@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-04T13:18:49.374Z",
+ "updated": "2026-12-04T19:02:54.909Z",
  "standings": [
   {
    "position": 1,
@@ -716,6 +716,33 @@
    "status": "scheduled"
   },
   {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Everton",
+   "away": "Fulham",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:30:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T12:00:00.000Z",
    "home": "Manchester City",
@@ -864,33 +891,6 @@
    "kickoff_utc": "2026-12-19T12:00:00.000Z",
    "home": "Brentford",
    "away": "Newcastle United",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Sunderland",
-   "away": "Crystal Palace",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Leeds United",
-   "away": "Fulham",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
