@@ -7,38 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-04T19:03:00.007Z",
+ "updated": "2026-12-05T01:18:31.196Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-03",
-   "kickoff_utc": "2026-12-03T00:00:00.000Z",
-   "home": "New England Revolution",
-   "away": "Philadelphia Union",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-03",
-   "kickoff_utc": "2026-12-03T01:30:00.000Z",
-   "home": "St. Louis City",
-   "away": "Los Angeles FC",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-03",
-   "kickoff_utc": "2026-12-03T03:00:00.000Z",
-   "home": "San Jose Earthquakes",
-   "away": "Houston Dynamo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T00:30:00.000Z",
