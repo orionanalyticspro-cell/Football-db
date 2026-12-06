@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:31.693Z",
+ "updated": "2026-12-06T01:02:21.718Z",
  "standings": [
   {
    "position": 1,
@@ -490,15 +490,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T18:30:00.000Z",
-   "home": "Altach",
-   "away": "Salzburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T16:00:00.000Z",
    "home": "Hartberg",
@@ -755,6 +746,15 @@
    "kickoff_utc": "2027-02-06T11:00:00.000Z",
    "home": "LASK Linz",
    "away": "Wolfsberger AC",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-13",
+   "kickoff_utc": "2027-02-13T11:00:00.000Z",
+   "home": "Sturm Graz",
+   "away": "Rapid Wien",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

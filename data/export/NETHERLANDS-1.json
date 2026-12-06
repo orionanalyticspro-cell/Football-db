@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:36.732Z",
+ "updated": "2026-12-06T01:02:25.439Z",
  "standings": [
   {
    "position": 1,
@@ -591,15 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Telstar",
-   "away": "Groningen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T15:30:00.000Z",

@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:40.030Z",
+ "updated": "2026-12-06T01:02:27.884Z",
  "standings": [
   {
    "position": 1,
@@ -591,15 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T17:00:00.000Z",
-   "home": "Galatasaray",
-   "away": "Rizespor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T10:30:00.000Z",

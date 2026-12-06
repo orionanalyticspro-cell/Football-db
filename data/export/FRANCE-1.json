@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:34.533Z",
+ "updated": "2026-12-06T01:02:23.803Z",
  "standings": [
   {
    "position": 1,
@@ -591,15 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:45:00.000Z",
-   "home": "Toulouse",
-   "away": "Paris Saint-Germain",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T16:15:00.000Z",

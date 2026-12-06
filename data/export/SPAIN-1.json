@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:39.140Z",
+ "updated": "2026-12-06T01:02:27.239Z",
  "standings": [
   {
    "position": 1,
@@ -626,15 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T20:00:00.000Z",
-   "home": "Alavés",
-   "away": "Espanyol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T13:00:00.000Z",
    "home": "Santander",
@@ -891,6 +882,15 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Alavés",
    "away": "Elche",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Getafe",
+   "away": "Levante",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

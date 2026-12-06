@@ -7,20 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-05T18:50:36.296Z",
+ "updated": "2026-12-06T01:02:25.115Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T09:30:00.000Z",
-   "home": "FC Tokyo",
-   "away": "Kawasaki Frontale",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T04:00:00.000Z",

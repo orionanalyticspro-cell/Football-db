@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-05T18:50:34.752Z",
+ "updated": "2026-12-06T01:02:23.969Z",
  "standings": [
   {
    "position": 1,
@@ -591,60 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Montpellier",
-   "away": "Nantes",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Clermont",
-   "away": "Metz",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Annecy",
-   "away": "Laval",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Grenoble",
-   "away": "Guingamp",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Boulogne",
-   "away": "Pau FC",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-04",
-   "kickoff_utc": "2026-12-04T19:00:00.000Z",
-   "home": "Dijon",
-   "away": "Sochaux",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T13:00:00.000Z",
