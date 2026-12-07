@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-06T18:49:12.474Z",
+ "updated": "2026-12-07T01:05:46.693Z",
  "standings": [
   {
    "position": 1,
@@ -626,42 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T13:00:00.000Z",
-   "home": "Santander",
-   "away": "La Coruna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T15:15:00.000Z",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T17:30:00.000Z",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T20:00:00.000Z",
-   "home": "Barcelona",
-   "away": "Celta Vigo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T11:00:00.000Z",
    "home": "Atlético Madrid",
@@ -891,6 +855,42 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Getafe",
    "away": "Levante",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Sevilla",
+   "away": "Santander",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

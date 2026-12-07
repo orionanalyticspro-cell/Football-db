@@ -7,38 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-06T18:49:10.105Z",
+ "updated": "2026-12-07T01:05:44.333Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T13:45:00.000Z",
-   "home": "Cracovia",
-   "away": "Widzew Lodz",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T16:30:00.000Z",
-   "home": "Motor Lublin",
-   "away": "Lech Poznan",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T19:15:00.000Z",
-   "home": "GKS Katowice",
-   "away": "Legia Warszawa",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T11:15:00.000Z",

@@ -7,20 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-06T18:49:04.002Z",
+ "updated": "2026-12-07T01:05:38.203Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T16:00:00.000Z",
-   "home": "Aarhus",
-   "away": "Randers FC",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T13:00:00.000Z",

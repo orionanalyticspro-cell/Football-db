@@ -7,56 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-06T18:49:08.623Z",
+ "updated": "2026-12-07T01:05:42.858Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T04:00:00.000Z",
-   "home": "Chiba",
-   "away": "Kashima Antlers",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T05:00:00.000Z",
-   "home": "Urawa Reds",
-   "away": "Nagoya Grampus",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T05:00:00.000Z",
-   "home": "Verdy",
-   "away": "Kyoto",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T06:00:00.000Z",
-   "home": "Cerezo Osaka",
-   "away": "Mito",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T06:00:00.000Z",
-   "home": "V-Varen Nagasaki",
-   "away": "Shimizu S-Pulse",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T05:00:00.000Z",

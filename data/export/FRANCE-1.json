@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-06T18:49:06.276Z",
+ "updated": "2026-12-07T01:05:40.476Z",
  "standings": [
   {
    "position": 1,
@@ -591,51 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T16:15:00.000Z",
-   "home": "Lille",
-   "away": "Auxerre",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T19:45:00.000Z",
-   "home": "Monaco",
-   "away": "Angers",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T19:45:00.000Z",
-   "home": "Lens",
-   "away": "Le Havre",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T19:45:00.000Z",
-   "home": "Strasbourg",
-   "away": "Lorient",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T19:45:00.000Z",
-   "home": "Paris FC",
-   "away": "Le Mans",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-06",
    "kickoff_utc": "2026-12-06T14:00:00.000Z",

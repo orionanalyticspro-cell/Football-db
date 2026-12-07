@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-06T18:49:05.398Z",
+ "updated": "2026-12-07T01:05:39.602Z",
  "standings": [
   {
    "position": 1,
@@ -692,24 +692,5 @@
    "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T15:00:00.000Z",
-   "home": "Tranmere",
-   "away": "Salford",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-05",
-   "kickoff_utc": "2026-12-05T15:00:00.000Z",
-   "home": "Walsall",
-   "away": "Crawley Town",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
