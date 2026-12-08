@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-08T07:16:02.146Z",
+ "updated": "2026-12-08T13:16:14.991Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,15 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-10",
+   "kickoff_utc": "2026-12-10T20:00:00.000Z",
+   "home": "Leicester",
+   "away": "Sheffield Wednesday",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

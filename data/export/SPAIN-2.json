@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-08T07:16:07.159Z",
+ "updated": "2026-12-08T13:16:22.808Z",
  "standings": [
   {
    "position": 1,
@@ -658,5 +658,33 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-09",
+   "kickoff_utc": "2026-12-09T20:00:00.000Z",
+   "home": "Granada",
+   "away": "Tenerife",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-09",
+   "kickoff_utc": "2026-12-09T20:00:00.000Z",
+   "home": "Castellon",
+   "away": "Eibar",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-09",
+   "kickoff_utc": "2026-12-09T20:00:00.000Z",
+   "home": "Andorra",
+   "away": "Mallorca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

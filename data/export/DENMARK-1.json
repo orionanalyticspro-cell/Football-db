@@ -6,20 +6,487 @@
   "country": "Denmark",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-08T07:16:01.365Z",
- "standings": [],
- "form": [],
- "recent": [],
- "upcoming": [
+ "season": "2026/2027",
+ "updated": "2026-12-08T13:16:13.830Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "Midtjylland",
+   "played": 17,
+   "won": 11,
+   "drawn": 6,
+   "lost": 0,
+   "goals_for": 34,
+   "goals_against": 18,
+   "goal_diff": 16,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "FC Copenhagen",
+   "played": 17,
+   "won": 10,
+   "drawn": 4,
+   "lost": 3,
+   "goals_for": 31,
+   "goals_against": 19,
+   "goal_diff": 12,
+   "points": 34,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Viborg",
+   "played": 17,
+   "won": 10,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 28,
+   "goals_against": 15,
+   "goal_diff": 13,
+   "points": 33,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Nordsjaelland",
+   "played": 17,
+   "won": 7,
+   "drawn": 6,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 20,
+   "goal_diff": 12,
+   "points": 27,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Brondby",
+   "played": 17,
+   "won": 7,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 26,
+   "goals_against": 26,
+   "goal_diff": 0,
+   "points": 24,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Odense",
+   "played": 17,
+   "won": 6,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 22,
+   "goals_against": 23,
+   "goal_diff": -1,
+   "points": 24,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Aarhus",
+   "played": 17,
+   "won": 5,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 26,
+   "goals_against": 24,
+   "goal_diff": 2,
+   "points": 22,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Horsens",
+   "played": 17,
+   "won": 5,
+   "drawn": 5,
+   "lost": 7,
+   "goals_for": 28,
+   "goals_against": 27,
+   "goal_diff": 1,
+   "points": 20,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Randers FC",
+   "played": 17,
+   "won": 4,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 17,
+   "goals_against": 29,
+   "goal_diff": -12,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Silkeborg",
+   "played": 17,
+   "won": 3,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 20,
+   "goals_against": 33,
+   "goal_diff": -13,
+   "points": 15,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Lyngby",
+   "played": 17,
+   "won": 2,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 22,
+   "goals_against": 35,
+   "goal_diff": -13,
+   "points": 12,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Sonderjyske",
+   "played": 17,
+   "won": 2,
+   "drawn": 4,
+   "lost": 11,
+   "goals_for": 21,
+   "goals_against": 38,
+   "goal_diff": -17,
+   "points": 10,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Aarhus",
+   "last5": "DWWWL"
+  },
+  {
+   "team": "Sonderjyske",
+   "last5": "LDLDL"
+  },
+  {
+   "team": "Randers FC",
+   "last5": "DWDLL"
+  },
+  {
+   "team": "Silkeborg",
+   "last5": "LLLWL"
+  },
+  {
+   "team": "Brondby",
+   "last5": "DDLLW"
+  },
+  {
+   "team": "Odense",
+   "last5": "DWWLW"
+  },
+  {
+   "team": "FC Copenhagen",
+   "last5": "DDLWW"
+  },
+  {
+   "team": "Midtjylland",
+   "last5": "WDWDW"
+  },
+  {
+   "team": "Horsens",
+   "last5": "DLWLL"
+  },
+  {
+   "team": "Nordsjaelland",
+   "last5": "DLWWL"
+  },
+  {
+   "team": "Viborg",
+   "last5": "WWDWW"
+  },
+  {
+   "team": "Lyngby",
+   "last5": "DLLLW"
+  }
+ ],
+ "recent": [
   {
    "date": "2026-12-07",
    "kickoff_utc": "2026-12-07T18:00:00.000Z",
    "home": "Viborg",
    "away": "Sonderjyske",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T17:00:00.000Z",
+   "home": "Horsens",
+   "away": "FC Copenhagen",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:00:00.000Z",
+   "home": "Brondby",
+   "away": "Odense",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Midtjylland",
+   "away": "Silkeborg",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Nordsjaelland",
+   "away": "Lyngby",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:00:00.000Z",
+   "home": "Aarhus",
+   "away": "Randers FC",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T18:00:00.000Z",
+   "home": "Odense",
+   "away": "Nordsjaelland",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T17:00:00.000Z",
+   "home": "Silkeborg",
+   "away": "Aarhus",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T15:00:00.000Z",
+   "home": "FC Copenhagen",
+   "away": "Midtjylland",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T13:00:00.000Z",
+   "home": "Randers FC",
+   "away": "Horsens",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T13:00:00.000Z",
+   "home": "Lyngby",
+   "away": "Viborg",
+   "home_goals": 2,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-27",
+   "kickoff_utc": "2026-11-27T18:00:00.000Z",
+   "home": "Sonderjyske",
+   "away": "Brondby",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T18:00:00.000Z",
+   "home": "Brondby",
+   "away": "Midtjylland",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T17:00:00.000Z",
+   "home": "Nordsjaelland",
+   "away": "FC Copenhagen",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T15:00:00.000Z",
+   "home": "Sonderjyske",
+   "away": "Odense",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": "Horsens",
+   "away": "Silkeborg",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": "Viborg",
+   "away": "Randers FC",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-20",
+   "kickoff_utc": "2026-11-20T18:00:00.000Z",
+   "home": "Aarhus",
+   "away": "Lyngby",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T17:00:00.000Z",
+   "home": "Midtjylland",
+   "away": "Sonderjyske",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T15:00:00.000Z",
+   "home": "Randers FC",
+   "away": "Nordsjaelland",
+   "home_goals": 1,
+   "away_goals": 6,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T13:00:00.000Z",
+   "home": "Aarhus",
+   "away": "Horsens",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T11:00:00.000Z",
+   "home": "FC Copenhagen",
+   "away": "Brondby",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T17:00:00.000Z",
+   "home": "Odense",
+   "away": "Viborg",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T18:00:00.000Z",
+   "home": "Silkeborg",
+   "away": "Lyngby",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-02",
+   "kickoff_utc": "2026-11-02T18:00:00.000Z",
+   "home": "Sonderjyske",
+   "away": "FC Copenhagen",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T17:00:00.000Z",
+   "home": "Brondby",
+   "away": "Aarhus",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T15:00:00.000Z",
+   "home": "Nordsjaelland",
+   "away": "Midtjylland",
+   "home_goals": 2,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T13:00:00.000Z",
+   "home": "Odense",
+   "away": "Silkeborg",
+   "home_goals": 4,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-01",
+   "kickoff_utc": "2026-11-01T13:00:00.000Z",
+   "home": "Viborg",
+   "away": "Horsens",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-10-30",
+   "kickoff_utc": "2026-10-30T18:00:00.000Z",
+   "home": "Lyngby",
+   "away": "Randers FC",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
   }
- ]
+ ],
+ "upcoming": []
 }

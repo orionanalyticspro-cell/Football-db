@@ -6,20 +6,793 @@
   "country": "Argentina",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-08T07:16:00.229Z",
- "standings": [],
- "form": [],
- "recent": [],
- "upcoming": [
+ "season": "2026",
+ "updated": "2026-12-08T13:16:12.152Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "Rosario Central",
+   "played": 38,
+   "won": 21,
+   "drawn": 10,
+   "lost": 7,
+   "goals_for": 57,
+   "goals_against": 34,
+   "goal_diff": 23,
+   "points": 73,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "River Plate",
+   "played": 39,
+   "won": 22,
+   "drawn": 5,
+   "lost": 12,
+   "goals_for": 59,
+   "goals_against": 32,
+   "goal_diff": 27,
+   "points": 71,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Boca Juniors",
+   "played": 36,
+   "won": 18,
+   "drawn": 14,
+   "lost": 4,
+   "goals_for": 49,
+   "goals_against": 26,
+   "goal_diff": 23,
+   "points": 68,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Argentinos Jrs",
+   "played": 36,
+   "won": 18,
+   "drawn": 11,
+   "lost": 7,
+   "goals_for": 41,
+   "goals_against": 30,
+   "goal_diff": 11,
+   "points": 65,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Gimnasia L.P.",
+   "played": 36,
+   "won": 18,
+   "drawn": 8,
+   "lost": 10,
+   "goals_for": 47,
+   "goals_against": 43,
+   "goal_diff": 4,
+   "points": 62,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Velez Sarsfield",
+   "played": 35,
+   "won": 15,
+   "drawn": 15,
+   "lost": 5,
+   "goals_for": 46,
+   "goals_against": 32,
+   "goal_diff": 14,
+   "points": 60,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Belgrano",
+   "played": 37,
+   "won": 16,
+   "drawn": 11,
+   "lost": 10,
+   "goals_for": 43,
+   "goals_against": 34,
+   "goal_diff": 9,
+   "points": 59,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Instituto",
+   "played": 34,
+   "won": 17,
+   "drawn": 7,
+   "lost": 10,
+   "goals_for": 45,
+   "goals_against": 34,
+   "goal_diff": 11,
+   "points": 58,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Ind. Rivadavia",
+   "played": 34,
+   "won": 16,
+   "drawn": 9,
+   "lost": 9,
+   "goals_for": 51,
+   "goals_against": 43,
+   "goal_diff": 8,
+   "points": 57,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Barracas Central",
+   "played": 34,
+   "won": 13,
+   "drawn": 12,
+   "lost": 9,
+   "goals_for": 35,
+   "goals_against": 30,
+   "goal_diff": 5,
+   "points": 51,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Independiente",
+   "played": 36,
+   "won": 13,
+   "drawn": 12,
+   "lost": 11,
+   "goals_for": 43,
+   "goals_against": 46,
+   "goal_diff": -3,
+   "points": 51,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Estudiantes L.P.",
+   "played": 32,
+   "won": 13,
+   "drawn": 8,
+   "lost": 11,
+   "goals_for": 40,
+   "goals_against": 29,
+   "goal_diff": 11,
+   "points": 47,
+   "flag": null
+  },
+  {
+   "position": 13,
+   "team": "Lanus",
+   "played": 33,
+   "won": 12,
+   "drawn": 11,
+   "lost": 10,
+   "goals_for": 37,
+   "goals_against": 32,
+   "goal_diff": 5,
+   "points": 47,
+   "flag": null
+  },
+  {
+   "position": 14,
+   "team": "Defensa y Justicia",
+   "played": 33,
+   "won": 12,
+   "drawn": 11,
+   "lost": 10,
+   "goals_for": 39,
+   "goals_against": 37,
+   "goal_diff": 2,
+   "points": 47,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "Huracan",
+   "played": 35,
+   "won": 11,
+   "drawn": 13,
+   "lost": 11,
+   "goals_for": 33,
+   "goals_against": 32,
+   "goal_diff": 1,
+   "points": 46,
+   "flag": null
+  },
+  {
+   "position": 16,
+   "team": "Union de Santa Fe",
+   "played": 34,
+   "won": 12,
+   "drawn": 9,
+   "lost": 13,
+   "goals_for": 50,
+   "goals_against": 47,
+   "goal_diff": 3,
+   "points": 45,
+   "flag": null
+  },
+  {
+   "position": 17,
+   "team": "San Lorenzo",
+   "played": 33,
+   "won": 10,
+   "drawn": 12,
+   "lost": 11,
+   "goals_for": 24,
+   "goals_against": 31,
+   "goal_diff": -7,
+   "points": 42,
+   "flag": null
+  },
+  {
+   "position": 18,
+   "team": "Gimnasia Mendoza",
+   "played": 33,
+   "won": 11,
+   "drawn": 8,
+   "lost": 14,
+   "goals_for": 33,
+   "goals_against": 42,
+   "goal_diff": -9,
+   "points": 41,
+   "flag": null
+  },
+  {
+   "position": 19,
+   "team": "Racing Club",
+   "played": 34,
+   "won": 10,
+   "drawn": 10,
+   "lost": 14,
+   "goals_for": 35,
+   "goals_against": 40,
+   "goal_diff": -5,
+   "points": 40,
+   "flag": null
+  },
+  {
+   "position": 20,
+   "team": "Sarmiento Junin",
+   "played": 32,
+   "won": 12,
+   "drawn": 4,
+   "lost": 16,
+   "goals_for": 36,
+   "goals_against": 44,
+   "goal_diff": -8,
+   "points": 40,
+   "flag": null
+  },
+  {
+   "position": 21,
+   "team": "Tigre",
+   "played": 32,
+   "won": 9,
+   "drawn": 12,
+   "lost": 11,
+   "goals_for": 34,
+   "goals_against": 31,
+   "goal_diff": 3,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 22,
+   "team": "Talleres Cordoba",
+   "played": 33,
+   "won": 10,
+   "drawn": 9,
+   "lost": 14,
+   "goals_for": 34,
+   "goals_against": 37,
+   "goal_diff": -3,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 23,
+   "team": "Newells Old Boys",
+   "played": 33,
+   "won": 8,
+   "drawn": 15,
+   "lost": 10,
+   "goals_for": 33,
+   "goals_against": 42,
+   "goal_diff": -9,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 24,
+   "team": "Platense",
+   "played": 32,
+   "won": 8,
+   "drawn": 12,
+   "lost": 12,
+   "goals_for": 28,
+   "goals_against": 35,
+   "goal_diff": -7,
+   "points": 36,
+   "flag": null
+  },
+  {
+   "position": 25,
+   "team": "Banfield",
+   "played": 32,
+   "won": 8,
+   "drawn": 9,
+   "lost": 15,
+   "goals_for": 35,
+   "goals_against": 44,
+   "goal_diff": -9,
+   "points": 33,
+   "flag": null
+  },
+  {
+   "position": 26,
+   "team": "Atl. Tucuman",
+   "played": 32,
+   "won": 7,
+   "drawn": 11,
+   "lost": 14,
+   "goals_for": 31,
+   "goals_against": 37,
+   "goal_diff": -6,
+   "points": 32,
+   "flag": null
+  },
+  {
+   "position": 27,
+   "team": "Central Cordoba",
+   "played": 32,
+   "won": 6,
+   "drawn": 9,
+   "lost": 17,
+   "goals_for": 23,
+   "goals_against": 47,
+   "goal_diff": -24,
+   "points": 27,
+   "flag": null
+  },
+  {
+   "position": 28,
+   "team": "Dep. Riestra",
+   "played": 32,
+   "won": 3,
+   "drawn": 14,
+   "lost": 15,
+   "goals_for": 16,
+   "goals_against": 31,
+   "goal_diff": -15,
+   "points": 23,
+   "flag": null
+  },
+  {
+   "position": 29,
+   "team": "Aldosivi",
+   "played": 32,
+   "won": 3,
+   "drawn": 10,
+   "lost": 19,
+   "goals_for": 22,
+   "goals_against": 45,
+   "goal_diff": -23,
+   "points": 19,
+   "flag": null
+  },
+  {
+   "position": 30,
+   "team": "Estudiantes Rio Cuarto",
+   "played": 32,
+   "won": 3,
+   "drawn": 5,
+   "lost": 24,
+   "goals_for": 15,
+   "goals_against": 47,
+   "goal_diff": -32,
+   "points": 14,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Union de Santa Fe",
+   "last5": "WDWDL"
+  },
+  {
+   "team": "Velez Sarsfield",
+   "last5": "DWLDW"
+  },
+  {
+   "team": "Argentinos Jrs",
+   "last5": "LLWWW"
+  },
+  {
+   "team": "Racing Club",
+   "last5": "LWLDL"
+  },
+  {
+   "team": "Lanus",
+   "last5": "LDDDW"
+  },
+  {
+   "team": "Boca Juniors",
+   "last5": "LDWWW"
+  },
+  {
+   "team": "Newells Old Boys",
+   "last5": "DDDDW"
+  },
+  {
+   "team": "Independiente",
+   "last5": "LDWWD"
+  },
+  {
+   "team": "San Lorenzo",
+   "last5": "LDDWW"
+  },
+  {
+   "team": "River Plate",
+   "last5": "WWWWL"
+  },
+  {
+   "team": "Belgrano",
+   "last5": "LLDLL"
+  },
+  {
+   "team": "Tigre",
+   "last5": "WWLDL"
+  },
+  {
+   "team": "Estudiantes L.P.",
+   "last5": "DDLLD"
+  },
+  {
+   "team": "Gimnasia L.P.",
+   "last5": "DDWWW"
+  },
+  {
+   "team": "Rosario Central",
+   "last5": "WDWWW"
+  },
+  {
+   "team": "Banfield",
+   "last5": "DLDLW"
+  },
+  {
+   "team": "Defensa y Justicia",
+   "last5": "LLDWL"
+  },
+  {
+   "team": "Aldosivi",
+   "last5": "LLWLL"
+  },
+  {
+   "team": "Huracan",
+   "last5": "LWLLL"
+  },
+  {
+   "team": "Sarmiento Junin",
+   "last5": "LLLDD"
+  },
+  {
+   "team": "Atl. Tucuman",
+   "last5": "DLWLD"
+  },
+  {
+   "team": "Talleres Cordoba",
+   "last5": "DWLLD"
+  },
+  {
+   "team": "Central Cordoba",
+   "last5": "DLLLD"
+  },
+  {
+   "team": "Platense",
+   "last5": "WWWLD"
+  },
+  {
+   "team": "Barracas Central",
+   "last5": "DWWDW"
+  },
+  {
+   "team": "Instituto",
+   "last5": "LWDDW"
+  },
+  {
+   "team": "Dep. Riestra",
+   "last5": "LLLDL"
+  },
+  {
+   "team": "Ind. Rivadavia",
+   "last5": "LDWLD"
+  },
+  {
+   "team": "Gimnasia Mendoza",
+   "last5": "LDDLL"
+  },
+  {
+   "team": "Estudiantes Rio Cuarto",
+   "last5": "LLLWL"
+  }
+ ],
+ "recent": [
   {
    "date": "2026-12-07",
    "kickoff_utc": "2026-12-07T01:00:00.000Z",
    "home": "Rosario Central",
    "away": "Boca Juniors",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T22:00:00.000Z",
+   "home": "River Plate",
+   "away": "Independiente",
+   "home_goals": 6,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T23:30:00.000Z",
+   "home": "Boca Juniors",
+   "away": "Gimnasia L.P.",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T20:00:00.000Z",
+   "home": "Rosario Central",
+   "away": "Barracas Central",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T01:00:00.000Z",
+   "home": "Instituto",
+   "away": "River Plate",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T23:00:00.000Z",
+   "home": "Velez Sarsfield",
+   "away": "Independiente",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-26",
+   "kickoff_utc": "2026-11-26T00:00:00.000Z",
+   "home": "Boca Juniors",
+   "away": "Ind. Rivadavia",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T20:00:00.000Z",
+   "home": "Gimnasia L.P.",
+   "away": "Newells Old Boys",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T01:00:00.000Z",
+   "home": "Instituto",
+   "away": "Huracan",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T22:00:00.000Z",
+   "home": "River Plate",
+   "away": "Lanus",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T19:00:00.000Z",
+   "home": "Rosario Central",
+   "away": "Gimnasia Mendoza",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T20:00:00.000Z",
+   "home": "Argentinos Jrs",
+   "away": "Independiente",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T18:00:00.000Z",
+   "home": "Defensa y Justicia",
+   "away": "Barracas Central",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-20",
+   "kickoff_utc": "2026-11-20T23:00:00.000Z",
+   "home": "Velez Sarsfield",
+   "away": "Belgrano",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T22:30:00.000Z",
+   "home": "Central Cordoba",
+   "away": "Lanus",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T01:00:00.000Z",
+   "home": "Instituto",
+   "away": "Newells Old Boys",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T20:30:00.000Z",
+   "home": "Argentinos Jrs",
+   "away": "Huracan",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T20:30:00.000Z",
+   "home": "Boca Juniors",
+   "away": "Defensa y Justicia",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T20:30:00.000Z",
+   "home": "Rosario Central",
+   "away": "Estudiantes Rio Cuarto",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T18:00:00.000Z",
+   "home": "Talleres Cordoba",
+   "away": "Estudiantes L.P.",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T18:00:00.000Z",
+   "home": "Gimnasia Mendoza",
+   "away": "Ind. Rivadavia",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T01:00:00.000Z",
+   "home": "Tigre",
+   "away": "Sarmiento Junin",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-07",
+   "kickoff_utc": "2026-11-07T01:00:00.000Z",
+   "home": "Banfield",
+   "away": "Atl. Tucuman",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T22:15:00.000Z",
+   "home": "Union de Santa Fe",
+   "away": "Velez Sarsfield",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T22:15:00.000Z",
+   "home": "Independiente",
+   "away": "Dep. Riestra",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T22:15:00.000Z",
+   "home": "San Lorenzo",
+   "away": "Platense",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-06",
+   "kickoff_utc": "2026-11-06T18:00:00.000Z",
+   "home": "Barracas Central",
+   "away": "Racing Club",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-05",
+   "kickoff_utc": "2026-11-05T22:15:00.000Z",
+   "home": "Gimnasia L.P.",
+   "away": "Belgrano",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-05",
+   "kickoff_utc": "2026-11-05T18:00:00.000Z",
+   "home": "Aldosivi",
+   "away": "River Plate",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-03",
+   "kickoff_utc": "2026-11-03T00:15:00.000Z",
+   "home": "Atl. Tucuman",
+   "away": "Argentinos Jrs",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
   }
- ]
+ ],
+ "upcoming": []
 }

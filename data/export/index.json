@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T07:16:07.940Z",
+ "updated": "2026-12-08T13:16:24.000Z",
  "competitions": [
   {
    "code": "ARGENTINA-1",
    "name": "Liga Profesional",
    "country": "Argentina",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 30
   },
   {
    "code": "AUSTRIA-1",
@@ -54,8 +54,8 @@
    "name": "Superliga",
    "country": "Denmark",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 12
   },
   {
    "code": "ECUADOR-1",
@@ -182,8 +182,8 @@
    "name": "J1 League",
    "country": "Japan",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 20
   },
   {
    "code": "MEXICO-1",
@@ -206,8 +206,8 @@
    "name": "Eliteserien",
    "country": "Norway",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 16
   },
   {
    "code": "PARAGUAY-1",
@@ -222,8 +222,8 @@
    "name": "Ekstraklasa",
    "country": "Poland",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 18
   },
   {
    "code": "PORTUGAL-1",
@@ -238,8 +238,8 @@
    "name": "Superliga",
    "country": "Romania",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 16
   },
   {
    "code": "RUSSIA-1",
@@ -310,8 +310,8 @@
    "name": "Super League",
    "country": "Switzerland",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 12
   },
   {
    "code": "TURKEY-1",
@@ -326,8 +326,8 @@
    "name": "MLS",
    "country": "USA",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 30
   }
  ]
 }
