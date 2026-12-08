@@ -7,69 +7,69 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:50.642Z",
+ "updated": "2026-12-08T01:08:27.176Z",
  "standings": [
   {
    "position": 1,
    "team": "PSV Eindhoven",
-   "played": 14,
-   "won": 10,
+   "played": 15,
+   "won": 11,
    "drawn": 2,
    "lost": 2,
-   "goals_for": 48,
-   "goals_against": 16,
-   "goal_diff": 32,
-   "points": 32,
+   "goals_for": 50,
+   "goals_against": 17,
+   "goal_diff": 33,
+   "points": 35,
    "flag": null
   },
   {
    "position": 2,
-   "team": "Twente",
-   "played": 14,
+   "team": "Ajax",
+   "played": 15,
    "won": 9,
-   "drawn": 3,
-   "lost": 2,
-   "goals_for": 33,
-   "goals_against": 13,
-   "goal_diff": 20,
-   "points": 30,
+   "drawn": 5,
+   "lost": 1,
+   "goals_for": 40,
+   "goals_against": 16,
+   "goal_diff": 24,
+   "points": 32,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Ajax",
-   "played": 14,
-   "won": 8,
-   "drawn": 5,
-   "lost": 1,
-   "goals_for": 36,
+   "team": "Twente",
+   "played": 15,
+   "won": 9,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 35,
    "goals_against": 16,
-   "goal_diff": 20,
-   "points": 29,
+   "goal_diff": 19,
+   "points": 30,
    "flag": null
   },
   {
    "position": 4,
-   "team": "AZ Alkmaar",
-   "played": 14,
-   "won": 8,
+   "team": "Heerenveen",
+   "played": 15,
+   "won": 9,
    "drawn": 3,
    "lost": 3,
-   "goals_for": 30,
-   "goals_against": 18,
+   "goals_for": 31,
+   "goals_against": 19,
    "goal_diff": 12,
-   "points": 27,
+   "points": 30,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Heerenveen",
-   "played": 14,
+   "team": "AZ Alkmaar",
+   "played": 15,
    "won": 8,
    "drawn": 3,
-   "lost": 3,
-   "goals_for": 29,
-   "goals_against": 18,
+   "lost": 4,
+   "goals_for": 31,
+   "goals_against": 20,
    "goal_diff": 11,
    "points": 27,
    "flag": null
@@ -77,57 +77,96 @@
   {
    "position": 6,
    "team": "Feyenoord",
-   "played": 14,
+   "played": 15,
    "won": 7,
    "drawn": 5,
-   "lost": 2,
+   "lost": 3,
    "goals_for": 39,
-   "goals_against": 21,
-   "goal_diff": 18,
+   "goals_against": 22,
+   "goal_diff": 17,
    "points": 26,
    "flag": null
   },
   {
    "position": 7,
    "team": "For Sittard",
-   "played": 14,
+   "played": 15,
    "won": 6,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 3,
    "goals_for": 22,
    "goals_against": 22,
    "goal_diff": 0,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Cambuur",
-   "played": 14,
+   "team": "Go Ahead Eagles",
+   "played": 15,
    "won": 5,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 5,
-   "goals_for": 30,
-   "goals_against": 31,
-   "goal_diff": -1,
-   "points": 19,
+   "goals_for": 27,
+   "goals_against": 34,
+   "goal_diff": -7,
+   "points": 20,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Go Ahead Eagles",
-   "played": 14,
-   "won": 4,
-   "drawn": 5,
-   "lost": 5,
-   "goals_for": 24,
-   "goals_against": 32,
-   "goal_diff": -8,
-   "points": 17,
+   "team": "Cambuur",
+   "played": 15,
+   "won": 5,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 31,
+   "goals_against": 33,
+   "goal_diff": -2,
+   "points": 19,
    "flag": null
   },
   {
    "position": 10,
+   "team": "Groningen",
+   "played": 15,
+   "won": 4,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 32,
+   "goals_against": 33,
+   "goal_diff": -1,
+   "points": 17,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Nijmegen",
+   "played": 15,
+   "won": 4,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 24,
+   "goals_against": 26,
+   "goal_diff": -2,
+   "points": 17,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Zwolle",
+   "played": 15,
+   "won": 4,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 17,
+   "goals_against": 26,
+   "goal_diff": -9,
+   "points": 17,
+   "flag": null
+  },
+  {
+   "position": 13,
    "team": "Excelsior",
    "played": 14,
    "won": 5,
@@ -140,81 +179,42 @@
    "flag": null
   },
   {
-   "position": 11,
-   "team": "Groningen",
-   "played": 14,
-   "won": 4,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 31,
-   "goals_against": 32,
-   "goal_diff": -1,
-   "points": 16,
-   "flag": null
-  },
-  {
-   "position": 12,
-   "team": "Zwolle",
-   "played": 14,
-   "won": 4,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 17,
-   "goals_against": 26,
-   "goal_diff": -9,
-   "points": 16,
-   "flag": null
-  },
-  {
-   "position": 13,
+   "position": 14,
    "team": "Utrecht",
-   "played": 14,
+   "played": 15,
    "won": 4,
    "drawn": 3,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 27,
-   "goals_against": 40,
-   "goal_diff": -13,
+   "goals_against": 44,
+   "goal_diff": -17,
    "points": 15,
-   "flag": null
-  },
-  {
-   "position": 14,
-   "team": "Nijmegen",
-   "played": 14,
-   "won": 3,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 21,
-   "goals_against": 26,
-   "goal_diff": -5,
-   "points": 14,
    "flag": null
   },
   {
    "position": 15,
    "team": "Sparta Rotterdam",
-   "played": 14,
+   "played": 15,
    "won": 3,
    "drawn": 4,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 24,
-   "goals_against": 36,
-   "goal_diff": -12,
+   "goals_against": 39,
+   "goal_diff": -15,
    "points": 13,
    "flag": null
   },
   {
    "position": 16,
    "team": "Telstar",
-   "played": 14,
+   "played": 15,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 8,
-   "goals_for": 19,
-   "goals_against": 29,
+   "goals_for": 20,
+   "goals_against": 30,
    "goal_diff": -10,
-   "points": 10,
+   "points": 11,
    "flag": null
   },
   {
@@ -233,69 +233,69 @@
   {
    "position": 18,
    "team": "Willem II",
-   "played": 14,
-   "won": 0,
+   "played": 15,
+   "won": 1,
    "drawn": 4,
    "lost": 10,
-   "goals_for": 13,
+   "goals_for": 14,
    "goals_against": 43,
-   "goal_diff": -30,
-   "points": 4,
+   "goal_diff": -29,
+   "points": 7,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Groningen",
-   "last5": "DLLLD"
+   "last5": "DDLLL"
   },
   {
    "team": "Feyenoord",
-   "last5": "DLLDD"
+   "last5": "LDLLD"
   },
   {
    "team": "Willem II",
-   "last5": "DLDLL"
+   "last5": "WDLDL"
   },
   {
    "team": "Nijmegen",
-   "last5": "LLWLD"
+   "last5": "WLLWL"
   },
   {
    "team": "Twente",
-   "last5": "WWDWW"
+   "last5": "LWWDW"
   },
   {
    "team": "AZ Alkmaar",
-   "last5": "DWWLL"
+   "last5": "LDWWL"
   },
   {
    "team": "PSV Eindhoven",
-   "last5": "WWWWD"
+   "last5": "WWWWW"
   },
   {
    "team": "Sparta Rotterdam",
-   "last5": "DLLWL"
+   "last5": "LDLLW"
   },
   {
    "team": "Go Ahead Eagles",
-   "last5": "LLWLW"
+   "last5": "WLLWL"
   },
   {
    "team": "For Sittard",
-   "last5": "LWDDW"
+   "last5": "DLWDD"
   },
   {
    "team": "Utrecht",
-   "last5": "WLLLD"
+   "last5": "LWLLL"
   },
   {
    "team": "Zwolle",
-   "last5": "DWDWD"
+   "last5": "DDWDW"
   },
   {
    "team": "Ajax",
-   "last5": "DWDWW"
+   "last5": "WDWDW"
   },
   {
    "team": "Heerenveen",
@@ -307,11 +307,11 @@
   },
   {
    "team": "Telstar",
-   "last5": "LLDWL"
+   "last5": "DLLDW"
   },
   {
    "team": "Cambuur",
-   "last5": "DWLWW"
+   "last5": "LDWLW"
   },
   {
    "team": "Den Haag",
@@ -319,6 +319,78 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:30:00.000Z",
+   "home": "Go Ahead Eagles",
+   "away": "Twente",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:30:00.000Z",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "home_goals": 4,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:15:00.000Z",
+   "home": "Heerenveen",
+   "away": "Cambuur",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T20:00:00.000Z",
+   "home": "For Sittard",
+   "away": "Zwolle",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:00:00.000Z",
+   "home": "AZ Alkmaar",
+   "away": "PSV Eindhoven",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:45:00.000Z",
+   "home": "Sparta Rotterdam",
+   "away": "Nijmegen",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:30:00.000Z",
+   "home": "Willem II",
+   "away": "Feyenoord",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:00:00.000Z",
+   "home": "Telstar",
+   "away": "Groningen",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T19:00:00.000Z",
@@ -516,116 +588,7 @@
    "home_goals": 2,
    "away_goals": 2,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T11:15:00.000Z",
-   "home": "Heerenveen",
-   "away": "Feyenoord",
-   "home_goals": 5,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T20:00:00.000Z",
-   "home": "Excelsior",
-   "away": "Go Ahead Eagles",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T17:45:00.000Z",
-   "home": "Den Haag",
-   "away": "Sparta Rotterdam",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:30:00.000Z",
-   "home": "For Sittard",
-   "away": "Telstar",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Willem II",
-   "away": "Zwolle",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T15:45:00.000Z",
-   "home": "Groningen",
-   "away": "Sparta Rotterdam",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T13:30:00.000Z",
-   "home": "Excelsior",
-   "away": "Twente",
-   "home_goals": 0,
-   "away_goals": 9,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T13:30:00.000Z",
-   "home": "Telstar",
-   "away": "Utrecht",
-   "home_goals": 4,
-   "away_goals": 2,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:15:00.000Z",
-   "home": "Heerenveen",
-   "away": "Cambuur",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:30:00.000Z",
-   "home": "Go Ahead Eagles",
-   "away": "Twente",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:30:00.000Z",
-   "home": "Ajax",
-   "away": "Utrecht",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:45:00.000Z",
-   "home": "Den Haag",
-   "away": "Excelsior",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

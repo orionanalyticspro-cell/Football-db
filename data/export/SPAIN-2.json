@@ -7,386 +7,485 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:53.270Z",
+ "updated": "2026-12-08T01:08:30.353Z",
  "standings": [
   {
    "position": 1,
    "team": "Almeria",
-   "played": 16,
+   "played": 17,
    "won": 12,
    "drawn": 2,
-   "lost": 2,
+   "lost": 3,
    "goals_for": 30,
-   "goals_against": 13,
-   "goal_diff": 17,
+   "goals_against": 15,
+   "goal_diff": 15,
    "points": 38,
    "flag": null
   },
   {
    "position": 2,
    "team": "Castellon",
-   "played": 15,
-   "won": 10,
+   "played": 16,
+   "won": 11,
    "drawn": 4,
    "lost": 1,
-   "goals_for": 26,
+   "goals_for": 28,
    "goals_against": 5,
-   "goal_diff": 21,
-   "points": 34,
+   "goal_diff": 23,
+   "points": 37,
    "flag": null
   },
   {
    "position": 3,
    "team": "Granada",
-   "played": 15,
+   "played": 16,
    "won": 9,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
    "goals_for": 25,
    "goals_against": 16,
    "goal_diff": 9,
-   "points": 30,
+   "points": 31,
    "flag": null
   },
   {
    "position": 4,
    "team": "Girona",
-   "played": 16,
-   "won": 8,
+   "played": 17,
+   "won": 9,
    "drawn": 3,
    "lost": 5,
-   "goals_for": 28,
+   "goals_for": 30,
    "goals_against": 17,
-   "goal_diff": 11,
-   "points": 27,
+   "goal_diff": 13,
+   "points": 30,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Eibar",
-   "played": 15,
-   "won": 8,
+   "team": "Burgos",
+   "played": 17,
+   "won": 9,
    "drawn": 3,
-   "lost": 4,
-   "goals_for": 26,
-   "goals_against": 17,
-   "goal_diff": 9,
-   "points": 27,
+   "lost": 5,
+   "goals_for": 25,
+   "goals_against": 23,
+   "goal_diff": 2,
+   "points": 30,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Burgos",
-   "played": 16,
-   "won": 8,
-   "drawn": 3,
-   "lost": 5,
-   "goals_for": 21,
-   "goals_against": 20,
-   "goal_diff": 1,
-   "points": 27,
+   "team": "Cordoba",
+   "played": 17,
+   "won": 9,
+   "drawn": 2,
+   "lost": 6,
+   "goals_for": 35,
+   "goals_against": 27,
+   "goal_diff": 8,
+   "points": 29,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Cordoba",
+   "team": "Eibar",
    "played": 16,
    "won": 8,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 31,
-   "goals_against": 26,
-   "goal_diff": 5,
-   "points": 26,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 26,
+   "goals_against": 17,
+   "goal_diff": 9,
+   "points": 28,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Las Palmas",
+   "team": "Mallorca",
    "played": 16,
-   "won": 8,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 25,
-   "goals_against": 23,
-   "goal_diff": 2,
-   "points": 26,
+   "won": 7,
+   "drawn": 7,
+   "lost": 2,
+   "goals_for": 19,
+   "goals_against": 10,
+   "goal_diff": 9,
+   "points": 28,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Mallorca",
-   "played": 15,
-   "won": 6,
-   "drawn": 7,
-   "lost": 2,
-   "goals_for": 18,
-   "goals_against": 10,
-   "goal_diff": 8,
-   "points": 25,
+   "team": "Las Palmas",
+   "played": 17,
+   "won": 8,
+   "drawn": 2,
+   "lost": 7,
+   "goals_for": 26,
+   "goals_against": 27,
+   "goal_diff": -1,
+   "points": 26,
    "flag": null
   },
   {
    "position": 10,
    "team": "Sp Gijon",
-   "played": 16,
+   "played": 17,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
    "goals_for": 16,
    "goals_against": 20,
    "goal_diff": -4,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 11,
    "team": "Valladolid",
-   "played": 16,
+   "played": 17,
    "won": 6,
    "drawn": 4,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 26,
-   "goals_against": 23,
-   "goal_diff": 3,
+   "goals_against": 25,
+   "goal_diff": 1,
    "points": 22,
    "flag": null
   },
   {
    "position": 12,
    "team": "Oviedo",
-   "played": 16,
+   "played": 17,
    "won": 6,
    "drawn": 4,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 22,
-   "goals_against": 23,
-   "goal_diff": -1,
+   "goals_against": 24,
+   "goal_diff": -2,
    "points": 22,
    "flag": null
   },
   {
    "position": 13,
    "team": "Sabadell",
-   "played": 16,
+   "played": 17,
    "won": 4,
-   "drawn": 8,
+   "drawn": 9,
    "lost": 4,
    "goals_for": 13,
    "goals_against": 14,
    "goal_diff": -1,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
    "position": 14,
    "team": "Eldense",
-   "played": 16,
+   "played": 17,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 8,
-   "goals_for": 18,
-   "goals_against": 23,
+   "goals_for": 19,
+   "goals_against": 24,
    "goal_diff": -5,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
    "position": 15,
    "team": "Tenerife",
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 4,
-   "goals_for": 17,
-   "goals_against": 21,
+   "goals_for": 18,
+   "goals_against": 22,
    "goal_diff": -4,
-   "points": 19,
+   "points": 20,
    "flag": null
   },
   {
    "position": 16,
    "team": "Leganes",
-   "played": 16,
+   "played": 17,
    "won": 5,
    "drawn": 4,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 17,
-   "goals_against": 25,
-   "goal_diff": -8,
+   "goals_against": 27,
+   "goal_diff": -10,
    "points": 19,
    "flag": null
   },
   {
    "position": 17,
    "team": "Albacete",
-   "played": 16,
+   "played": 17,
    "won": 5,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 10,
    "goals_for": 18,
    "goals_against": 25,
    "goal_diff": -7,
-   "points": 16,
+   "points": 17,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Celta B",
-   "played": 16,
-   "won": 3,
-   "drawn": 6,
-   "lost": 7,
-   "goals_for": 22,
-   "goals_against": 29,
-   "goal_diff": -7,
-   "points": 15,
+   "team": "Sociedad B",
+   "played": 17,
+   "won": 4,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 20,
+   "goals_against": 30,
+   "goal_diff": -10,
+   "points": 16,
    "flag": null
   },
   {
    "position": 19,
-   "team": "Cadiz",
-   "played": 16,
+   "team": "Celta B",
+   "played": 17,
    "won": 3,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 8,
-   "goals_for": 21,
-   "goals_against": 22,
-   "goal_diff": -1,
-   "points": 14,
+   "goals_for": 22,
+   "goals_against": 30,
+   "goal_diff": -8,
+   "points": 15,
    "flag": null
   },
   {
    "position": 20,
-   "team": "Sociedad B",
-   "played": 16,
+   "team": "Cadiz",
+   "played": 17,
    "won": 3,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 9,
-   "goals_for": 18,
-   "goals_against": 30,
-   "goal_diff": -12,
-   "points": 13,
+   "goals_for": 24,
+   "goals_against": 26,
+   "goal_diff": -2,
+   "points": 14,
    "flag": null
   },
   {
    "position": 21,
    "team": "Andorra",
-   "played": 15,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 2,
    "lost": 10,
-   "goals_for": 20,
+   "goals_for": 21,
    "goals_against": 31,
-   "goal_diff": -11,
-   "points": 11,
+   "goal_diff": -10,
+   "points": 14,
    "flag": null
   },
   {
    "position": 22,
    "team": "Ceuta",
-   "played": 16,
+   "played": 17,
    "won": 1,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 13,
    "goals_for": 13,
    "goals_against": 38,
    "goal_diff": -25,
-   "points": 5,
+   "points": 6,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Girona",
-   "last5": "LWWLL"
+   "last5": "WLWWL"
   },
   {
    "team": "Las Palmas",
-   "last5": "WWLWW"
+   "last5": "LWWLW"
   },
   {
    "team": "Leganes",
-   "last5": "DWWLL"
+   "last5": "LDWWL"
   },
   {
    "team": "Mallorca",
-   "last5": "DDDWD"
+   "last5": "WDDDW"
   },
   {
    "team": "Valladolid",
-   "last5": "WDLWW"
+   "last5": "LWDLW"
   },
   {
    "team": "Oviedo",
-   "last5": "DLLWL"
+   "last5": "LDLLW"
   },
   {
    "team": "Granada",
-   "last5": "WDWWW"
+   "last5": "DWDWW"
   },
   {
    "team": "Albacete",
-   "last5": "WLWWW"
+   "last5": "DWLWW"
   },
   {
    "team": "Cordoba",
-   "last5": "WWDWD"
+   "last5": "WWWDW"
   },
   {
    "team": "Cadiz",
-   "last5": "LWDLL"
+   "last5": "LLWDL"
   },
   {
    "team": "Eibar",
-   "last5": "WLDDL"
+   "last5": "DWLDD"
   },
   {
    "team": "Castellon",
-   "last5": "DWWDW"
+   "last5": "WDWWD"
   },
   {
    "team": "Almeria",
-   "last5": "WWWWD"
+   "last5": "LWWWW"
   },
   {
    "team": "Sp Gijon",
-   "last5": "LLDLW"
+   "last5": "DLLDL"
   },
   {
    "team": "Burgos",
-   "last5": "LWLWD"
+   "last5": "WLWLW"
   },
   {
    "team": "Eldense",
-   "last5": "WLWLL"
+   "last5": "DWLWL"
   },
   {
    "team": "Tenerife",
-   "last5": "LDWDD"
+   "last5": "DLDWD"
   },
   {
    "team": "Ceuta",
-   "last5": "LLLLL"
+   "last5": "DLLLL"
   },
   {
    "team": "Sociedad B",
-   "last5": "LLDDW"
+   "last5": "WLLDD"
   },
   {
    "team": "Andorra",
-   "last5": "LLLDL"
+   "last5": "WLLLD"
   },
   {
    "team": "Celta B",
-   "last5": "DDLLD"
+   "last5": "LDDLL"
   },
   {
    "team": "Sabadell",
-   "last5": "DDLDL"
+   "last5": "DDDLD"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T17:30:00.000Z",
+   "home": "Cordoba",
+   "away": "Las Palmas",
+   "home_goals": 4,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T15:15:00.000Z",
+   "home": "Burgos",
+   "away": "Cadiz",
+   "home_goals": 4,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T20:00:00.000Z",
+   "home": "Girona",
+   "away": "Valladolid",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T17:30:00.000Z",
+   "home": "Sp Gijon",
+   "away": "Granada",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T17:30:00.000Z",
+   "home": "Ceuta",
+   "away": "Albacete",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:15:00.000Z",
+   "home": "Castellon",
+   "away": "Almeria",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Celta B",
+   "away": "Mallorca",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T20:00:00.000Z",
+   "home": "Tenerife",
+   "away": "Eldense",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:30:00.000Z",
+   "home": "Andorra",
+   "away": "Oviedo",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:15:00.000Z",
+   "home": "Sabadell",
+   "away": "Eibar",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T13:00:00.000Z",
+   "home": "Sociedad B",
+   "away": "Leganes",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T19:30:00.000Z",
@@ -557,170 +656,7 @@
    "home_goals": 2,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:15:00.000Z",
-   "home": "Sociedad B",
-   "away": "Cadiz",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T13:00:00.000Z",
-   "home": "Sabadell",
-   "away": "Granada",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-20",
-   "kickoff_utc": "2026-11-20T19:30:00.000Z",
-   "home": "Andorra",
-   "away": "Leganes",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-16",
-   "kickoff_utc": "2026-11-16T19:30:00.000Z",
-   "home": "Albacete",
-   "away": "Celta B",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-15",
-   "kickoff_utc": "2026-11-15T17:30:00.000Z",
-   "home": "Eibar",
-   "away": "Cadiz",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-15",
-   "kickoff_utc": "2026-11-15T17:30:00.000Z",
-   "home": "Eldense",
-   "away": "Sabadell",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-15",
-   "kickoff_utc": "2026-11-15T15:15:00.000Z",
-   "home": "Granada",
-   "away": "Las Palmas",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-15",
-   "kickoff_utc": "2026-11-15T13:00:00.000Z",
-   "home": "Tenerife",
-   "away": "Ceuta",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T20:00:00.000Z",
-   "home": "Oviedo",
-   "away": "Girona",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T17:30:00.000Z",
-   "home": "Mallorca",
-   "away": "Cordoba",
-   "home_goals": 3,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-14",
-   "kickoff_utc": "2026-11-14T17:30:00.000Z",
-   "home": "Almeria",
-   "away": "Andorra",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:00:00.000Z",
-   "home": "Celta B",
-   "away": "Mallorca",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:15:00.000Z",
-   "home": "Castellon",
-   "away": "Almeria",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T17:30:00.000Z",
-   "home": "Sp Gijon",
-   "away": "Granada",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T17:30:00.000Z",
-   "home": "Ceuta",
-   "away": "Albacete",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T20:00:00.000Z",
-   "home": "Girona",
-   "away": "Valladolid",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T15:15:00.000Z",
-   "home": "Burgos",
-   "away": "Cadiz",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T17:30:00.000Z",
-   "home": "Cordoba",
-   "away": "Las Palmas",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

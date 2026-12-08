@@ -7,19 +7,19 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:49.286Z",
+ "updated": "2026-12-08T01:08:25.595Z",
  "standings": [
   {
    "position": 1,
    "team": "Panathinaikos",
-   "played": 12,
-   "won": 11,
+   "played": 13,
+   "won": 12,
    "drawn": 0,
    "lost": 1,
-   "goals_for": 28,
+   "goals_for": 30,
    "goals_against": 5,
-   "goal_diff": 23,
-   "points": 33,
+   "goal_diff": 25,
+   "points": 36,
    "flag": null
   },
   {
@@ -51,143 +51,143 @@
   {
    "position": 4,
    "team": "PAOK",
-   "played": 12,
-   "won": 7,
+   "played": 13,
+   "won": 8,
    "drawn": 1,
    "lost": 4,
-   "goals_for": 25,
+   "goals_for": 27,
    "goals_against": 16,
-   "goal_diff": 9,
-   "points": 22,
+   "goal_diff": 11,
+   "points": 25,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Aris",
-   "played": 12,
+   "team": "OFI Crete",
+   "played": 13,
    "won": 7,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
    "goals_for": 17,
-   "goals_against": 19,
-   "goal_diff": -2,
-   "points": 22,
+   "goals_against": 14,
+   "goal_diff": 3,
+   "points": 23,
    "flag": null
   },
   {
    "position": 6,
-   "team": "OFI Crete",
-   "played": 12,
-   "won": 6,
-   "drawn": 2,
-   "lost": 4,
-   "goals_for": 15,
-   "goals_against": 14,
-   "goal_diff": 1,
-   "points": 20,
+   "team": "Aris",
+   "played": 13,
+   "won": 7,
+   "drawn": 1,
+   "lost": 5,
+   "goals_for": 17,
+   "goals_against": 21,
+   "goal_diff": -4,
+   "points": 22,
    "flag": null
   },
   {
    "position": 7,
    "team": "Kifisia",
-   "played": 12,
-   "won": 4,
+   "played": 13,
+   "won": 5,
    "drawn": 3,
    "lost": 5,
-   "goals_for": 17,
-   "goals_against": 21,
-   "goal_diff": -4,
-   "points": 15,
+   "goals_for": 21,
+   "goals_against": 22,
+   "goal_diff": -1,
+   "points": 18,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Iraklis",
-   "played": 12,
-   "won": 3,
+   "team": "Kalamata",
+   "played": 13,
+   "won": 4,
    "drawn": 4,
    "lost": 5,
-   "goals_for": 16,
-   "goals_against": 20,
-   "goal_diff": -4,
-   "points": 13,
+   "goals_for": 20,
+   "goals_against": 23,
+   "goal_diff": -3,
+   "points": 16,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Kalamata",
-   "played": 12,
-   "won": 3,
-   "drawn": 4,
-   "lost": 5,
-   "goals_for": 17,
-   "goals_against": 22,
-   "goal_diff": -5,
-   "points": 13,
+   "team": "Panetolikos",
+   "played": 13,
+   "won": 5,
+   "drawn": 0,
+   "lost": 8,
+   "goals_for": 11,
+   "goals_against": 24,
+   "goal_diff": -13,
+   "points": 15,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Panetolikos",
-   "played": 12,
-   "won": 4,
-   "drawn": 0,
-   "lost": 8,
-   "goals_for": 9,
-   "goals_against": 23,
-   "goal_diff": -14,
-   "points": 12,
+   "team": "Iraklis",
+   "played": 13,
+   "won": 3,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 16,
+   "goals_against": 22,
+   "goal_diff": -6,
+   "points": 13,
    "flag": null
   },
   {
    "position": 11,
    "team": "Asteras Tripolis",
-   "played": 12,
+   "played": 13,
    "won": 1,
    "drawn": 5,
-   "lost": 6,
-   "goals_for": 9,
-   "goals_against": 19,
-   "goal_diff": -10,
+   "lost": 7,
+   "goals_for": 10,
+   "goals_against": 23,
+   "goal_diff": -13,
    "points": 8,
    "flag": null
   },
   {
    "position": 12,
    "team": "Atromitos",
-   "played": 11,
+   "played": 12,
    "won": 1,
    "drawn": 4,
-   "lost": 6,
-   "goals_for": 10,
-   "goals_against": 17,
-   "goal_diff": -7,
+   "lost": 7,
+   "goals_for": 11,
+   "goals_against": 19,
+   "goal_diff": -8,
    "points": 7,
    "flag": null
   },
   {
    "position": 13,
    "team": "Levadeiakos",
-   "played": 12,
+   "played": 13,
    "won": 1,
    "drawn": 4,
-   "lost": 7,
-   "goals_for": 5,
-   "goals_against": 15,
-   "goal_diff": -10,
+   "lost": 8,
+   "goals_for": 6,
+   "goals_against": 18,
+   "goal_diff": -12,
    "points": 7,
    "flag": null
   },
   {
    "position": 14,
    "team": "Volos NFC",
-   "played": 12,
+   "played": 13,
    "won": 0,
    "drawn": 4,
-   "lost": 8,
+   "lost": 9,
    "goals_for": 7,
-   "goals_against": 20,
-   "goal_diff": -13,
+   "goals_against": 22,
+   "goal_diff": -15,
    "points": 4,
    "flag": null
   }
@@ -195,11 +195,11 @@
  "form": [
   {
    "team": "PAOK",
-   "last5": "LWDWL"
+   "last5": "WLWDW"
   },
   {
    "team": "Volos NFC",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Olympiakos",
@@ -207,7 +207,7 @@
   },
   {
    "team": "Levadeiakos",
-   "last5": "LDLWD"
+   "last5": "LLDLW"
   },
   {
    "team": "Panathinaikos",
@@ -215,15 +215,15 @@
   },
   {
    "team": "Asteras Tripolis",
-   "last5": "DLDLD"
+   "last5": "LDLDL"
   },
   {
    "team": "Atromitos",
-   "last5": "LDDWL"
+   "last5": "LLDDW"
   },
   {
    "team": "Aris",
-   "last5": "LWWLW"
+   "last5": "LLWWL"
   },
   {
    "team": "AEK",
@@ -231,26 +231,80 @@
   },
   {
    "team": "OFI Crete",
-   "last5": "WLDWW"
+   "last5": "WWLDW"
   },
   {
    "team": "Panetolikos",
-   "last5": "LWLLL"
+   "last5": "WLWLL"
   },
   {
    "team": "Kifisia",
-   "last5": "DLWLW"
+   "last5": "WDLWL"
   },
   {
    "team": "Iraklis",
-   "last5": "WLLDL"
+   "last5": "LWLLD"
   },
   {
    "team": "Kalamata",
-   "last5": "DLDDL"
+   "last5": "WDLDD"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T17:00:00.000Z",
+   "home": "Panetolikos",
+   "away": "Atromitos",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T17:30:00.000Z",
+   "home": "PAOK",
+   "away": "Volos NFC",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "OFI Crete",
+   "away": "Iraklis",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:30:00.000Z",
+   "home": "Panathinaikos",
+   "away": "Aris",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Asteras Tripolis",
+   "away": "Kifisia",
+   "home_goals": 1,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Kalamata",
+   "away": "Levadeiakos",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T19:00:00.000Z",
@@ -466,116 +520,7 @@
    "home_goals": 2,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T17:00:00.000Z",
-   "home": "PAOK",
-   "away": "Asteras Tripolis",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T16:00:00.000Z",
-   "home": "Panetolikos",
-   "away": "OFI Crete",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T15:00:00.000Z",
-   "home": "Levadeiakos",
-   "away": "Aris",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T17:00:00.000Z",
-   "home": "Kifisia",
-   "away": "Olympiakos",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T18:00:00.000Z",
-   "home": "OFI Crete",
-   "away": "PAOK",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T17:30:00.000Z",
-   "home": "Aris",
-   "away": "Atromitos",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:00:00.000Z",
-   "home": "Kalamata",
-   "away": "Levadeiakos",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T14:00:00.000Z",
-   "home": "Asteras Tripolis",
-   "away": "Kifisia",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:30:00.000Z",
-   "home": "Panathinaikos",
-   "away": "Aris",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T16:00:00.000Z",
-   "home": "OFI Crete",
-   "away": "Iraklis",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T17:30:00.000Z",
-   "home": "PAOK",
-   "away": "Volos NFC",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T17:00:00.000Z",
-   "home": "Panetolikos",
-   "away": "Atromitos",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

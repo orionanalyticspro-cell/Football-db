@@ -7,37 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-07T19:06:53.715Z",
+ "updated": "2026-12-08T01:08:30.891Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:00:00.000Z",
-   "home": "Basel",
-   "away": "Servette",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:30:00.000Z",
-   "home": "Lausanne",
-   "away": "Sion",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:30:00.000Z",
-   "home": "St. Gallen",
-   "away": "Grasshoppers",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

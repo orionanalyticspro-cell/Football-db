@@ -7,135 +7,135 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:52.609Z",
+ "updated": "2026-12-08T01:08:29.560Z",
  "standings": [
   {
    "position": 1,
    "team": "Ross County",
-   "played": 16,
-   "won": 14,
+   "played": 17,
+   "won": 15,
    "drawn": 2,
    "lost": 0,
-   "goals_for": 56,
+   "goals_for": 58,
    "goals_against": 11,
-   "goal_diff": 45,
-   "points": 44,
+   "goal_diff": 47,
+   "points": 47,
    "flag": null
   },
   {
    "position": 2,
    "team": "Hamilton",
-   "played": 16,
+   "played": 17,
    "won": 11,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 2,
-   "goals_for": 31,
-   "goals_against": 13,
+   "goals_for": 32,
+   "goals_against": 14,
    "goal_diff": 18,
-   "points": 36,
+   "points": 37,
    "flag": null
   },
   {
    "position": 3,
    "team": "East Kilbride",
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 27,
-   "goals_against": 20,
+   "goals_for": 28,
+   "goals_against": 21,
    "goal_diff": 7,
-   "points": 24,
+   "points": 25,
    "flag": null
   },
   {
    "position": 4,
    "team": "Airdrie Utd",
-   "played": 16,
-   "won": 6,
+   "played": 17,
+   "won": 7,
    "drawn": 4,
    "lost": 6,
-   "goals_for": 17,
+   "goals_for": 20,
    "goals_against": 22,
-   "goal_diff": -5,
-   "points": 22,
+   "goal_diff": -2,
+   "points": 25,
    "flag": null
   },
   {
    "position": 5,
    "team": "Montrose",
-   "played": 16,
+   "played": 17,
    "won": 6,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 20,
-   "goals_against": 27,
+   "goals_for": 21,
+   "goals_against": 28,
    "goal_diff": -7,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 6,
-   "team": "East Fife",
+   "team": "Cove Rangers",
    "played": 16,
-   "won": 4,
-   "drawn": 6,
-   "lost": 6,
-   "goals_for": 14,
-   "goals_against": 19,
-   "goal_diff": -5,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 21,
+   "goals_against": 24,
+   "goal_diff": -3,
    "points": 18,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Peterhead",
-   "played": 16,
-   "won": 5,
-   "drawn": 1,
-   "lost": 10,
-   "goals_for": 13,
-   "goals_against": 26,
-   "goal_diff": -13,
-   "points": 16,
+   "team": "East Fife",
+   "played": 17,
+   "won": 4,
+   "drawn": 6,
+   "lost": 7,
+   "goals_for": 14,
+   "goals_against": 21,
+   "goal_diff": -7,
+   "points": 18,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Cove Rangers",
-   "played": 15,
-   "won": 4,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 18,
-   "goals_against": 23,
-   "goal_diff": -5,
-   "points": 15,
+   "team": "Peterhead",
+   "played": 17,
+   "won": 5,
+   "drawn": 1,
+   "lost": 11,
+   "goals_for": 13,
+   "goals_against": 29,
+   "goal_diff": -16,
+   "points": 16,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Alloa",
-   "played": 16,
-   "won": 3,
-   "drawn": 4,
-   "lost": 9,
-   "goals_for": 17,
-   "goals_against": 24,
-   "goal_diff": -7,
-   "points": 13,
+   "team": "Queen of Sth",
+   "played": 17,
+   "won": 4,
+   "drawn": 2,
+   "lost": 11,
+   "goals_for": 16,
+   "goals_against": 44,
+   "goal_diff": -28,
+   "points": 14,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Queen of Sth",
-   "played": 16,
-   "won": 4,
-   "drawn": 1,
-   "lost": 11,
-   "goals_for": 15,
-   "goals_against": 43,
-   "goal_diff": -28,
+   "team": "Alloa",
+   "played": 17,
+   "won": 3,
+   "drawn": 4,
+   "lost": 10,
+   "goals_for": 18,
+   "goals_against": 27,
+   "goal_diff": -9,
    "points": 13,
    "flag": null
   }
@@ -143,46 +143,91 @@
  "form": [
   {
    "team": "Ross County",
-   "last5": "WWWWD"
+   "last5": "WWWWW"
   },
   {
    "team": "Airdrie Utd",
-   "last5": "WWWLL"
+   "last5": "WWWWL"
   },
   {
    "team": "Hamilton",
-   "last5": "WLLDD"
+   "last5": "DWLLD"
   },
   {
    "team": "Alloa",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Queen of Sth",
-   "last5": "LLLLW"
+   "last5": "DLLLL"
   },
   {
    "team": "Cove Rangers",
-   "last5": "LWWWL"
+   "last5": "WLWWW"
   },
   {
    "team": "Montrose",
-   "last5": "DLLDW"
+   "last5": "DDLLD"
   },
   {
    "team": "Peterhead",
-   "last5": "WLLWL"
+   "last5": "LWLLW"
   },
   {
    "team": "East Fife",
-   "last5": "LWWWL"
+   "last5": "LLWWW"
   },
   {
    "team": "East Kilbride",
-   "last5": "LWWLD"
+   "last5": "DLWWL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Ross County",
+   "away": "East Fife",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Airdrie Utd",
+   "away": "Peterhead",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Hamilton",
+   "away": "East Kilbride",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Alloa",
+   "away": "Cove Rangers",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Queen of Sth",
+   "away": "Montrose",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-11-21",
    "kickoff_utc": "2026-11-21T17:30:00.000Z",
@@ -406,51 +451,6 @@
    "away": "Peterhead",
    "home_goals": 3,
    "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T16:30:00.000Z",
-   "home": "Airdrie Utd",
-   "away": "Hamilton",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T14:00:00.000Z",
-   "home": "Queen of Sth",
-   "away": "Ross County",
-   "home_goals": 1,
-   "away_goals": 7,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T14:00:00.000Z",
-   "home": "Peterhead",
-   "away": "Cove Rangers",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T14:00:00.000Z",
-   "home": "East Fife",
-   "away": "Alloa",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T14:00:00.000Z",
-   "home": "East Kilbride",
-   "away": "Montrose",
-   "home_goals": 1,
-   "away_goals": 1,
    "status": "finished"
   }
  ],

@@ -7,46 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-07T19:06:50.168Z",
+ "updated": "2026-12-08T01:08:26.652Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T05:00:00.000Z",
-   "home": "Sanfrecce Hiroshima",
-   "away": "Vissel Kobe",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T06:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Yokohama F. Marinos",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T07:00:00.000Z",
-   "home": "Kashiwa Reysol",
-   "away": "Avispa Fukuoka",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T07:00:00.000Z",
-   "home": "Machida",
-   "away": "Okayama",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

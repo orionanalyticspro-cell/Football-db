@@ -7,352 +7,442 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:49.951Z",
+ "updated": "2026-12-08T01:08:26.388Z",
  "standings": [
   {
    "position": 1,
    "team": "Palermo",
-   "played": 14,
+   "played": 15,
    "won": 10,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 1,
-   "goals_for": 33,
-   "goals_against": 17,
+   "goals_for": 35,
+   "goals_against": 19,
    "goal_diff": 16,
-   "points": 33,
+   "points": 34,
    "flag": null
   },
   {
    "position": 2,
    "team": "Modena",
-   "played": 14,
-   "won": 9,
+   "played": 15,
+   "won": 10,
    "drawn": 3,
    "lost": 2,
-   "goals_for": 26,
+   "goals_for": 29,
    "goals_against": 11,
-   "goal_diff": 15,
-   "points": 30,
+   "goal_diff": 18,
+   "points": 33,
    "flag": null
   },
   {
    "position": 3,
    "team": "Mantova",
-   "played": 14,
+   "played": 15,
    "won": 7,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 3,
-   "goals_for": 21,
-   "goals_against": 15,
+   "goals_for": 23,
+   "goals_against": 17,
    "goal_diff": 6,
-   "points": 25,
+   "points": 26,
    "flag": null
   },
   {
    "position": 4,
    "team": "Ascoli",
-   "played": 14,
+   "played": 15,
    "won": 6,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 2,
-   "goals_for": 22,
-   "goals_against": 14,
+   "goals_for": 24,
+   "goals_against": 16,
    "goal_diff": 8,
-   "points": 24,
+   "points": 25,
    "flag": null
   },
   {
    "position": 5,
    "team": "Avellino",
-   "played": 14,
+   "played": 15,
    "won": 6,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 4,
-   "goals_for": 22,
-   "goals_against": 14,
+   "goals_for": 23,
+   "goals_against": 15,
    "goal_diff": 8,
-   "points": 22,
+   "points": 23,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Cesena",
-   "played": 14,
-   "won": 5,
-   "drawn": 7,
-   "lost": 2,
-   "goals_for": 20,
-   "goals_against": 16,
-   "goal_diff": 4,
-   "points": 22,
+   "team": "Pisa",
+   "played": 15,
+   "won": 6,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 24,
+   "goals_against": 19,
+   "goal_diff": 5,
+   "points": 23,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Pisa",
-   "played": 14,
+   "team": "Cesena",
+   "played": 15,
    "won": 5,
-   "drawn": 5,
-   "lost": 4,
-   "goals_for": 22,
-   "goals_against": 19,
-   "goal_diff": 3,
-   "points": 20,
+   "drawn": 7,
+   "lost": 3,
+   "goals_for": 20,
+   "goals_against": 18,
+   "goal_diff": 2,
+   "points": 22,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Benevento",
-   "played": 14,
-   "won": 5,
-   "drawn": 4,
-   "lost": 5,
-   "goals_for": 21,
-   "goals_against": 17,
-   "goal_diff": 4,
-   "points": 19,
+   "team": "Carrarese",
+   "played": 15,
+   "won": 7,
+   "drawn": 1,
+   "lost": 7,
+   "goals_for": 16,
+   "goals_against": 15,
+   "goal_diff": 1,
+   "points": 22,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Carrarese",
-   "played": 14,
-   "won": 6,
-   "drawn": 1,
-   "lost": 7,
-   "goals_for": 14,
-   "goals_against": 15,
-   "goal_diff": -1,
+   "team": "Benevento",
+   "played": 15,
+   "won": 5,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 22,
+   "goals_against": 19,
+   "goal_diff": 3,
    "points": 19,
    "flag": null
   },
   {
    "position": 10,
    "team": "Cremonese",
-   "played": 14,
+   "played": 15,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 6,
-   "goals_for": 16,
-   "goals_against": 15,
+   "goals_for": 17,
+   "goals_against": 16,
    "goal_diff": 1,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 11,
    "team": "Sudtirol",
-   "played": 14,
+   "played": 15,
    "won": 4,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 4,
-   "goals_for": 15,
-   "goals_against": 18,
+   "goals_for": 16,
+   "goals_against": 19,
    "goal_diff": -3,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Verona",
-   "played": 14,
-   "won": 4,
-   "drawn": 5,
-   "lost": 5,
-   "goals_for": 22,
-   "goals_against": 19,
-   "goal_diff": 3,
-   "points": 17,
+   "team": "Juve Stabia",
+   "played": 15,
+   "won": 5,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 16,
+   "goals_against": 20,
+   "goal_diff": -4,
+   "points": 19,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Sampdoria",
-   "played": 14,
-   "won": 5,
-   "drawn": 2,
-   "lost": 7,
-   "goals_for": 17,
-   "goals_against": 22,
-   "goal_diff": -5,
-   "points": 17,
-   "flag": null
-  },
-  {
-   "position": 14,
-   "team": "Juve Stabia",
-   "played": 14,
+   "team": "Verona",
+   "played": 15,
    "won": 4,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 14,
-   "goals_against": 19,
-   "goal_diff": -5,
-   "points": 16,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 24,
+   "goals_against": 21,
+   "goal_diff": 3,
+   "points": 18,
    "flag": null
   },
   {
    "position": 14,
    "team": "Padova",
-   "played": 14,
+   "played": 15,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
-   "goals_for": 14,
-   "goals_against": 19,
+   "goals_for": 15,
+   "goals_against": 20,
    "goal_diff": -5,
-   "points": 16,
+   "points": 17,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "Sampdoria",
+   "played": 15,
+   "won": 5,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 24,
+   "goal_diff": -7,
+   "points": 17,
    "flag": null
   },
   {
    "position": 16,
    "team": "Catanzaro",
-   "played": 14,
+   "played": 15,
    "won": 4,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 19,
-   "goals_against": 26,
+   "goals_for": 20,
+   "goals_against": 27,
    "goal_diff": -7,
-   "points": 15,
+   "points": 16,
    "flag": null
   },
   {
    "position": 17,
    "team": "Arezzo",
-   "played": 14,
+   "played": 15,
    "won": 4,
    "drawn": 3,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 11,
-   "goals_against": 24,
-   "goal_diff": -13,
+   "goals_against": 27,
+   "goal_diff": -16,
    "points": 15,
    "flag": null
   },
   {
    "position": 18,
    "team": "Virtus Entella",
-   "played": 14,
+   "played": 15,
    "won": 3,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals_for": 13,
-   "goals_against": 18,
+   "goals_for": 14,
+   "goals_against": 19,
    "goal_diff": -5,
-   "points": 13,
+   "points": 14,
    "flag": null
   },
   {
    "position": 19,
    "team": "Vicenza",
-   "played": 14,
+   "played": 15,
    "won": 2,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 7,
-   "goals_for": 17,
-   "goals_against": 28,
+   "goals_for": 18,
+   "goals_against": 29,
    "goal_diff": -11,
-   "points": 11,
+   "points": 12,
    "flag": null
   },
   {
    "position": 20,
    "team": "Empoli",
-   "played": 14,
+   "played": 15,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 8,
-   "goals_for": 14,
-   "goals_against": 27,
+   "goals_for": 15,
+   "goals_against": 28,
    "goal_diff": -13,
-   "points": 10,
+   "points": 11,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Empoli",
-   "last5": "DLLDD"
+   "last5": "DDLLD"
   },
   {
    "team": "Verona",
-   "last5": "DLLDW"
+   "last5": "DDLLD"
   },
   {
    "team": "Cremonese",
-   "last5": "WLLWW"
+   "last5": "DWLLW"
   },
   {
    "team": "Pisa",
-   "last5": "LDWDL"
+   "last5": "WLDWD"
   },
   {
    "team": "Palermo",
-   "last5": "WWLDW"
+   "last5": "DWWLD"
   },
   {
    "team": "Juve Stabia",
-   "last5": "LLLWD"
+   "last5": "WLLLW"
   },
   {
    "team": "Sudtirol",
-   "last5": "LLWDD"
+   "last5": "DLLWD"
   },
   {
    "team": "Modena",
-   "last5": "WDWWD"
+   "last5": "WWDWW"
   },
   {
    "team": "Catanzaro",
-   "last5": "WWWLD"
+   "last5": "DWWWL"
   },
   {
    "team": "Cesena",
-   "last5": "DWWWD"
+   "last5": "LDWWW"
   },
   {
    "team": "Carrarese",
-   "last5": "WWWLL"
+   "last5": "WWWWL"
   },
   {
    "team": "Sampdoria",
-   "last5": "LWWWW"
+   "last5": "LLWWW"
   },
   {
    "team": "Mantova",
-   "last5": "WWLDD"
+   "last5": "DWWLD"
   },
   {
    "team": "Padova",
-   "last5": "LLDDD"
+   "last5": "DLLDD"
   },
   {
    "team": "Virtus Entella",
-   "last5": "LWLLL"
+   "last5": "DLWLL"
   },
   {
    "team": "Avellino",
-   "last5": "LWWDW"
+   "last5": "DLWWD"
   },
   {
    "team": "Vicenza",
-   "last5": "DLDLL"
+   "last5": "DDLDL"
   },
   {
    "team": "Arezzo",
-   "last5": "WLDLD"
-  },
-  {
-   "team": "Benevento",
    "last5": "LWLDL"
   },
   {
+   "team": "Benevento",
+   "last5": "LLWLD"
+  },
+  {
    "team": "Ascoli",
-   "last5": "WLDDD"
+   "last5": "DWLDD"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T18:30:00.000Z",
+   "home": "Virtus Entella",
+   "away": "Empoli",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:15:00.000Z",
+   "home": "Verona",
+   "away": "Palermo",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Avellino",
+   "away": "Sudtirol",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T18:30:00.000Z",
+   "home": "Juve Stabia",
+   "away": "Benevento",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:15:00.000Z",
+   "home": "Padova",
+   "away": "Vicenza",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Modena",
+   "away": "Arezzo",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Cesena",
+   "away": "Carrarese",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Mantova",
+   "away": "Ascoli",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:30:00.000Z",
+   "home": "Pisa",
+   "away": "Sampdoria",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T19:30:00.000Z",
@@ -532,134 +622,7 @@
    "home_goals": 1,
    "away_goals": 3,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T16:15:00.000Z",
-   "home": "Arezzo",
-   "away": "Padova",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T14:00:00.000Z",
-   "home": "Avellino",
-   "away": "Mantova",
-   "home_goals": 4,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T18:30:00.000Z",
-   "home": "Empoli",
-   "away": "Pisa",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T16:15:00.000Z",
-   "home": "Catanzaro",
-   "away": "Palermo",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T14:00:00.000Z",
-   "home": "Sudtirol",
-   "away": "Cremonese",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T14:00:00.000Z",
-   "home": "Modena",
-   "away": "Juve Stabia",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T14:00:00.000Z",
-   "home": "Carrarese",
-   "away": "Virtus Entella",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T14:00:00.000Z",
-   "home": "Sampdoria",
-   "away": "Benevento",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T14:00:00.000Z",
-   "home": "Ascoli",
-   "away": "Vicenza",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-20",
-   "kickoff_utc": "2026-11-20T19:30:00.000Z",
-   "home": "Verona",
-   "away": "Cesena",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T14:00:00.000Z",
-   "home": "Cremonese",
-   "away": "Catanzaro",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T14:00:00.000Z",
-   "home": "Avellino",
-   "away": "Sudtirol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T16:15:00.000Z",
-   "home": "Verona",
-   "away": "Palermo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T18:30:00.000Z",
-   "home": "Virtus Entella",
-   "away": "Empoli",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

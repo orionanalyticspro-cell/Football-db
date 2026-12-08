@@ -7,38 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-07T19:06:51.738Z",
+ "updated": "2026-12-08T01:08:28.489Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T12:30:00.000Z",
-   "home": "UTA Arad",
-   "away": "FC Voluntari",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:00:00.000Z",
-   "home": "FC Botosani",
-   "away": "U. Cluj",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T18:00:00.000Z",
-   "home": "Petrolul",
-   "away": "Univ. Craiova",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-07",
    "kickoff_utc": "2026-12-07T15:00:00.000Z",

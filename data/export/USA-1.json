@@ -7,46 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-07T19:06:54.155Z",
+ "updated": "2026-12-08T01:08:31.437Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T00:30:00.000Z",
-   "home": "New England Revolution",
-   "away": "Columbus Crew",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T17:00:00.000Z",
-   "home": "Charlotte",
-   "away": "FC Cincinnati",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T20:30:00.000Z",
-   "home": "FC Dallas",
-   "away": "St. Louis City",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T23:30:00.000Z",
-   "home": "Vancouver Whitecaps",
-   "away": "San Jose Earthquakes",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

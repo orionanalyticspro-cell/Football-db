@@ -7,263 +7,263 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:53.936Z",
+ "updated": "2026-12-08T01:08:31.165Z",
  "standings": [
   {
    "position": 1,
    "team": "Galatasaray",
-   "played": 13,
-   "won": 10,
+   "played": 14,
+   "won": 11,
    "drawn": 2,
    "lost": 1,
-   "goals_for": 30,
-   "goals_against": 17,
-   "goal_diff": 13,
-   "points": 32,
+   "goals_for": 33,
+   "goals_against": 19,
+   "goal_diff": 14,
+   "points": 35,
    "flag": null
   },
   {
    "position": 2,
    "team": "Trabzonspor",
-   "played": 13,
-   "won": 10,
+   "played": 14,
+   "won": 11,
    "drawn": 1,
    "lost": 2,
-   "goals_for": 28,
+   "goals_for": 31,
    "goals_against": 8,
-   "goal_diff": 20,
-   "points": 31,
+   "goal_diff": 23,
+   "points": 34,
    "flag": null
   },
   {
    "position": 3,
    "team": "Besiktas",
-   "played": 13,
-   "won": 8,
+   "played": 14,
+   "won": 9,
    "drawn": 2,
    "lost": 3,
-   "goals_for": 28,
-   "goals_against": 15,
-   "goal_diff": 13,
-   "points": 26,
+   "goals_for": 34,
+   "goals_against": 17,
+   "goal_diff": 17,
+   "points": 29,
    "flag": null
   },
   {
    "position": 4,
    "team": "Amedspor",
-   "played": 13,
+   "played": 14,
    "won": 8,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 3,
-   "goals_for": 30,
-   "goals_against": 18,
+   "goals_for": 31,
+   "goals_against": 19,
    "goal_diff": 12,
-   "points": 26,
+   "points": 27,
    "flag": null
   },
   {
    "position": 5,
    "team": "Fenerbahce",
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 34,
-   "goals_against": 12,
+   "goals_for": 36,
+   "goals_against": 14,
    "goal_diff": 22,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 6,
    "team": "Buyuksehyr",
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 28,
-   "goals_against": 20,
+   "goals_for": 30,
+   "goals_against": 22,
    "goal_diff": 8,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 7,
    "team": "Kasimpasa",
-   "played": 13,
+   "played": 14,
    "won": 6,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 2,
-   "goals_for": 21,
-   "goals_against": 15,
+   "goals_for": 22,
+   "goals_against": 16,
    "goal_diff": 6,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 8,
    "team": "Kocaelispor",
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 16,
-   "goals_against": 11,
+   "goals_for": 18,
+   "goals_against": 13,
    "goal_diff": 5,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 9,
    "team": "Rizespor",
-   "played": 13,
+   "played": 14,
    "won": 6,
    "drawn": 2,
-   "lost": 5,
-   "goals_for": 18,
-   "goals_against": 18,
-   "goal_diff": 0,
+   "lost": 6,
+   "goals_for": 20,
+   "goals_against": 21,
+   "goal_diff": -1,
    "points": 20,
    "flag": null
   },
   {
    "position": 10,
    "team": "Goztep",
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 23,
-   "goals_against": 20,
+   "goals_for": 24,
+   "goals_against": 21,
    "goal_diff": 3,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 11,
    "team": "Corum",
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 23,
-   "goals_against": 26,
-   "goal_diff": -3,
+   "goals_against": 29,
+   "goal_diff": -6,
    "points": 16,
    "flag": null
   },
   {
    "position": 12,
    "team": "Genclerbirligi",
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
    "goals_for": 14,
    "goals_against": 24,
    "goal_diff": -10,
-   "points": 14,
+   "points": 15,
    "flag": null
   },
   {
    "position": 13,
    "team": "Erzurumspor",
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals_for": 10,
-   "goals_against": 21,
+   "goals_for": 12,
+   "goals_against": 23,
    "goal_diff": -11,
-   "points": 14,
+   "points": 15,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Alanyaspor",
-   "played": 13,
-   "won": 3,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 11,
-   "goals_against": 22,
-   "goal_diff": -11,
-   "points": 12,
+   "team": "Konyaspor",
+   "played": 14,
+   "won": 4,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 12,
+   "goals_against": 19,
+   "goal_diff": -7,
+   "points": 14,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Konyaspor",
-   "played": 13,
+   "team": "Alanyaspor",
+   "played": 14,
    "won": 3,
-   "drawn": 2,
-   "lost": 8,
-   "goals_for": 10,
-   "goals_against": 19,
-   "goal_diff": -9,
-   "points": 11,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 12,
+   "goals_against": 23,
+   "goal_diff": -11,
+   "points": 13,
    "flag": null
   },
   {
    "position": 16,
    "team": "Samsunspor",
-   "played": 13,
+   "played": 14,
    "won": 3,
    "drawn": 1,
-   "lost": 9,
-   "goals_for": 15,
-   "goals_against": 29,
-   "goal_diff": -14,
+   "lost": 10,
+   "goals_for": 17,
+   "goals_against": 35,
+   "goal_diff": -18,
    "points": 10,
    "flag": null
   },
   {
    "position": 17,
    "team": "Gaziantep",
-   "played": 13,
+   "played": 14,
    "won": 2,
    "drawn": 2,
-   "lost": 9,
+   "lost": 10,
    "goals_for": 10,
-   "goals_against": 22,
-   "goal_diff": -12,
+   "goals_against": 24,
+   "goal_diff": -14,
    "points": 8,
    "flag": null
   },
   {
    "position": 18,
    "team": "Eyupspor",
-   "played": 13,
+   "played": 14,
    "won": 1,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 12,
    "goals_for": 4,
    "goals_against": 36,
    "goal_diff": -32,
-   "points": 3,
+   "points": 4,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Galatasaray",
-   "last5": "DWWWW"
+   "last5": "WDWWW"
   },
   {
    "team": "Kasimpasa",
-   "last5": "LWWDW"
+   "last5": "DLWWD"
   },
   {
    "team": "Konyaspor",
-   "last5": "WLLLW"
+   "last5": "WWLLL"
   },
   {
    "team": "Goztep",
-   "last5": "LWLWW"
+   "last5": "DLWLW"
   },
   {
    "team": "Fenerbahce",
-   "last5": "WDWLL"
+   "last5": "DWDWL"
   },
   {
    "team": "Trabzonspor",
@@ -271,19 +271,19 @@
   },
   {
    "team": "Alanyaspor",
-   "last5": "LLLLL"
+   "last5": "DLLLL"
   },
   {
    "team": "Eyupspor",
-   "last5": "LLLLL"
+   "last5": "DLLLL"
   },
   {
    "team": "Samsunspor",
-   "last5": "WLWLL"
+   "last5": "LWLWL"
   },
   {
    "team": "Besiktas",
-   "last5": "DWWDW"
+   "last5": "WDWWD"
   },
   {
    "team": "Gaziantep",
@@ -291,34 +291,115 @@
   },
   {
    "team": "Rizespor",
-   "last5": "WWWDL"
+   "last5": "LWWWD"
   },
   {
    "team": "Buyuksehyr",
-   "last5": "WWWWL"
+   "last5": "DWWWW"
   },
   {
    "team": "Genclerbirligi",
-   "last5": "LWLWL"
+   "last5": "DLWLW"
   },
   {
    "team": "Kocaelispor",
-   "last5": "WDWDW"
+   "last5": "DWDWD"
   },
   {
    "team": "Corum",
-   "last5": "LLLWL"
+   "last5": "LLLLW"
   },
   {
    "team": "Amedspor",
-   "last5": "WLLWW"
+   "last5": "DWLLW"
   },
   {
    "team": "Erzurumspor",
-   "last5": "LLLLW"
+   "last5": "DLLLL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T17:00:00.000Z",
+   "home": "Kasimpasa",
+   "away": "Goztep",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "Trabzonspor",
+   "away": "Corum",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "home_goals": 6,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Genclerbirligi",
+   "away": "Eyupspor",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T10:30:00.000Z",
+   "home": "Erzurumspor",
+   "away": "Kocaelispor",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:00:00.000Z",
+   "home": "Buyuksehyr",
+   "away": "Fenerbahce",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T13:00:00.000Z",
+   "home": "Amedspor",
+   "away": "Alanyaspor",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T10:30:00.000Z",
+   "home": "Konyaspor",
+   "away": "Gaziantep",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T17:00:00.000Z",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T18:00:00.000Z",
@@ -507,134 +588,7 @@
    "home_goals": 0,
    "away_goals": 5,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T10:30:00.000Z",
-   "home": "Rizespor",
-   "away": "Erzurumspor",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T16:00:00.000Z",
-   "home": "Galatasaray",
-   "away": "Amedspor",
-   "home_goals": 4,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T16:00:00.000Z",
-   "home": "Goztep",
-   "away": "Buyuksehyr",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T13:00:00.000Z",
-   "home": "Samsunspor",
-   "away": "Konyaspor",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T10:30:00.000Z",
-   "home": "Eyupspor",
-   "away": "Kocaelispor",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T17:00:00.000Z",
-   "home": "Gaziantep",
-   "away": "Kasimpasa",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T17:00:00.000Z",
-   "home": "Genclerbirligi",
-   "away": "Alanyaspor",
-   "home_goals": 5,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T16:00:00.000Z",
-   "home": "Kasimpasa",
-   "away": "Besiktas",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T13:00:00.000Z",
-   "home": "Trabzonspor",
-   "away": "Gaziantep",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T10:30:00.000Z",
-   "home": "Erzurumspor",
-   "away": "Kocaelispor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:00:00.000Z",
-   "home": "Besiktas",
-   "away": "Samsunspor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T13:00:00.000Z",
-   "home": "Genclerbirligi",
-   "away": "Eyupspor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T16:00:00.000Z",
-   "home": "Trabzonspor",
-   "away": "Corum",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T17:00:00.000Z",
-   "home": "Kasimpasa",
-   "away": "Goztep",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

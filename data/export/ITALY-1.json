@@ -7,352 +7,442 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:49.734Z",
+ "updated": "2026-12-08T01:08:26.124Z",
  "standings": [
   {
    "position": 1,
    "team": "Lazio",
-   "played": 13,
+   "played": 14,
    "won": 11,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 0,
-   "goals_for": 30,
-   "goals_against": 10,
+   "goals_for": 32,
+   "goals_against": 12,
    "goal_diff": 20,
-   "points": 35,
+   "points": 36,
    "flag": null
   },
   {
    "position": 2,
    "team": "Roma",
-   "played": 13,
+   "played": 14,
    "won": 10,
    "drawn": 3,
-   "lost": 0,
+   "lost": 1,
    "goals_for": 40,
-   "goals_against": 11,
-   "goal_diff": 29,
+   "goals_against": 12,
+   "goal_diff": 28,
    "points": 33,
    "flag": null
   },
   {
    "position": 3,
    "team": "Inter",
-   "played": 13,
+   "played": 14,
    "won": 10,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 1,
-   "goals_for": 36,
-   "goals_against": 17,
+   "goals_for": 40,
+   "goals_against": 21,
    "goal_diff": 19,
-   "points": 32,
+   "points": 33,
    "flag": null
   },
   {
    "position": 4,
    "team": "Milan",
-   "played": 13,
-   "won": 9,
+   "played": 14,
+   "won": 10,
    "drawn": 3,
    "lost": 1,
-   "goals_for": 29,
+   "goals_for": 30,
    "goals_against": 14,
-   "goal_diff": 15,
-   "points": 30,
+   "goal_diff": 16,
+   "points": 33,
    "flag": null
   },
   {
    "position": 5,
    "team": "Como",
-   "played": 13,
+   "played": 14,
    "won": 9,
    "drawn": 2,
-   "lost": 2,
+   "lost": 3,
    "goals_for": 23,
-   "goals_against": 10,
-   "goal_diff": 13,
+   "goals_against": 12,
+   "goal_diff": 11,
    "points": 29,
    "flag": null
   },
   {
    "position": 6,
    "team": "Frosinone",
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 28,
-   "goals_against": 20,
+   "goals_for": 32,
+   "goals_against": 24,
    "goal_diff": 8,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 7,
    "team": "Juventus",
-   "played": 13,
-   "won": 6,
+   "played": 14,
+   "won": 7,
    "drawn": 3,
    "lost": 4,
-   "goals_for": 19,
+   "goals_for": 23,
    "goals_against": 15,
-   "goal_diff": 4,
-   "points": 21,
+   "goal_diff": 8,
+   "points": 24,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Napoli",
-   "played": 13,
-   "won": 5,
+   "team": "Bologna",
+   "played": 14,
+   "won": 6,
    "drawn": 4,
    "lost": 4,
-   "goals_for": 19,
-   "goals_against": 14,
-   "goal_diff": 5,
-   "points": 19,
+   "goals_for": 18,
+   "goals_against": 15,
+   "goal_diff": 3,
+   "points": 22,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Bologna",
-   "played": 13,
+   "team": "Napoli",
+   "played": 14,
    "won": 5,
    "drawn": 4,
-   "lost": 4,
-   "goals_for": 17,
+   "lost": 5,
+   "goals_for": 19,
    "goals_against": 15,
-   "goal_diff": 2,
+   "goal_diff": 4,
    "points": 19,
    "flag": null
   },
   {
    "position": 10,
    "team": "Atalanta",
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 23,
-   "goals_against": 25,
+   "goals_for": 25,
+   "goals_against": 27,
    "goal_diff": -2,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 11,
    "team": "Genoa",
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 7,
-   "goals_for": 13,
-   "goals_against": 20,
+   "goals_for": 15,
+   "goals_against": 22,
    "goal_diff": -7,
-   "points": 16,
+   "points": 17,
    "flag": null
   },
   {
    "position": 12,
    "team": "Cagliari",
-   "played": 13,
+   "played": 14,
    "won": 5,
    "drawn": 1,
-   "lost": 7,
-   "goals_for": 10,
-   "goals_against": 18,
-   "goal_diff": -8,
+   "lost": 8,
+   "goals_for": 11,
+   "goals_against": 21,
+   "goal_diff": -10,
    "points": 16,
    "flag": null
   },
   {
    "position": 13,
    "team": "Torino",
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals_for": 16,
-   "goals_against": 20,
+   "goals_for": 18,
+   "goals_against": 22,
    "goal_diff": -4,
-   "points": 14,
+   "points": 15,
    "flag": null
   },
   {
    "position": 14,
    "team": "Monza",
-   "played": 13,
-   "won": 3,
+   "played": 14,
+   "won": 4,
    "drawn": 1,
    "lost": 9,
-   "goals_for": 20,
+   "goals_for": 22,
    "goals_against": 29,
-   "goal_diff": -9,
-   "points": 10,
+   "goal_diff": -7,
+   "points": 13,
    "flag": null
   },
   {
    "position": 15,
    "team": "Lecce",
-   "played": 13,
-   "won": 3,
+   "played": 14,
+   "won": 4,
    "drawn": 1,
    "lost": 9,
-   "goals_for": 13,
+   "goals_for": 14,
    "goals_against": 27,
-   "goal_diff": -14,
-   "points": 10,
+   "goal_diff": -13,
+   "points": 13,
    "flag": null
   },
   {
    "position": 16,
    "team": "Fiorentina",
-   "played": 13,
-   "won": 2,
+   "played": 14,
+   "won": 3,
    "drawn": 3,
    "lost": 8,
-   "goals_for": 17,
-   "goals_against": 29,
-   "goal_diff": -12,
-   "points": 9,
+   "goals_for": 20,
+   "goals_against": 30,
+   "goal_diff": -10,
+   "points": 12,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Udinese",
-   "played": 13,
-   "won": 2,
-   "drawn": 3,
-   "lost": 8,
-   "goals_for": 14,
+   "team": "Venezia",
+   "played": 14,
+   "won": 3,
+   "drawn": 1,
+   "lost": 10,
+   "goals_for": 10,
    "goals_against": 26,
-   "goal_diff": -12,
-   "points": 9,
+   "goal_diff": -16,
+   "points": 10,
    "flag": null
   },
   {
    "position": 18,
    "team": "Sassuolo",
-   "played": 13,
+   "played": 14,
    "won": 2,
    "drawn": 3,
-   "lost": 8,
-   "goals_for": 16,
-   "goals_against": 31,
-   "goal_diff": -15,
+   "lost": 9,
+   "goals_for": 17,
+   "goals_against": 33,
+   "goal_diff": -16,
    "points": 9,
    "flag": null
   },
   {
    "position": 19,
-   "team": "Parma",
-   "played": 13,
+   "team": "Udinese",
+   "played": 14,
    "won": 2,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 9,
-   "goals_for": 10,
-   "goals_against": 25,
-   "goal_diff": -15,
-   "points": 8,
+   "goals_for": 14,
+   "goals_against": 30,
+   "goal_diff": -16,
+   "points": 9,
    "flag": null
   },
   {
    "position": 20,
-   "team": "Venezia",
-   "played": 13,
+   "team": "Parma",
+   "played": 14,
    "won": 2,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 10,
-   "goals_for": 8,
-   "goals_against": 25,
-   "goal_diff": -17,
-   "points": 7,
+   "goals_for": 10,
+   "goals_against": 26,
+   "goal_diff": -16,
+   "points": 8,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Inter",
-   "last5": "WDWLW"
+   "last5": "DWDWL"
   },
   {
    "team": "Genoa",
-   "last5": "LWLWW"
+   "last5": "DLWLW"
   },
   {
    "team": "Parma",
-   "last5": "LLLWD"
+   "last5": "LLLLW"
   },
   {
    "team": "Fiorentina",
-   "last5": "LLDWD"
+   "last5": "WLLDW"
   },
   {
    "team": "Monza",
-   "last5": "LWLLL"
+   "last5": "WLWLL"
   },
   {
    "team": "Milan",
-   "last5": "WWWWL"
-  },
-  {
-   "team": "Torino",
-   "last5": "LLDLL"
-  },
-  {
-   "team": "Bologna",
-   "last5": "DDWWW"
-  },
-  {
-   "team": "Udinese",
-   "last5": "WDLLD"
-  },
-  {
-   "team": "Napoli",
-   "last5": "DWDLW"
-  },
-  {
-   "team": "Cagliari",
-   "last5": "LLWLL"
-  },
-  {
-   "team": "Roma",
    "last5": "WWWWW"
   },
   {
+   "team": "Torino",
+   "last5": "DLLDL"
+  },
+  {
+   "team": "Bologna",
+   "last5": "WDDWW"
+  },
+  {
+   "team": "Udinese",
+   "last5": "LWDLL"
+  },
+  {
+   "team": "Napoli",
+   "last5": "LDWDL"
+  },
+  {
+   "team": "Cagliari",
+   "last5": "LLLWL"
+  },
+  {
+   "team": "Roma",
+   "last5": "LWWWW"
+  },
+  {
    "team": "Lazio",
-   "last5": "WWDWW"
+   "last5": "DWWDW"
   },
   {
    "team": "Venezia",
-   "last5": "DLWLL"
+   "last5": "WDLWL"
   },
   {
    "team": "Lecce",
-   "last5": "LLDLL"
+   "last5": "WLLDL"
   },
   {
    "team": "Atalanta",
-   "last5": "WDWLD"
+   "last5": "DWDWL"
   },
   {
    "team": "Juventus",
-   "last5": "LWDWL"
+   "last5": "WLWDW"
   },
   {
    "team": "Como",
-   "last5": "WWLWW"
+   "last5": "LWWLW"
   },
   {
    "team": "Sassuolo",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Frosinone",
-   "last5": "WLLWW"
+   "last5": "DWLLW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T19:45:00.000Z",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T17:30:00.000Z",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:00:00.000Z",
+   "home": "Genoa",
+   "away": "Torino",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:00:00.000Z",
+   "home": "Milan",
+   "away": "Parma",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:00:00.000Z",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T11:00:00.000Z",
+   "home": "Juventus",
+   "away": "Udinese",
+   "home_goals": 4,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Napoli",
+   "away": "Lecce",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:00:00.000Z",
+   "home": "Frosinone",
+   "away": "Inter",
+   "home_goals": 4,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": "Monza",
+   "away": "Como",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:45:00.000Z",
+   "home": "Bologna",
+   "away": "Roma",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T19:45:00.000Z",
@@ -532,207 +622,9 @@
    "home_goals": 3,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T19:45:00.000Z",
-   "home": "Fiorentina",
-   "away": "Juventus",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T17:00:00.000Z",
-   "home": "Inter",
-   "away": "Como",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T14:00:00.000Z",
-   "home": "Genoa",
-   "away": "Milan",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T11:30:00.000Z",
-   "home": "Napoli",
-   "away": "Lazio",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T11:00:00.000Z",
-   "home": "Monza",
-   "away": "Atalanta",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T19:45:00.000Z",
-   "home": "Roma",
-   "away": "Sassuolo",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T17:00:00.000Z",
-   "home": "Parma",
-   "away": "Bologna",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T14:00:00.000Z",
-   "home": "Torino",
-   "away": "Lecce",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T11:00:00.000Z",
-   "home": "Cagliari",
-   "away": "Frosinone",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:45:00.000Z",
-   "home": "Venezia",
-   "away": "Udinese",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Genoa",
-   "away": "Torino",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Monza",
-   "away": "Como",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Milan",
-   "away": "Parma",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Bologna",
-   "away": "Roma",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Napoli",
-   "away": "Lecce",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Lazio",
-   "away": "Atalanta",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Juventus",
-   "away": "Udinese",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T11:00:00.000Z",
-   "home": "Frosinone",
-   "away": "Inter",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T17:30:00.000Z",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T19:45:00.000Z",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
@@ -891,6 +783,114 @@
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
    "home": "Atalanta",
    "away": "Napoli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T11:00:00.000Z",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Parma",
+   "away": "Napoli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Monza",
+   "away": "Milan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Torino",
+   "away": "Venezia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Bologna",
+   "away": "Juventus",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Roma",
+   "away": "Frosinone",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Como",
+   "away": "Lecce",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

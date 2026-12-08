@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:47.483Z",
+ "updated": "2026-12-08T01:08:23.499Z",
  "standings": [
   {
    "position": 1,
@@ -38,14 +38,14 @@
   {
    "position": 3,
    "team": "Oxford",
-   "played": 16,
+   "played": 17,
    "won": 9,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 1,
-   "goals_for": 30,
-   "goals_against": 17,
+   "goals_for": 31,
+   "goals_against": 18,
    "goal_diff": 13,
-   "points": 33,
+   "points": 34,
    "flag": null
   },
   {
@@ -284,6 +284,19 @@
   },
   {
    "position": 22,
+   "team": "Peterboro",
+   "played": 17,
+   "won": 3,
+   "drawn": 5,
+   "lost": 9,
+   "goals_for": 16,
+   "goals_against": 28,
+   "goal_diff": -12,
+   "points": 14,
+   "flag": null
+  },
+  {
+   "position": 23,
    "team": "Bromley",
    "played": 17,
    "won": 3,
@@ -293,19 +306,6 @@
    "goals_against": 39,
    "goal_diff": -22,
    "points": 14,
-   "flag": null
-  },
-  {
-   "position": 23,
-   "team": "Peterboro",
-   "played": 16,
-   "won": 3,
-   "drawn": 4,
-   "lost": 9,
-   "goals_for": 15,
-   "goals_against": 27,
-   "goal_diff": -12,
-   "points": 13,
    "flag": null
   },
   {
@@ -333,7 +333,7 @@
   },
   {
    "team": "Oxford",
-   "last5": "WDWWD"
+   "last5": "DWDWW"
   },
   {
    "team": "Plymouth",
@@ -369,7 +369,7 @@
   },
   {
    "team": "Peterboro",
-   "last5": "LLWLD"
+   "last5": "DLLWL"
   },
   {
    "team": "Huddersfield",
@@ -421,6 +421,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Peterboro",
+   "away": "Oxford",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-01",
    "kickoff_utc": "2026-12-01T20:00:00.000Z",
@@ -680,15 +689,6 @@
    "away": "Wycombe",
    "home_goals": 4,
    "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Plymouth",
-   "away": "Peterboro",
-   "home_goals": 0,
-   "away_goals": 2,
    "status": "finished"
   }
  ],

@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:47.760Z",
+ "updated": "2026-12-08T01:08:23.760Z",
  "standings": [
   {
    "position": 1,
@@ -25,13 +25,13 @@
   {
    "position": 2,
    "team": "Salford",
-   "played": 17,
+   "played": 18,
    "won": 10,
    "drawn": 3,
-   "lost": 4,
-   "goals_for": 28,
-   "goals_against": 19,
-   "goal_diff": 9,
+   "lost": 5,
+   "goals_for": 29,
+   "goals_against": 21,
+   "goal_diff": 8,
    "points": 33,
    "flag": null
   },
@@ -63,19 +63,32 @@
   },
   {
    "position": 5,
-   "team": "Walsall",
-   "played": 16,
-   "won": 6,
-   "drawn": 9,
-   "lost": 1,
+   "team": "Tranmere",
+   "played": 18,
+   "won": 7,
+   "drawn": 7,
+   "lost": 4,
    "goals_for": 26,
-   "goals_against": 14,
-   "goal_diff": 12,
-   "points": 27,
+   "goals_against": 21,
+   "goal_diff": 5,
+   "points": 28,
    "flag": null
   },
   {
    "position": 6,
+   "team": "Walsall",
+   "played": 17,
+   "won": 6,
+   "drawn": 9,
+   "lost": 2,
+   "goals_for": 26,
+   "goals_against": 16,
+   "goal_diff": 10,
+   "points": 27,
+   "flag": null
+  },
+  {
+   "position": 7,
    "team": "York",
    "played": 18,
    "won": 7,
@@ -88,7 +101,7 @@
    "flag": null
   },
   {
-   "position": 7,
+   "position": 8,
    "team": "Crewe",
    "played": 18,
    "won": 6,
@@ -101,7 +114,7 @@
    "flag": null
   },
   {
-   "position": 7,
+   "position": 8,
    "team": "Gillingham",
    "played": 18,
    "won": 7,
@@ -111,19 +124,6 @@
    "goals_against": 25,
    "goal_diff": 1,
    "points": 27,
-   "flag": null
-  },
-  {
-   "position": 9,
-   "team": "Tranmere",
-   "played": 17,
-   "won": 6,
-   "drawn": 7,
-   "lost": 4,
-   "goals_for": 24,
-   "goals_against": 20,
-   "goal_diff": 4,
-   "points": 25,
    "flag": null
   },
   {
@@ -284,6 +284,19 @@
   },
   {
    "position": 22,
+   "team": "Crawley Town",
+   "played": 17,
+   "won": 4,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 25,
+   "goal_diff": -8,
+   "points": 17,
+   "flag": null
+  },
+  {
+   "position": 23,
    "team": "Oldham",
    "played": 18,
    "won": 4,
@@ -296,7 +309,7 @@
    "flag": null
   },
   {
-   "position": 23,
+   "position": 24,
    "team": "Rotherham",
    "played": 17,
    "won": 3,
@@ -306,19 +319,6 @@
    "goals_against": 28,
    "goal_diff": -5,
    "points": 16,
-   "flag": null
-  },
-  {
-   "position": 24,
-   "team": "Crawley Town",
-   "played": 16,
-   "won": 3,
-   "drawn": 5,
-   "lost": 8,
-   "goals_for": 15,
-   "goals_against": 25,
-   "goal_diff": -10,
-   "points": 14,
    "flag": null
   }
  ],
@@ -333,7 +333,7 @@
   },
   {
    "team": "Crawley Town",
-   "last5": "LDDWW"
+   "last5": "WLDDW"
   },
   {
    "team": "Exeter",
@@ -393,15 +393,15 @@
   },
   {
    "team": "Salford",
-   "last5": "LDDWW"
+   "last5": "LLDDW"
   },
   {
    "team": "Tranmere",
-   "last5": "WWLWD"
+   "last5": "WWWLW"
   },
   {
    "team": "Walsall",
-   "last5": "DWDWL"
+   "last5": "LDWDW"
   },
   {
    "team": "Barnet",
@@ -421,6 +421,24 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Tranmere",
+   "away": "Salford",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Walsall",
+   "away": "Crawley Town",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-12-01",
    "kickoff_utc": "2026-12-01T19:45:00.000Z",
@@ -670,24 +688,6 @@
    "home": "Chesterfield",
    "away": "Shrewsbury",
    "home_goals": 4,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Cheltenham",
-   "away": "Bristol Rvs",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Accrington",
-   "away": "Salford",
-   "home_goals": 1,
    "away_goals": 1,
    "status": "finished"
   }

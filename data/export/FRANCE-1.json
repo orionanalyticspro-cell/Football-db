@@ -7,240 +7,240 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:48.414Z",
+ "updated": "2026-12-08T01:08:24.545Z",
  "standings": [
   {
    "position": 1,
    "team": "Paris Saint-Germain",
-   "played": 12,
-   "won": 9,
+   "played": 13,
+   "won": 10,
    "drawn": 2,
    "lost": 1,
-   "goals_for": 27,
+   "goals_for": 29,
    "goals_against": 12,
-   "goal_diff": 15,
-   "points": 29,
+   "goal_diff": 17,
+   "points": 32,
    "flag": null
   },
   {
    "position": 2,
-   "team": "Paris FC",
-   "played": 12,
-   "won": 7,
-   "drawn": 2,
-   "lost": 3,
-   "goals_for": 21,
-   "goals_against": 11,
+   "team": "Marseille",
+   "played": 13,
+   "won": 8,
+   "drawn": 0,
+   "lost": 5,
+   "goals_for": 27,
+   "goals_against": 17,
    "goal_diff": 10,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Marseille",
-   "played": 12,
+   "team": "Paris FC",
+   "played": 13,
    "won": 7,
-   "drawn": 0,
-   "lost": 5,
-   "goals_for": 26,
-   "goals_against": 17,
-   "goal_diff": 9,
-   "points": 21,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 21,
+   "goals_against": 11,
+   "goal_diff": 10,
+   "points": 24,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Brest",
-   "played": 12,
-   "won": 6,
-   "drawn": 3,
-   "lost": 3,
-   "goals_for": 20,
-   "goals_against": 12,
-   "goal_diff": 8,
-   "points": 21,
+   "team": "Lyon",
+   "played": 13,
+   "won": 7,
+   "drawn": 2,
+   "lost": 4,
+   "goals_for": 19,
+   "goals_against": 13,
+   "goal_diff": 6,
+   "points": 23,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Lille",
-   "played": 12,
+   "team": "Monaco",
+   "played": 13,
    "won": 6,
-   "drawn": 3,
-   "lost": 3,
-   "goals_for": 15,
-   "goals_against": 10,
+   "drawn": 5,
+   "lost": 2,
+   "goals_for": 19,
+   "goals_against": 14,
    "goal_diff": 5,
-   "points": 21,
+   "points": 23,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Nice",
-   "played": 12,
+   "team": "Lille",
+   "played": 13,
    "won": 6,
-   "drawn": 2,
-   "lost": 4,
-   "goals_for": 21,
-   "goals_against": 16,
+   "drawn": 4,
+   "lost": 3,
+   "goals_for": 16,
+   "goals_against": 11,
    "goal_diff": 5,
-   "points": 20,
+   "points": 22,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Lyon",
-   "played": 12,
+   "team": "Brest",
+   "played": 13,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 17,
-   "goals_against": 12,
-   "goal_diff": 5,
-   "points": 20,
+   "goals_for": 23,
+   "goals_against": 16,
+   "goal_diff": 7,
+   "points": 21,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Monaco",
-   "played": 12,
-   "won": 5,
-   "drawn": 5,
-   "lost": 2,
-   "goals_for": 17,
-   "goals_against": 13,
+   "team": "Nice",
+   "played": 13,
+   "won": 6,
+   "drawn": 2,
+   "lost": 5,
+   "goals_for": 21,
+   "goals_against": 17,
    "goal_diff": 4,
    "points": 20,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Lens",
-   "played": 12,
-   "won": 5,
+   "team": "Rennes",
+   "played": 13,
+   "won": 6,
    "drawn": 2,
    "lost": 5,
-   "goals_for": 23,
-   "goals_against": 18,
-   "goal_diff": 5,
-   "points": 17,
+   "goals_for": 28,
+   "goals_against": 28,
+   "goal_diff": 0,
+   "points": 20,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Toulouse",
-   "played": 12,
-   "won": 4,
-   "drawn": 5,
-   "lost": 3,
-   "goals_for": 19,
-   "goals_against": 17,
-   "goal_diff": 2,
-   "points": 17,
+   "team": "Lorient",
+   "played": 13,
+   "won": 5,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 12,
+   "goals_against": 11,
+   "goal_diff": 1,
+   "points": 19,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Rennes",
-   "played": 12,
+   "team": "Lens",
+   "played": 13,
    "won": 5,
    "drawn": 2,
-   "lost": 5,
-   "goals_for": 24,
-   "goals_against": 25,
-   "goal_diff": -1,
+   "lost": 6,
+   "goals_for": 23,
+   "goals_against": 19,
+   "goal_diff": 4,
    "points": 17,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Lorient",
-   "played": 12,
+   "team": "Toulouse",
+   "played": 13,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 4,
-   "goals_for": 10,
-   "goals_against": 11,
-   "goal_diff": -1,
-   "points": 16,
+   "goals_for": 19,
+   "goals_against": 19,
+   "goal_diff": 0,
+   "points": 17,
    "flag": null
   },
   {
    "position": 13,
    "team": "Le Mans",
-   "played": 12,
+   "played": 13,
    "won": 3,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 4,
    "goals_for": 17,
    "goals_against": 22,
    "goal_diff": -5,
-   "points": 14,
+   "points": 15,
    "flag": null
   },
   {
    "position": 14,
    "team": "Strasbourg",
-   "played": 12,
+   "played": 13,
    "won": 4,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 21,
-   "goals_against": 24,
-   "goal_diff": -3,
+   "goals_against": 26,
+   "goal_diff": -5,
    "points": 13,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Troyes",
-   "played": 12,
+   "team": "Auxerre",
+   "played": 13,
    "won": 3,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals_for": 11,
-   "goals_against": 22,
-   "goal_diff": -11,
-   "points": 11,
+   "goals_for": 15,
+   "goals_against": 28,
+   "goal_diff": -13,
+   "points": 12,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Auxerre",
-   "played": 12,
+   "team": "Troyes",
+   "played": 13,
    "won": 3,
    "drawn": 2,
-   "lost": 7,
-   "goals_for": 14,
-   "goals_against": 27,
-   "goal_diff": -13,
+   "lost": 8,
+   "goals_for": 12,
+   "goals_against": 24,
+   "goal_diff": -12,
    "points": 11,
    "flag": null
   },
   {
    "position": 17,
    "team": "Angers",
-   "played": 12,
+   "played": 13,
    "won": 2,
    "drawn": 2,
-   "lost": 8,
-   "goals_for": 11,
-   "goals_against": 28,
-   "goal_diff": -17,
+   "lost": 9,
+   "goals_for": 12,
+   "goals_against": 30,
+   "goal_diff": -18,
    "points": 8,
    "flag": null
   },
   {
    "position": 18,
    "team": "Le Havre",
-   "played": 12,
-   "won": 0,
+   "played": 13,
+   "won": 1,
    "drawn": 2,
    "lost": 10,
-   "goals_for": 11,
+   "goals_for": 12,
    "goals_against": 28,
-   "goal_diff": -17,
-   "points": 2,
+   "goal_diff": -16,
+   "points": 5,
    "flag": null
   }
  ],
@@ -251,74 +251,155 @@
   },
   {
    "team": "Le Havre",
-   "last5": "LLLLL"
+   "last5": "WLLLL"
   },
   {
    "team": "Brest",
-   "last5": "WWWWL"
+   "last5": "LWWWW"
   },
   {
    "team": "Marseille",
-   "last5": "WLWWW"
+   "last5": "WWLWW"
   },
   {
    "team": "Lille",
-   "last5": "LLWWD"
+   "last5": "DLLWW"
   },
   {
    "team": "Monaco",
-   "last5": "WDDLD"
+   "last5": "WWDDL"
   },
   {
    "team": "Auxerre",
-   "last5": "LDLLD"
+   "last5": "DLDLL"
   },
   {
    "team": "Nice",
-   "last5": "WLWWW"
+   "last5": "LWLWW"
   },
   {
    "team": "Angers",
-   "last5": "LLLLD"
+   "last5": "LLLLL"
   },
   {
    "team": "Lens",
-   "last5": "WDLLW"
+   "last5": "LWDLL"
   },
   {
    "team": "Strasbourg",
-   "last5": "WLLWL"
+   "last5": "LWLLW"
   },
   {
    "team": "Toulouse",
-   "last5": "WDWLD"
+   "last5": "LWDWL"
   },
   {
    "team": "Rennes",
-   "last5": "LDLLW"
+   "last5": "WLDLL"
   },
   {
    "team": "Lyon",
-   "last5": "LWLWL"
+   "last5": "WLWLW"
   },
   {
    "team": "Paris FC",
-   "last5": "LWWWL"
+   "last5": "DLWWW"
   },
   {
    "team": "Lorient",
-   "last5": "LDWLD"
+   "last5": "WLDWL"
   },
   {
    "team": "Le Mans",
-   "last5": "WWDLD"
+   "last5": "DWWDL"
   },
   {
    "team": "Troyes",
-   "last5": "LWLWD"
+   "last5": "LLWLW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T19:45:00.000Z",
+   "home": "Marseille",
+   "away": "Nice",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:15:00.000Z",
+   "home": "Rennes",
+   "away": "Brest",
+   "home_goals": 4,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": "Troyes",
+   "away": "Lyon",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Monaco",
+   "away": "Angers",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Lens",
+   "away": "Le Havre",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:45:00.000Z",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T16:15:00.000Z",
+   "home": "Lille",
+   "away": "Auxerre",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T19:45:00.000Z",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T19:45:00.000Z",
@@ -507,116 +588,7 @@
    "home_goals": 2,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T16:15:00.000Z",
-   "home": "Angers",
-   "away": "Nice",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T16:15:00.000Z",
-   "home": "Le Mans",
-   "away": "Monaco",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T14:00:00.000Z",
-   "home": "Rennes",
-   "away": "Lille",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T20:05:00.000Z",
-   "home": "Paris Saint-Germain",
-   "away": "Troyes",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T18:00:00.000Z",
-   "home": "Auxerre",
-   "away": "Paris FC",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:45:00.000Z",
-   "home": "Toulouse",
-   "away": "Strasbourg",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T19:45:00.000Z",
-   "home": "Lorient",
-   "away": "Brest",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T19:45:00.000Z",
-   "home": "Marseille",
-   "away": "Toulouse",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T16:15:00.000Z",
-   "home": "Lyon",
-   "away": "Angers",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T14:00:00.000Z",
-   "home": "Troyes",
-   "away": "Lyon",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T16:15:00.000Z",
-   "home": "Rennes",
-   "away": "Brest",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T19:45:00.000Z",
-   "home": "Marseille",
-   "away": "Nice",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

@@ -7,318 +7,399 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:49.062Z",
+ "updated": "2026-12-08T01:08:25.333Z",
  "standings": [
   {
    "position": 1,
    "team": "Hertha",
-   "played": 13,
+   "played": 14,
    "won": 12,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 0,
-   "goals_for": 33,
-   "goals_against": 9,
+   "goals_for": 36,
+   "goals_against": 12,
    "goal_diff": 24,
-   "points": 37,
+   "points": 38,
    "flag": null
   },
   {
    "position": 2,
    "team": "Magdeburg",
-   "played": 13,
-   "won": 8,
+   "played": 14,
+   "won": 9,
    "drawn": 2,
    "lost": 3,
-   "goals_for": 29,
+   "goals_for": 32,
    "goals_against": 16,
-   "goal_diff": 13,
-   "points": 26,
+   "goal_diff": 16,
+   "points": 29,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Nurnberg",
-   "played": 13,
+   "team": "Kaiserslautern",
+   "played": 14,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
-   "goals_for": 28,
-   "goals_against": 18,
-   "goal_diff": 10,
-   "points": 24,
+   "goals_for": 15,
+   "goals_against": 14,
+   "goal_diff": 1,
+   "points": 25,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Wolfsburg",
-   "played": 13,
-   "won": 6,
-   "drawn": 5,
-   "lost": 2,
-   "goals_for": 30,
-   "goals_against": 17,
-   "goal_diff": 13,
-   "points": 23,
+   "team": "Nurnberg",
+   "played": 14,
+   "won": 7,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 29,
+   "goals_against": 21,
+   "goal_diff": 8,
+   "points": 24,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Kaiserslautern",
-   "played": 13,
+   "team": "Wolfsburg",
+   "played": 14,
    "won": 6,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 3,
-   "goals_for": 12,
-   "goals_against": 12,
-   "goal_diff": 0,
-   "points": 22,
+   "goals_for": 30,
+   "goals_against": 20,
+   "goal_diff": 10,
+   "points": 23,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Heidenheim",
-   "played": 13,
-   "won": 5,
-   "drawn": 4,
-   "lost": 4,
-   "goals_for": 23,
-   "goals_against": 24,
-   "goal_diff": -1,
-   "points": 19,
+   "team": "Bochum",
+   "played": 14,
+   "won": 6,
+   "drawn": 2,
+   "lost": 6,
+   "goals_for": 16,
+   "goals_against": 16,
+   "goal_diff": 0,
+   "points": 20,
    "flag": null
   },
   {
    "position": 7,
    "team": "Bielefeld",
-   "played": 13,
+   "played": 14,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
    "goals_for": 19,
    "goals_against": 18,
    "goal_diff": 1,
-   "points": 18,
+   "points": 19,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Hannover",
-   "played": 13,
+   "team": "Heidenheim",
+   "played": 14,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 15,
-   "goals_against": 19,
-   "goal_diff": -4,
-   "points": 18,
+   "goals_for": 24,
+   "goals_against": 26,
+   "goal_diff": -2,
+   "points": 19,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Bochum",
-   "played": 13,
+   "team": "Hannover",
+   "played": 14,
    "won": 5,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 13,
-   "goals_against": 15,
-   "goal_diff": -2,
-   "points": 17,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 18,
+   "goals_against": 22,
+   "goal_diff": -4,
+   "points": 19,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Braunschweig",
-   "played": 13,
+   "team": "St Pauli",
+   "played": 14,
    "won": 4,
-   "drawn": 3,
-   "lost": 6,
-   "goals_for": 19,
-   "goals_against": 20,
+   "drawn": 6,
+   "lost": 4,
+   "goals_for": 18,
+   "goals_against": 19,
    "goal_diff": -1,
-   "points": 15,
+   "points": 18,
    "flag": null
   },
   {
    "position": 11,
-   "team": "St Pauli",
-   "played": 13,
-   "won": 3,
-   "drawn": 6,
-   "lost": 4,
-   "goals_for": 16,
-   "goals_against": 18,
-   "goal_diff": -2,
-   "points": 15,
-   "flag": null
-  },
-  {
-   "position": 12,
    "team": "Dresden",
-   "played": 13,
+   "played": 14,
    "won": 4,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 6,
    "goals_for": 19,
    "goals_against": 23,
    "goal_diff": -4,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Braunschweig",
+   "played": 14,
+   "won": 4,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 19,
+   "goals_against": 21,
+   "goal_diff": -2,
    "points": 15,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Greuther Furth",
-   "played": 13,
-   "won": 3,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 14,
-   "goals_against": 21,
-   "goal_diff": -7,
-   "points": 13,
+   "team": "Darmstadt",
+   "played": 14,
+   "won": 4,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 13,
+   "goals_against": 24,
+   "goal_diff": -11,
+   "points": 15,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Osnabruck",
-   "played": 13,
+   "team": "Holstein Kiel",
+   "played": 14,
    "won": 3,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 14,
-   "goals_against": 19,
-   "goal_diff": -5,
-   "points": 12,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 15,
+   "goals_against": 17,
+   "goal_diff": -2,
+   "points": 14,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Darmstadt",
-   "played": 13,
+   "team": "Cottbus",
+   "played": 14,
    "won": 3,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 12,
-   "goals_against": 24,
-   "goal_diff": -12,
-   "points": 12,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 21,
+   "goals_against": 27,
+   "goal_diff": -6,
+   "points": 14,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Karlsruhe",
-   "played": 13,
+   "team": "Greuther Furth",
+   "played": 14,
    "won": 3,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 15,
-   "goals_against": 28,
-   "goal_diff": -13,
-   "points": 12,
+   "goals_for": 16,
+   "goals_against": 24,
+   "goal_diff": -8,
+   "points": 13,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Holstein Kiel",
-   "played": 13,
-   "won": 2,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 14,
-   "goals_against": 17,
-   "goal_diff": -3,
-   "points": 11,
+   "team": "Osnabruck",
+   "played": 14,
+   "won": 3,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 15,
+   "goals_against": 21,
+   "goal_diff": -6,
+   "points": 12,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Cottbus",
-   "played": 13,
-   "won": 2,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 19,
-   "goals_against": 26,
-   "goal_diff": -7,
-   "points": 11,
+   "team": "Karlsruhe",
+   "played": 14,
+   "won": 3,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 15,
+   "goals_against": 29,
+   "goal_diff": -14,
+   "points": 12,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Holstein Kiel",
-   "last5": "WLLLW"
+   "last5": "WWLLL"
   },
   {
    "team": "Bochum",
-   "last5": "WLWWD"
+   "last5": "WWLWW"
   },
   {
    "team": "Wolfsburg",
-   "last5": "DWLWD"
-  },
-  {
-   "team": "St Pauli",
-   "last5": "LWLLD"
-  },
-  {
-   "team": "Heidenheim",
-   "last5": "WLDLD"
-  },
-  {
-   "team": "Hannover",
-   "last5": "WWDWL"
-  },
-  {
-   "team": "Hertha",
-   "last5": "WWWWW"
-  },
-  {
-   "team": "Karlsruhe",
-   "last5": "LDLWL"
-  },
-  {
-   "team": "Nurnberg",
-   "last5": "LLWWL"
-  },
-  {
-   "team": "Magdeburg",
-   "last5": "WWWDW"
-  },
-  {
-   "team": "Braunschweig",
-   "last5": "DWDLW"
-  },
-  {
-   "team": "Darmstadt",
-   "last5": "LWLDD"
-  },
-  {
-   "team": "Greuther Furth",
-   "last5": "DLLWL"
-  },
-  {
-   "team": "Kaiserslautern",
    "last5": "LDWLW"
   },
   {
-   "team": "Bielefeld",
-   "last5": "DLWWL"
+   "team": "St Pauli",
+   "last5": "WLWLL"
   },
   {
-   "team": "Dresden",
-   "last5": "WDWLL"
+   "team": "Heidenheim",
+   "last5": "LWLDL"
   },
   {
-   "team": "Osnabruck",
+   "team": "Hannover",
+   "last5": "DWWDW"
+  },
+  {
+   "team": "Hertha",
+   "last5": "DWWWW"
+  },
+  {
+   "team": "Karlsruhe",
+   "last5": "LLDLW"
+  },
+  {
+   "team": "Nurnberg",
+   "last5": "LLLWW"
+  },
+  {
+   "team": "Magdeburg",
+   "last5": "WWWWD"
+  },
+  {
+   "team": "Braunschweig",
+   "last5": "LDWDL"
+  },
+  {
+   "team": "Darmstadt",
+   "last5": "WLWLD"
+  },
+  {
+   "team": "Greuther Furth",
    "last5": "LDLLW"
   },
   {
+   "team": "Kaiserslautern",
+   "last5": "WLDWL"
+  },
+  {
+   "team": "Bielefeld",
+   "last5": "DDLWW"
+  },
+  {
+   "team": "Dresden",
+   "last5": "DWDWL"
+  },
+  {
+   "team": "Osnabruck",
+   "last5": "LLDLL"
+  },
+  {
    "team": "Cottbus",
-   "last5": "LLDLD"
+   "last5": "WLLDL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T12:30:00.000Z",
+   "home": "Wolfsburg",
+   "away": "Magdeburg",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T12:30:00.000Z",
+   "home": "St Pauli",
+   "away": "Heidenheim",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T12:30:00.000Z",
+   "home": "Darmstadt",
+   "away": "Braunschweig",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:30:00.000Z",
+   "home": "Hannover",
+   "away": "Hertha",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T12:00:00.000Z",
+   "home": "Karlsruhe",
+   "away": "Holstein Kiel",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T12:00:00.000Z",
+   "home": "Nurnberg",
+   "away": "Bochum",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T12:00:00.000Z",
+   "home": "Kaiserslautern",
+   "away": "Greuther Furth",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T17:30:00.000Z",
+   "home": "Bielefeld",
+   "away": "Dresden",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T17:30:00.000Z",
+   "home": "Cottbus",
+   "away": "Osnabruck",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-11-29",
    "kickoff_utc": "2026-11-29T12:30:00.000Z",
@@ -507,116 +588,7 @@
    "home_goals": 4,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T19:30:00.000Z",
-   "home": "Hertha",
-   "away": "Wolfsburg",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T12:00:00.000Z",
-   "home": "Holstein Kiel",
-   "away": "Bielefeld",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T12:00:00.000Z",
-   "home": "Nurnberg",
-   "away": "Darmstadt",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T12:00:00.000Z",
-   "home": "Osnabruck",
-   "away": "Kaiserslautern",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T17:30:00.000Z",
-   "home": "Braunschweig",
-   "away": "Cottbus",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T17:30:00.000Z",
-   "home": "Dresden",
-   "away": "Greuther Furth",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T12:30:00.000Z",
-   "home": "St Pauli",
-   "away": "Nurnberg",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T12:30:00.000Z",
-   "home": "Hannover",
-   "away": "Dresden",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T12:30:00.000Z",
-   "home": "Greuther Furth",
-   "away": "Holstein Kiel",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T12:30:00.000Z",
-   "home": "Wolfsburg",
-   "away": "Magdeburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T12:30:00.000Z",
-   "home": "St Pauli",
-   "away": "Heidenheim",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T12:30:00.000Z",
-   "home": "Darmstadt",
-   "away": "Braunschweig",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

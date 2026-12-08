@@ -7,283 +7,283 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-07T19:06:51.521Z",
+ "updated": "2026-12-08T01:08:28.225Z",
  "standings": [
   {
    "position": 1,
    "team": "Porto",
-   "played": 12,
+   "played": 13,
    "won": 12,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 0,
-   "goals_for": 29,
-   "goals_against": 5,
+   "goals_for": 31,
+   "goals_against": 7,
    "goal_diff": 24,
-   "points": 36,
+   "points": 37,
    "flag": null
   },
   {
    "position": 2,
    "team": "Benfica",
-   "played": 12,
-   "won": 10,
+   "played": 13,
+   "won": 11,
    "drawn": 1,
    "lost": 1,
-   "goals_for": 34,
+   "goals_for": 38,
    "goals_against": 10,
-   "goal_diff": 24,
-   "points": 31,
+   "goal_diff": 28,
+   "points": 34,
    "flag": null
   },
   {
    "position": 3,
    "team": "Sporting CP",
-   "played": 12,
-   "won": 7,
+   "played": 13,
+   "won": 8,
    "drawn": 3,
    "lost": 2,
-   "goals_for": 24,
-   "goals_against": 13,
-   "goal_diff": 11,
-   "points": 24,
+   "goals_for": 27,
+   "goals_against": 15,
+   "goal_diff": 12,
+   "points": 27,
    "flag": null
   },
   {
    "position": 4,
    "team": "Santa Clara",
-   "played": 12,
+   "played": 13,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 2,
-   "goals_for": 18,
-   "goals_against": 8,
+   "goals_for": 20,
+   "goals_against": 10,
    "goal_diff": 10,
-   "points": 24,
+   "points": 25,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Gil Vicente",
-   "played": 12,
+   "team": "Arouca",
+   "played": 13,
    "won": 6,
    "drawn": 3,
-   "lost": 3,
-   "goals_for": 14,
-   "goals_against": 9,
-   "goal_diff": 5,
+   "lost": 4,
+   "goals_for": 15,
+   "goals_against": 11,
+   "goal_diff": 4,
    "points": 21,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Arouca",
-   "played": 12,
+   "team": "Gil Vicente",
+   "played": 13,
    "won": 6,
    "drawn": 3,
-   "lost": 3,
-   "goals_for": 13,
-   "goals_against": 8,
-   "goal_diff": 5,
+   "lost": 4,
+   "goals_for": 14,
+   "goals_against": 10,
+   "goal_diff": 4,
    "points": 21,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Academico Viseu",
-   "played": 12,
+   "team": "Sporting Braga",
+   "played": 13,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 16,
-   "goals_against": 15,
-   "goal_diff": 1,
-   "points": 20,
+   "goals_for": 17,
+   "goals_against": 14,
+   "goal_diff": 3,
+   "points": 21,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Sporting Braga",
-   "played": 12,
-   "won": 5,
-   "drawn": 3,
-   "lost": 4,
-   "goals_for": 14,
-   "goals_against": 12,
-   "goal_diff": 2,
-   "points": 18,
+   "team": "Academico Viseu",
+   "played": 13,
+   "won": 6,
+   "drawn": 2,
+   "lost": 5,
+   "goals_for": 17,
+   "goals_against": 18,
+   "goal_diff": -1,
+   "points": 20,
    "flag": null
   },
   {
    "position": 9,
    "team": "Alverca",
-   "played": 12,
-   "won": 4,
+   "played": 13,
+   "won": 5,
    "drawn": 3,
    "lost": 5,
-   "goals_for": 16,
-   "goals_against": 16,
-   "goal_diff": 0,
-   "points": 15,
+   "goals_for": 20,
+   "goals_against": 18,
+   "goal_diff": 2,
+   "points": 18,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Moreirense",
-   "played": 12,
+   "team": "Famalicao",
+   "played": 13,
    "won": 4,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 13,
-   "goals_against": 20,
-   "goal_diff": -7,
-   "points": 14,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 18,
+   "goals_against": 19,
+   "goal_diff": -1,
+   "points": 16,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Famalicao",
-   "played": 12,
+   "team": "Estrela",
+   "played": 13,
    "won": 3,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 5,
-   "goals_for": 15,
-   "goals_against": 18,
-   "goal_diff": -3,
-   "points": 13,
+   "goals_for": 19,
+   "goals_against": 23,
+   "goal_diff": -4,
+   "points": 14,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Nacional",
-   "played": 12,
+   "team": "Moreirense",
+   "played": 13,
    "won": 4,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 7,
-   "goals_for": 13,
-   "goals_against": 20,
-   "goal_diff": -7,
-   "points": 13,
+   "goals_for": 15,
+   "goals_against": 24,
+   "goal_diff": -9,
+   "points": 14,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Estrela",
-   "played": 12,
-   "won": 2,
-   "drawn": 5,
-   "lost": 5,
-   "goals_for": 18,
-   "goals_against": 23,
-   "goal_diff": -5,
-   "points": 11,
+   "team": "Nacional",
+   "played": 13,
+   "won": 4,
+   "drawn": 1,
+   "lost": 8,
+   "goals_for": 13,
+   "goals_against": 24,
+   "goal_diff": -11,
+   "points": 13,
    "flag": null
   },
   {
    "position": 14,
    "team": "Guimaraes",
-   "played": 12,
+   "played": 13,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 6,
    "goals_for": 12,
    "goals_against": 13,
    "goal_diff": -1,
-   "points": 10,
+   "points": 11,
    "flag": null
   },
   {
    "position": 15,
    "team": "Casa Pia",
-   "played": 12,
+   "played": 13,
    "won": 2,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 7,
-   "goals_against": 21,
+   "goals_for": 9,
+   "goals_against": 23,
    "goal_diff": -14,
-   "points": 9,
+   "points": 10,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Maritimo",
-   "played": 11,
+   "team": "Rio Ave",
+   "played": 13,
    "won": 2,
-   "drawn": 2,
-   "lost": 7,
-   "goals_for": 10,
-   "goals_against": 23,
-   "goal_diff": -13,
-   "points": 8,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 11,
+   "goals_against": 26,
+   "goal_diff": -15,
+   "points": 9,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Rio Ave",
+   "team": "Maritimo",
    "played": 12,
    "won": 2,
    "drawn": 2,
    "lost": 8,
-   "goals_for": 9,
-   "goals_against": 24,
-   "goal_diff": -15,
+   "goals_for": 12,
+   "goals_against": 26,
+   "goal_diff": -14,
    "points": 8,
    "flag": null
   },
   {
    "position": 18,
    "team": "Estoril",
-   "played": 11,
+   "played": 12,
    "won": 0,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 9,
    "goals_for": 6,
    "goals_against": 23,
    "goal_diff": -17,
-   "points": 2,
+   "points": 3,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Sporting CP",
-   "last5": "LWWLW"
+   "last5": "WLWWL"
   },
   {
    "team": "Sporting Braga",
-   "last5": "DWWLL"
+   "last5": "WDWWL"
   },
   {
    "team": "Rio Ave",
-   "last5": "DLLLW"
+   "last5": "DDLLL"
   },
   {
    "team": "Nacional",
-   "last5": "WWLWL"
+   "last5": "LWWLW"
   },
   {
    "team": "Casa Pia",
-   "last5": "DDLWL"
+   "last5": "DDDLW"
   },
   {
    "team": "Porto",
-   "last5": "WWWWW"
+   "last5": "DWWWW"
   },
   {
    "team": "Gil Vicente",
-   "last5": "WWDLW"
+   "last5": "LWWDL"
   },
   {
    "team": "Estoril",
-   "last5": "LLLLL"
+   "last5": "DLLLL"
   },
   {
    "team": "Santa Clara",
-   "last5": "WLWLW"
+   "last5": "DWLWL"
   },
   {
    "team": "Famalicao",
-   "last5": "LWLWL"
+   "last5": "WLWLW"
   },
   {
    "team": "Benfica",
@@ -291,34 +291,115 @@
   },
   {
    "team": "Moreirense",
-   "last5": "LLWWL"
+   "last5": "LLLWW"
   },
   {
    "team": "Estrela",
-   "last5": "DLLLL"
+   "last5": "WDLLL"
   },
   {
    "team": "Arouca",
-   "last5": "DLWWW"
+   "last5": "LDLWW"
   },
   {
    "team": "Guimaraes",
-   "last5": "DLDWL"
+   "last5": "DDLDW"
   },
   {
    "team": "Alverca",
-   "last5": "WDLLW"
+   "last5": "WWDLL"
   },
   {
    "team": "Maritimo",
-   "last5": "LLLLD"
+   "last5": "LLLLL"
   },
   {
    "team": "Academico Viseu",
-   "last5": "LLWWW"
+   "last5": "LLLWW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T20:15:00.000Z",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "home_goals": 4,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T20:30:00.000Z",
+   "home": "Famalicao",
+   "away": "Academico Viseu",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "home": "Estoril",
+   "away": "Guimaraes",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:30:00.000Z",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:30:00.000Z",
+   "home": "Estrela",
+   "away": "Gil Vicente",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T20:30:00.000Z",
+   "home": "Sporting Braga",
+   "away": "Arouca",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T18:00:00.000Z",
+   "home": "Santa Clara",
+   "away": "Porto",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:30:00.000Z",
+   "home": "Nacional",
+   "away": "Benfica",
+   "home_goals": 0,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T20:15:00.000Z",
+   "home": "Sporting CP",
+   "away": "Maritimo",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-11-30",
    "kickoff_utc": "2026-11-30T20:15:00.000Z",
@@ -507,134 +588,7 @@
    "home_goals": 0,
    "away_goals": 2,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T18:00:00.000Z",
-   "home": "Academico Viseu",
-   "away": "Rio Ave",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-01",
-   "kickoff_utc": "2026-11-01T15:30:00.000Z",
-   "home": "Arouca",
-   "away": "Nacional",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T20:30:00.000Z",
-   "home": "Porto",
-   "away": "Estoril",
-   "home_goals": 4,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T15:30:00.000Z",
-   "home": "Moreirense",
-   "away": "Estrela",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-30",
-   "kickoff_utc": "2026-10-30T20:15:00.000Z",
-   "home": "Casa Pia",
-   "away": "Sporting CP",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-26",
-   "kickoff_utc": "2026-10-26T18:45:00.000Z",
-   "home": "Santa Clara",
-   "away": "Benfica",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T20:30:00.000Z",
-   "home": "Sporting CP",
-   "away": "Academico Viseu",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T18:00:00.000Z",
-   "home": "Rio Ave",
-   "away": "Famalicao",
-   "home_goals": 0,
-   "away_goals": 4,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-25",
-   "kickoff_utc": "2026-10-25T18:00:00.000Z",
-   "home": "Nacional",
-   "away": "Sporting Braga",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:30:00.000Z",
-   "home": "Rio Ave",
-   "away": "Casa Pia",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:30:00.000Z",
-   "home": "Estrela",
-   "away": "Gil Vicente",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T18:00:00.000Z",
-   "home": "Estoril",
-   "away": "Guimaraes",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T20:30:00.000Z",
-   "home": "Famalicao",
-   "away": "Academico Viseu",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-07",
-   "kickoff_utc": "2026-12-07T20:15:00.000Z",
-   "home": "Alverca",
-   "away": "Moreirense",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
