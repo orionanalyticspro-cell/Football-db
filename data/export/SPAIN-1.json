@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-09T18:59:42.709Z",
+ "updated": "2026-12-10T01:34:00.126Z",
  "standings": [
   {
    "position": 1,
@@ -76,6 +76,19 @@
   },
   {
    "position": 6,
+   "team": "Athletic Club",
+   "played": 15,
+   "won": 6,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 25,
+   "goals_against": 16,
+   "goal_diff": 9,
+   "points": 23,
+   "flag": null
+  },
+  {
+   "position": 7,
    "team": "Real Sociedad",
    "played": 16,
    "won": 7,
@@ -88,7 +101,7 @@
    "flag": null
   },
   {
-   "position": 7,
+   "position": 8,
    "team": "Villarreal",
    "played": 15,
    "won": 6,
@@ -98,19 +111,6 @@
    "goals_against": 20,
    "goal_diff": 4,
    "points": 21,
-   "flag": null
-  },
-  {
-   "position": 8,
-   "team": "Athletic Club",
-   "played": 14,
-   "won": 5,
-   "drawn": 5,
-   "lost": 4,
-   "goals_for": 20,
-   "goals_against": 16,
-   "goal_diff": 4,
-   "points": 20,
    "flag": null
   },
   {
@@ -168,13 +168,13 @@
   {
    "position": 13,
    "team": "Rayo Vallecano",
-   "played": 14,
+   "played": 15,
    "won": 5,
    "drawn": 3,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 18,
-   "goals_against": 23,
-   "goal_diff": -5,
+   "goals_against": 28,
+   "goal_diff": -10,
    "points": 18,
    "flag": null
   },
