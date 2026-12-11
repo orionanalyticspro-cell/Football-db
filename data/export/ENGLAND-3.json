@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-11T07:45:35.402Z",
+ "updated": "2026-12-11T13:31:33.458Z",
  "standings": [
   {
    "position": 1,
@@ -698,6 +698,105 @@
    "kickoff_utc": "2026-12-10T20:00:00.000Z",
    "home": "Leicester",
    "away": "Sheffield Wednesday",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Burton",
+   "away": "Reading",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Stevenage",
+   "away": "Stockport",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Oxford",
+   "away": "Blackpool",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Luton",
+   "away": "Wigan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Mansfield",
+   "away": "Wycombe",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Peterboro",
+   "away": "Barnsley",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Huddersfield",
+   "away": "Leyton Orient",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Bradford",
+   "away": "AFC Wimbledon",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Doncaster",
+   "away": "Bromley",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Notts County",
+   "away": "Plymouth",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

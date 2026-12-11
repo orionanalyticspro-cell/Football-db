@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-11T07:45:37.234Z",
+ "updated": "2026-12-11T13:31:35.323Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T17:30:00.000Z",
+   "home": "Magdeburg",
+   "away": "Nurnberg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T17:30:00.000Z",
+   "home": "Bielefeld",
+   "away": "Kaiserslautern",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:00:00.000Z",
+   "home": "Holstein Kiel",
+   "away": "Hannover",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:00:00.000Z",
+   "home": "Hertha",
+   "away": "Darmstadt",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:00:00.000Z",
+   "home": "Braunschweig",
+   "away": "Karlsruhe",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T19:30:00.000Z",
+   "home": "Dresden",
+   "away": "Cottbus",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T12:30:00.000Z",
+   "home": "Bochum",
+   "away": "Heidenheim",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T12:30:00.000Z",
+   "home": "Greuther Furth",
+   "away": "Wolfsburg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T12:30:00.000Z",
+   "home": "Osnabruck",
+   "away": "St Pauli",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

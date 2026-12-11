@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-11T07:45:40.150Z",
+ "updated": "2026-12-11T13:31:38.304Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T20:15:00.000Z",
+   "home": "Academico Viseu",
+   "away": "Arouca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:30:00.000Z",
+   "home": "Estoril",
+   "away": "Santa Clara",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T18:00:00.000Z",
+   "home": "Maritimo",
+   "away": "Rio Ave",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T20:30:00.000Z",
+   "home": "Gil Vicente",
+   "away": "Sporting CP",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T15:30:00.000Z",
+   "home": "Casa Pia",
+   "away": "Nacional",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T15:30:00.000Z",
+   "home": "Moreirense",
+   "away": "Famalicao",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T18:00:00.000Z",
+   "home": "Guimaraes",
+   "away": "Alverca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T20:30:00.000Z",
+   "home": "Porto",
+   "away": "Estrela",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-14",
+   "kickoff_utc": "2026-12-14T20:15:00.000Z",
+   "home": "Benfica",
+   "away": "Sporting Braga",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
