@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-12T19:04:52.299Z",
+ "updated": "2026-12-13T01:38:06.682Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-11",
-   "kickoff_utc": "2026-12-11T17:00:00.000Z",
-   "home": "Wisla Plock",
-   "away": "Rakow",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-11",
-   "kickoff_utc": "2026-12-11T19:30:00.000Z",
-   "home": "Legia Warszawa",
-   "away": "Pogon Szczecin",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T13:45:00.000Z",

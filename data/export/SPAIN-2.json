@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-12T19:04:54.662Z",
+ "updated": "2026-12-13T01:38:08.464Z",
  "standings": [
   {
    "position": 1,
@@ -659,15 +659,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-11",
-   "kickoff_utc": "2026-12-11T19:30:00.000Z",
-   "home": "Almeria",
-   "away": "Albacete",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
