@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:45.327Z",
+ "updated": "2026-12-14T01:32:09.740Z",
  "standings": [
   {
    "position": 1,
@@ -694,105 +694,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Wolverhampton Wanderers",
-   "away": "Millwall",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "West Ham United",
-   "away": "Bristol City",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Sheffield United",
-   "away": "Burnley",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Blackburn",
-   "away": "Derby",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Cardiff",
-   "away": "Southampton",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Portsmouth",
-   "away": "Birmingham",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "QPR",
-   "away": "Watford",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Stoke",
-   "away": "West Bromwich Albion",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Lincoln",
-   "away": "Norwich",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:30:00.000Z",
-   "home": "Preston",
-   "away": "Middlesbrough",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "home": "Charlton",
-   "away": "Swansea",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T14:00:00.000Z",
    "home": "Lincoln",
@@ -959,6 +860,105 @@
    "kickoff_utc": "2026-12-26T12:00:00.000Z",
    "home": "Cardiff",
    "away": "Millwall",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:00:00.000Z",
+   "home": "QPR",
+   "away": "Bristol City",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:00:00.000Z",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:00:00.000Z",
+   "home": "Charlton",
+   "away": "Southampton",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:00:00.000Z",
+   "home": "Lincoln",
+   "away": "West Bromwich Albion",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:30:00.000Z",
+   "home": "Bolton",
+   "away": "Burnley",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Derby",
+   "away": "Sheffield United",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Swansea",
+   "away": "QPR",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

@@ -7,38 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-13T19:06:49.785Z",
+ "updated": "2026-12-14T01:32:13.341Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:30:00.000Z",
-   "home": "Csikszereda M. Ciuc",
-   "away": "Farul Constanta",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "home": "Corvinul",
-   "away": "FC Botosani",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:00:00.000Z",
-   "home": "FCSB",
-   "away": "Sepsi Sf. Gheorghe",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T15:45:00.000Z",

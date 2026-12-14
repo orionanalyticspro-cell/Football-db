@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:43.639Z",
+ "updated": "2026-12-14T01:32:08.353Z",
  "standings": [
   {
    "position": 1,
@@ -490,24 +490,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:00:00.000Z",
-   "home": "Tirol",
-   "away": "Altach",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:30:00.000Z",
-   "home": "Rapid Wien",
-   "away": "Ried",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
    "home": "Salzburg",
@@ -755,6 +737,24 @@
    "kickoff_utc": "2027-02-20T11:00:00.000Z",
    "home": "Ried",
    "away": "Sturm Graz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-20",
+   "kickoff_utc": "2027-02-20T11:00:00.000Z",
+   "home": "Wolfsberger AC",
+   "away": "Altach",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-02-20",
+   "kickoff_utc": "2027-02-20T11:00:00.000Z",
+   "home": "Hartberg",
+   "away": "Tirol",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

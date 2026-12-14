@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:48.040Z",
+ "updated": "2026-12-14T01:32:11.889Z",
  "standings": [
   {
    "position": 1,
@@ -625,51 +625,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:00:00.000Z",
-   "home": "Pisa",
-   "away": "Ascoli",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:00:00.000Z",
-   "home": "Juve Stabia",
-   "away": "Padova",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:00:00.000Z",
-   "home": "Mantova",
-   "away": "Benevento",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:15:00.000Z",
-   "home": "Cesena",
-   "away": "Palermo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:30:00.000Z",
-   "home": "Sampdoria",
-   "away": "Vicenza",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T14:00:00.000Z",

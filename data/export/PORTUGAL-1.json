@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:49.567Z",
+ "updated": "2026-12-14T01:32:13.160Z",
  "standings": [
   {
    "position": 1,
@@ -591,33 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:30:00.000Z",
-   "home": "Estoril",
-   "away": "Santa Clara",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:00:00.000Z",
-   "home": "Maritimo",
-   "away": "Rio Ave",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:30:00.000Z",
-   "home": "Gil Vicente",
-   "away": "Sporting CP",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T15:30:00.000Z",

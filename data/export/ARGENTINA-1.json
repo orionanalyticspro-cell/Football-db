@@ -7,19 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-13T19:06:43.411Z",
+ "updated": "2026-12-14T01:32:08.181Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T22:00:00.000Z",
-   "home": "Rosario Central",
-   "away": "River Plate",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

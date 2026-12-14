@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:46.638Z",
+ "updated": "2026-12-14T01:32:10.795Z",
  "standings": [
   {
    "position": 1,
@@ -591,33 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "home": "Red Star",
-   "away": "Grenoble",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "home": "Pau FC",
-   "away": "Saint-Étienne",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:00:00.000Z",
-   "home": "Metz",
-   "away": "Reims",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T19:45:00.000Z",

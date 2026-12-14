@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-13T19:06:47.819Z",
+ "updated": "2026-12-14T01:32:11.705Z",
  "standings": [
   {
    "position": 1,
@@ -626,33 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:00:00.000Z",
-   "home": "Cagliari",
-   "away": "Venezia",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:00:00.000Z",
-   "home": "Lecce",
-   "away": "Sassuolo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "home": "Como",
-   "away": "Bologna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T11:00:00.000Z",
    "home": "Inter",
@@ -891,6 +864,33 @@
    "kickoff_utc": "2027-01-03T11:00:00.000Z",
    "home": "Torino",
    "away": "Venezia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Bologna",
+   "away": "Juventus",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Cagliari",
+   "away": "Genoa",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
