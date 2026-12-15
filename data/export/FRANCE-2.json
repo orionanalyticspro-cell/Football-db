@@ -7,239 +7,239 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-14T19:24:55.832Z",
+ "updated": "2026-12-15T01:32:13.179Z",
  "standings": [
   {
    "position": 1,
    "team": "Saint-Étienne",
-   "played": 14,
+   "played": 15,
    "won": 10,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 2,
-   "goals_for": 26,
-   "goals_against": 11,
+   "goals_for": 29,
+   "goals_against": 14,
    "goal_diff": 15,
-   "points": 32,
+   "points": 33,
    "flag": null
   },
   {
    "position": 2,
    "team": "Nancy",
-   "played": 14,
+   "played": 15,
    "won": 9,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 3,
-   "goals_for": 18,
-   "goals_against": 9,
+   "goals_for": 19,
+   "goals_against": 10,
    "goal_diff": 9,
-   "points": 29,
+   "points": 30,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Montpellier",
-   "played": 14,
+   "team": "Reims",
+   "played": 15,
    "won": 7,
-   "drawn": 4,
-   "lost": 3,
-   "goals_for": 19,
-   "goals_against": 11,
-   "goal_diff": 8,
-   "points": 25,
+   "drawn": 6,
+   "lost": 2,
+   "goals_for": 27,
+   "goals_against": 17,
+   "goal_diff": 10,
+   "points": 27,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Reims",
-   "played": 14,
-   "won": 6,
-   "drawn": 6,
-   "lost": 2,
-   "goals_for": 25,
-   "goals_against": 16,
-   "goal_diff": 9,
-   "points": 24,
+   "team": "Montpellier",
+   "played": 15,
+   "won": 7,
+   "drawn": 5,
+   "lost": 3,
+   "goals_for": 19,
+   "goals_against": 11,
+   "goal_diff": 8,
+   "points": 26,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Metz",
-   "played": 14,
-   "won": 6,
-   "drawn": 5,
-   "lost": 3,
-   "goals_for": 25,
-   "goals_against": 20,
-   "goal_diff": 5,
-   "points": 23,
+   "team": "Dunkerque",
+   "played": 15,
+   "won": 7,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 27,
+   "goals_against": 23,
+   "goal_diff": 4,
+   "points": 24,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Dunkerque",
-   "played": 14,
+   "team": "Metz",
+   "played": 15,
    "won": 6,
-   "drawn": 3,
-   "lost": 5,
-   "goals_for": 23,
-   "goals_against": 21,
-   "goal_diff": 2,
-   "points": 21,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 26,
+   "goals_against": 22,
+   "goal_diff": 4,
+   "points": 23,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Pau FC",
-   "played": 14,
-   "won": 6,
+   "team": "Red Star",
+   "played": 15,
+   "won": 7,
    "drawn": 2,
    "lost": 6,
-   "goals_for": 20,
-   "goals_against": 19,
-   "goal_diff": 1,
-   "points": 20,
+   "goals_for": 19,
+   "goals_against": 21,
+   "goal_diff": -2,
+   "points": 23,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Annecy",
-   "played": 14,
+   "team": "Dijon",
+   "played": 15,
    "won": 6,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 21,
-   "goals_against": 23,
-   "goal_diff": -2,
-   "points": 20,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 22,
+   "goals_against": 20,
+   "goal_diff": 2,
+   "points": 22,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Red Star",
-   "played": 14,
+   "team": "Pau FC",
+   "played": 15,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 6,
-   "goals_for": 18,
-   "goals_against": 21,
-   "goal_diff": -3,
-   "points": 20,
+   "goals_for": 23,
+   "goals_against": 22,
+   "goal_diff": 1,
+   "points": 21,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Dijon",
-   "played": 14,
-   "won": 5,
-   "drawn": 4,
-   "lost": 5,
-   "goals_for": 21,
-   "goals_against": 20,
-   "goal_diff": 1,
-   "points": 19,
+   "team": "Annecy",
+   "played": 15,
+   "won": 6,
+   "drawn": 3,
+   "lost": 6,
+   "goals_for": 23,
+   "goals_against": 25,
+   "goal_diff": -2,
+   "points": 21,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Guingamp",
-   "played": 14,
-   "won": 5,
-   "drawn": 2,
-   "lost": 7,
-   "goals_for": 19,
-   "goals_against": 22,
+   "team": "Boulogne",
+   "played": 15,
+   "won": 4,
+   "drawn": 7,
+   "lost": 4,
+   "goals_for": 18,
+   "goals_against": 15,
+   "goal_diff": 3,
+   "points": 19,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Nantes",
+   "played": 15,
+   "won": 4,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 18,
+   "goals_against": 21,
    "goal_diff": -3,
    "points": 17,
    "flag": null
   },
   {
-   "position": 12,
-   "team": "Boulogne",
-   "played": 14,
-   "won": 3,
-   "drawn": 7,
-   "lost": 4,
-   "goals_for": 15,
-   "goals_against": 13,
-   "goal_diff": 2,
-   "points": 16,
-   "flag": null
-  },
-  {
    "position": 13,
-   "team": "Nantes",
-   "played": 14,
-   "won": 4,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 16,
-   "goals_against": 19,
-   "goal_diff": -3,
-   "points": 16,
+   "team": "Guingamp",
+   "played": 15,
+   "won": 5,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 19,
+   "goals_against": 23,
+   "goal_diff": -4,
+   "points": 17,
    "flag": null
   },
   {
    "position": 14,
    "team": "Rodez",
-   "played": 14,
+   "played": 15,
    "won": 5,
    "drawn": 1,
-   "lost": 8,
-   "goals_for": 20,
-   "goals_against": 25,
-   "goal_diff": -5,
+   "lost": 9,
+   "goals_for": 22,
+   "goals_against": 28,
+   "goal_diff": -6,
    "points": 16,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Laval",
-   "played": 14,
-   "won": 3,
-   "drawn": 4,
-   "lost": 7,
-   "goals_for": 18,
-   "goals_against": 26,
+   "team": "Sochaux",
+   "played": 15,
+   "won": 2,
+   "drawn": 7,
+   "lost": 6,
+   "goals_for": 10,
+   "goals_against": 18,
    "goal_diff": -8,
    "points": 13,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Sochaux",
-   "played": 14,
-   "won": 2,
-   "drawn": 6,
-   "lost": 6,
-   "goals_for": 10,
-   "goals_against": 18,
-   "goal_diff": -8,
-   "points": 12,
+   "team": "Laval",
+   "played": 15,
+   "won": 3,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 20,
+   "goals_against": 30,
+   "goal_diff": -10,
+   "points": 13,
    "flag": null
   },
   {
    "position": 17,
    "team": "Clermont",
-   "played": 14,
+   "played": 15,
    "won": 1,
-   "drawn": 8,
+   "drawn": 9,
    "lost": 5,
-   "goals_for": 13,
-   "goals_against": 22,
+   "goals_for": 14,
+   "goals_against": 23,
    "goal_diff": -9,
-   "points": 11,
+   "points": 12,
    "flag": null
   },
   {
    "position": 18,
    "team": "Grenoble",
-   "played": 14,
+   "played": 15,
    "won": 3,
    "drawn": 2,
-   "lost": 9,
+   "lost": 10,
    "goals_for": 14,
-   "goals_against": 25,
-   "goal_diff": -11,
+   "goals_against": 26,
+   "goal_diff": -12,
    "points": 11,
    "flag": null
   }
@@ -247,78 +247,159 @@
  "form": [
   {
    "team": "Saint-Étienne",
-   "last5": "DWWLW"
+   "last5": "DDWWL"
   },
   {
    "team": "Reims",
-   "last5": "WLLWD"
+   "last5": "WWLLW"
   },
   {
    "team": "Montpellier",
-   "last5": "DLLWW"
+   "last5": "DDLLW"
   },
   {
    "team": "Nantes",
-   "last5": "DWWDL"
+   "last5": "DDWWD"
   },
   {
    "team": "Metz",
-   "last5": "WWWLD"
+   "last5": "LWWWL"
   },
   {
    "team": "Rodez",
-   "last5": "LWLWW"
+   "last5": "LLWLW"
   },
   {
    "team": "Red Star",
-   "last5": "LWLLL"
+   "last5": "WLWLL"
   },
   {
    "team": "Clermont",
-   "last5": "LLWDL"
+   "last5": "DLLWD"
   },
   {
    "team": "Pau FC",
-   "last5": "LLLWW"
+   "last5": "DLLLW"
   },
   {
    "team": "Dunkerque",
-   "last5": "WWWLD"
+   "last5": "WWWWL"
   },
   {
    "team": "Annecy",
-   "last5": "DWLLW"
+   "last5": "DDWLL"
   },
   {
    "team": "Grenoble",
-   "last5": "LLWLL"
+   "last5": "LLLWL"
   },
   {
    "team": "Laval",
-   "last5": "DWLWL"
+   "last5": "LDWLW"
   },
   {
    "team": "Guingamp",
-   "last5": "WLLWW"
+   "last5": "LWLLW"
   },
   {
    "team": "Nancy",
-   "last5": "DWWWW"
+   "last5": "DDWWW"
   },
   {
    "team": "Boulogne",
-   "last5": "WLWLD"
+   "last5": "WWLWL"
   },
   {
    "team": "Dijon",
-   "last5": "DLWWL"
+   "last5": "WDLWW"
   },
   {
    "team": "Sochaux",
-   "last5": "DLLLL"
+   "last5": "DDLLL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-14",
+   "kickoff_utc": "2026-12-14T19:45:00.000Z",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T19:00:00.000Z",
+   "home": "Metz",
+   "away": "Reims",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T13:00:00.000Z",
+   "home": "Red Star",
+   "away": "Grenoble",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T13:00:00.000Z",
+   "home": "Pau FC",
+   "away": "Saint-Étienne",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T19:00:00.000Z",
+   "home": "Nantes",
+   "away": "Annecy",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T19:00:00.000Z",
+   "home": "Laval",
+   "away": "Dunkerque",
+   "home_goals": 2,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T19:00:00.000Z",
+   "home": "Guingamp",
+   "away": "Dijon",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T19:00:00.000Z",
+   "home": "Nancy",
+   "away": "Clermont",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T19:00:00.000Z",
+   "home": "Boulogne",
+   "away": "Rodez",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-12-07",
    "kickoff_utc": "2026-12-07T19:45:00.000Z",
@@ -507,98 +588,7 @@
    "home_goals": 1,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Montpellier",
-   "away": "Metz",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Dunkerque",
-   "away": "Guingamp",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Grenoble",
-   "away": "Reims",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Nancy",
-   "away": "Sochaux",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Boulogne",
-   "away": "Annecy",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-06",
-   "kickoff_utc": "2026-11-06T19:00:00.000Z",
-   "home": "Dijon",
-   "away": "Red Star",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T19:45:00.000Z",
-   "home": "Reims",
-   "away": "Sochaux",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-02",
-   "kickoff_utc": "2026-11-02T19:45:00.000Z",
-   "home": "Red Star",
-   "away": "Nancy",
-   "home_goals": 1,
-   "away_goals": 4,
-   "status": "finished"
-  },
-  {
-   "date": "2026-10-31",
-   "kickoff_utc": "2026-10-31T19:00:00.000Z",
-   "home": "Guingamp",
-   "away": "Saint-Étienne",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-14",
-   "kickoff_utc": "2026-12-14T19:45:00.000Z",
-   "home": "Sochaux",
-   "away": "Montpellier",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

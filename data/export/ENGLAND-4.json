@@ -7,317 +7,317 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-14T19:24:54.786Z",
+ "updated": "2026-12-15T01:32:12.009Z",
  "standings": [
   {
    "position": 1,
    "team": "Barnet",
-   "played": 17,
-   "won": 9,
+   "played": 18,
+   "won": 10,
    "drawn": 6,
    "lost": 2,
-   "goals_for": 34,
+   "goals_for": 35,
    "goals_against": 21,
-   "goal_diff": 13,
-   "points": 33,
+   "goal_diff": 14,
+   "points": 36,
    "flag": null
   },
   {
    "position": 2,
    "team": "Salford",
-   "played": 18,
-   "won": 10,
+   "played": 19,
+   "won": 11,
    "drawn": 3,
    "lost": 5,
-   "goals_for": 29,
+   "goals_for": 30,
    "goals_against": 21,
-   "goal_diff": 8,
-   "points": 33,
+   "goal_diff": 9,
+   "points": 36,
    "flag": null
   },
   {
    "position": 3,
    "team": "Chesterfield",
-   "played": 18,
-   "won": 9,
+   "played": 19,
+   "won": 10,
    "drawn": 4,
    "lost": 5,
-   "goals_for": 33,
+   "goals_for": 34,
    "goals_against": 22,
-   "goal_diff": 11,
-   "points": 31,
+   "goal_diff": 12,
+   "points": 34,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Grimsby",
-   "played": 18,
+   "team": "Tranmere",
+   "played": 19,
    "won": 8,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 4,
-   "goals_for": 33,
+   "goals_for": 29,
    "goals_against": 22,
-   "goal_diff": 11,
-   "points": 30,
+   "goal_diff": 7,
+   "points": 31,
    "flag": null
   },
   {
    "position": 5,
-   "team": "Tranmere",
+   "team": "Walsall",
    "played": 18,
    "won": 7,
-   "drawn": 7,
-   "lost": 4,
-   "goals_for": 26,
-   "goals_against": 21,
-   "goal_diff": 5,
-   "points": 28,
+   "drawn": 9,
+   "lost": 2,
+   "goals_for": 28,
+   "goals_against": 16,
+   "goal_diff": 12,
+   "points": 30,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Walsall",
-   "played": 17,
-   "won": 6,
-   "drawn": 9,
-   "lost": 2,
-   "goals_for": 26,
-   "goals_against": 16,
+   "team": "Grimsby",
+   "played": 19,
+   "won": 8,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 33,
+   "goals_against": 23,
    "goal_diff": 10,
-   "points": 27,
+   "points": 30,
    "flag": null
   },
   {
    "position": 7,
+   "team": "Port Vale",
+   "played": 18,
+   "won": 8,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 25,
+   "goals_against": 23,
+   "goal_diff": 2,
+   "points": 28,
+   "flag": null
+  },
+  {
+   "position": 8,
    "team": "York",
-   "played": 18,
+   "played": 19,
    "won": 7,
    "drawn": 6,
-   "lost": 5,
-   "goals_for": 30,
-   "goals_against": 24,
-   "goal_diff": 6,
+   "lost": 6,
+   "goals_for": 31,
+   "goals_against": 27,
+   "goal_diff": 4,
    "points": 27,
    "flag": null
   },
   {
-   "position": 8,
-   "team": "Crewe",
-   "played": 18,
-   "won": 6,
-   "drawn": 9,
-   "lost": 3,
-   "goals_for": 26,
-   "goals_against": 25,
-   "goal_diff": 1,
-   "points": 27,
-   "flag": null
-  },
-  {
-   "position": 8,
-   "team": "Gillingham",
-   "played": 18,
+   "position": 9,
+   "team": "Fleetwood Town",
+   "played": 19,
    "won": 7,
    "drawn": 6,
-   "lost": 5,
-   "goals_for": 26,
-   "goals_against": 25,
-   "goal_diff": 1,
+   "lost": 6,
+   "goals_for": 24,
+   "goals_against": 21,
+   "goal_diff": 3,
    "points": 27,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Port Vale",
-   "played": 17,
+   "team": "Exeter",
+   "played": 19,
    "won": 7,
-   "drawn": 4,
+   "drawn": 6,
    "lost": 6,
-   "goals_for": 22,
-   "goals_against": 21,
-   "goal_diff": 1,
-   "points": 25,
+   "goals_for": 16,
+   "goals_against": 13,
+   "goal_diff": 3,
+   "points": 27,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Exeter",
-   "played": 18,
+   "team": "Crewe",
+   "played": 19,
    "won": 6,
-   "drawn": 6,
-   "lost": 6,
-   "goals_for": 13,
-   "goals_against": 11,
-   "goal_diff": 2,
-   "points": 24,
+   "drawn": 9,
+   "lost": 4,
+   "goals_for": 28,
+   "goals_against": 29,
+   "goal_diff": -1,
+   "points": 27,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Fleetwood Town",
-   "played": 18,
-   "won": 6,
+   "team": "Gillingham",
+   "played": 19,
+   "won": 7,
    "drawn": 6,
    "lost": 6,
-   "goals_for": 22,
-   "goals_against": 21,
-   "goal_diff": 1,
-   "points": 24,
+   "goals_for": 27,
+   "goals_against": 28,
+   "goal_diff": -1,
+   "points": 27,
    "flag": null
   },
   {
    "position": 13,
    "team": "Cheltenham",
-   "played": 18,
-   "won": 7,
+   "played": 19,
+   "won": 8,
    "drawn": 3,
    "lost": 8,
-   "goals_for": 27,
-   "goals_against": 32,
-   "goal_diff": -5,
-   "points": 24,
+   "goals_for": 31,
+   "goals_against": 34,
+   "goal_diff": -3,
+   "points": 27,
    "flag": null
   },
   {
    "position": 14,
    "team": "Newport County",
-   "played": 18,
+   "played": 19,
    "won": 5,
-   "drawn": 8,
+   "drawn": 9,
    "lost": 5,
-   "goals_for": 28,
-   "goals_against": 24,
+   "goals_for": 30,
+   "goals_against": 26,
    "goal_diff": 4,
-   "points": 23,
+   "points": 24,
    "flag": null
   },
   {
    "position": 15,
    "team": "Accrington",
-   "played": 18,
-   "won": 4,
+   "played": 19,
+   "won": 5,
    "drawn": 9,
    "lost": 5,
-   "goals_for": 27,
+   "goals_for": 29,
    "goals_against": 25,
-   "goal_diff": 2,
-   "points": 21,
+   "goal_diff": 4,
+   "points": 24,
    "flag": null
   },
   {
    "position": 16,
    "team": "Rochdale",
-   "played": 18,
+   "played": 19,
    "won": 6,
    "drawn": 3,
-   "lost": 9,
-   "goals_for": 23,
-   "goals_against": 32,
-   "goal_diff": -9,
+   "lost": 10,
+   "goals_for": 25,
+   "goals_against": 35,
+   "goal_diff": -10,
    "points": 21,
    "flag": null
   },
   {
    "position": 17,
    "team": "Shrewsbury",
-   "played": 18,
+   "played": 19,
    "won": 6,
    "drawn": 3,
-   "lost": 9,
-   "goals_for": 22,
-   "goals_against": 34,
-   "goal_diff": -12,
+   "lost": 10,
+   "goals_for": 24,
+   "goals_against": 37,
+   "goal_diff": -13,
    "points": 21,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Bristol Rvs",
-   "played": 18,
-   "won": 6,
-   "drawn": 2,
-   "lost": 10,
-   "goals_for": 21,
+   "team": "Oldham",
+   "played": 19,
+   "won": 5,
+   "drawn": 5,
+   "lost": 9,
+   "goals_for": 20,
    "goals_against": 28,
-   "goal_diff": -7,
+   "goal_diff": -8,
    "points": 20,
    "flag": null
   },
   {
    "position": 19,
-   "team": "Northampton",
-   "played": 18,
-   "won": 4,
-   "drawn": 7,
-   "lost": 7,
-   "goals_for": 14,
-   "goals_against": 18,
-   "goal_diff": -4,
-   "points": 19,
+   "team": "Bristol Rvs",
+   "played": 19,
+   "won": 6,
+   "drawn": 2,
+   "lost": 11,
+   "goals_for": 21,
+   "goals_against": 30,
+   "goal_diff": -9,
+   "points": 20,
    "flag": null
   },
   {
    "position": 20,
-   "team": "Swindon",
-   "played": 18,
-   "won": 5,
-   "drawn": 4,
-   "lost": 9,
-   "goals_for": 16,
-   "goals_against": 26,
-   "goal_diff": -10,
+   "team": "Northampton",
+   "played": 19,
+   "won": 4,
+   "drawn": 7,
+   "lost": 8,
+   "goals_for": 14,
+   "goals_against": 19,
+   "goal_diff": -5,
    "points": 19,
    "flag": null
   },
   {
    "position": 21,
-   "team": "Colchester",
-   "played": 17,
-   "won": 4,
-   "drawn": 6,
-   "lost": 7,
-   "goals_for": 18,
-   "goals_against": 24,
-   "goal_diff": -6,
-   "points": 18,
+   "team": "Swindon",
+   "played": 19,
+   "won": 5,
+   "drawn": 4,
+   "lost": 10,
+   "goals_for": 16,
+   "goals_against": 28,
+   "goal_diff": -12,
+   "points": 19,
    "flag": null
   },
   {
    "position": 22,
-   "team": "Crawley Town",
-   "played": 17,
+   "team": "Colchester",
+   "played": 18,
    "won": 4,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 8,
-   "goals_for": 17,
+   "goals_for": 18,
    "goals_against": 25,
-   "goal_diff": -8,
-   "points": 17,
+   "goal_diff": -7,
+   "points": 18,
    "flag": null
   },
   {
    "position": 23,
-   "team": "Oldham",
+   "team": "Crawley Town",
    "played": 18,
    "won": 4,
-   "drawn": 5,
-   "lost": 9,
-   "goals_for": 17,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 19,
    "goals_against": 27,
-   "goal_diff": -10,
-   "points": 17,
+   "goal_diff": -8,
+   "points": 18,
    "flag": null
   },
   {
    "position": 24,
    "team": "Rotherham",
-   "played": 17,
+   "played": 18,
    "won": 3,
    "drawn": 7,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 23,
-   "goals_against": 28,
-   "goal_diff": -5,
+   "goals_against": 30,
+   "goal_diff": -7,
    "points": 16,
    "flag": null
   }
@@ -325,102 +325,210 @@
  "form": [
   {
    "team": "Bristol Rvs",
-   "last5": "DLWLL"
+   "last5": "LDLWL"
   },
   {
    "team": "Northampton",
-   "last5": "LLDWD"
+   "last5": "LLLDW"
   },
   {
    "team": "Crawley Town",
-   "last5": "WLDDW"
+   "last5": "DWLDD"
   },
   {
    "team": "Exeter",
-   "last5": "LDDWL"
+   "last5": "WLDDW"
   },
   {
    "team": "Rotherham",
-   "last5": "LWDLD"
+   "last5": "LLWDL"
   },
   {
    "team": "Shrewsbury",
-   "last5": "LLLWL"
-  },
-  {
-   "team": "Port Vale",
-   "last5": "WWDLW"
-  },
-  {
-   "team": "Chesterfield",
-   "last5": "WWWWL"
-  },
-  {
-   "team": "Swindon",
    "last5": "LLLLW"
   },
   {
+   "team": "Port Vale",
+   "last5": "WWWDL"
+  },
+  {
+   "team": "Chesterfield",
+   "last5": "WWWWW"
+  },
+  {
+   "team": "Swindon",
+   "last5": "LLLLL"
+  },
+  {
    "team": "Colchester",
-   "last5": "LWLWL"
+   "last5": "LLWLW"
   },
   {
    "team": "Crewe",
-   "last5": "WLDDD"
+   "last5": "LWLDD"
   },
   {
    "team": "Cheltenham",
-   "last5": "LWLLL"
+   "last5": "WLWLL"
   },
   {
    "team": "Newport County",
-   "last5": "DLWDW"
+   "last5": "DDLWD"
   },
   {
    "team": "Accrington",
-   "last5": "LDDLD"
+   "last5": "WLDDL"
   },
   {
    "team": "Fleetwood Town",
-   "last5": "WDLWW"
-  },
-  {
-   "team": "Grimsby",
-   "last5": "WWDWW"
-  },
-  {
-   "team": "Gillingham",
    "last5": "WWDLW"
   },
   {
+   "team": "Grimsby",
+   "last5": "LWWDW"
+  },
+  {
+   "team": "Gillingham",
+   "last5": "LWWDL"
+  },
+  {
    "team": "Salford",
-   "last5": "LLDDW"
+   "last5": "WLLDD"
   },
   {
    "team": "Tranmere",
-   "last5": "WWWLW"
+   "last5": "WWWWL"
   },
   {
    "team": "Walsall",
-   "last5": "LDWDW"
-  },
-  {
-   "team": "Barnet",
    "last5": "WLDWD"
   },
   {
+   "team": "Barnet",
+   "last5": "WWLDW"
+  },
+  {
    "team": "Oldham",
-   "last5": "DLDLW"
+   "last5": "WDLDL"
   },
   {
    "team": "Rochdale",
-   "last5": "WWLLL"
+   "last5": "LWWLL"
   },
   {
    "team": "York",
-   "last5": "WLDWL"
+   "last5": "LWLDW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Bristol Rvs",
+   "away": "Accrington",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Exeter",
+   "away": "Rochdale",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Rotherham",
+   "away": "Walsall",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Shrewsbury",
+   "away": "Port Vale",
+   "home_goals": 2,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Cheltenham",
+   "away": "Crewe",
+   "home_goals": 4,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Fleetwood Town",
+   "away": "Swindon",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Salford",
+   "away": "Colchester",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Barnet",
+   "away": "Northampton",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Oldham",
+   "away": "Gillingham",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Chesterfield",
+   "away": "Grimsby",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Tranmere",
+   "away": "York",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T15:00:00.000Z",
@@ -580,114 +688,6 @@
    "home": "Colchester",
    "away": "York",
    "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Crewe",
-   "away": "Grimsby",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Fleetwood Town",
-   "away": "Accrington",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Salford",
-   "away": "Gillingham",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Walsall",
-   "away": "Northampton",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Rochdale",
-   "away": "Barnet",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T12:30:00.000Z",
-   "home": "Bristol Rvs",
-   "away": "Tranmere",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T12:30:00.000Z",
-   "home": "Exeter",
-   "away": "Crawley Town",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Crawley Town",
-   "away": "Barnet",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Port Vale",
-   "away": "Northampton",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Northampton",
-   "away": "Rochdale",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Crawley Town",
-   "away": "Fleetwood Town",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Chesterfield",
-   "away": "Shrewsbury",
-   "home_goals": 4,
    "away_goals": 1,
    "status": "finished"
   }

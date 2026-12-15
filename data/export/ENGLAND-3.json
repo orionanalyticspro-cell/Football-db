@@ -7,420 +7,528 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-14T19:24:54.527Z",
+ "updated": "2026-12-15T01:32:11.725Z",
  "standings": [
   {
    "position": 1,
-   "team": "Stockport",
+   "team": "Huddersfield",
    "played": 18,
    "won": 11,
-   "drawn": 2,
-   "lost": 5,
-   "goals_for": 35,
-   "goals_against": 17,
+   "drawn": 5,
+   "lost": 2,
+   "goals_for": 33,
+   "goals_against": 15,
    "goal_diff": 18,
-   "points": 35,
+   "points": 38,
    "flag": null
   },
   {
    "position": 2,
-   "team": "Huddersfield",
-   "played": 17,
+   "team": "Oxford",
+   "played": 18,
    "won": 10,
-   "drawn": 5,
-   "lost": 2,
-   "goals_for": 32,
-   "goals_against": 15,
-   "goal_diff": 17,
-   "points": 35,
+   "drawn": 7,
+   "lost": 1,
+   "goals_for": 34,
+   "goals_against": 19,
+   "goal_diff": 15,
+   "points": 37,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Oxford",
-   "played": 17,
-   "won": 9,
-   "drawn": 7,
-   "lost": 1,
-   "goals_for": 31,
+   "team": "Stockport",
+   "played": 19,
+   "won": 11,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 36,
    "goals_against": 18,
-   "goal_diff": 13,
-   "points": 34,
+   "goal_diff": 18,
+   "points": 36,
    "flag": null
   },
   {
    "position": 4,
    "team": "Luton",
-   "played": 17,
+   "played": 18,
    "won": 9,
    "drawn": 4,
-   "lost": 4,
-   "goals_for": 33,
-   "goals_against": 24,
-   "goal_diff": 9,
+   "lost": 5,
+   "goals_for": 34,
+   "goals_against": 27,
+   "goal_diff": 7,
    "points": 31,
    "flag": null
   },
   {
    "position": 5,
    "team": "Bradford",
-   "played": 17,
-   "won": 7,
+   "played": 18,
+   "won": 8,
    "drawn": 7,
    "lost": 3,
-   "goals_for": 18,
-   "goals_against": 13,
-   "goal_diff": 5,
-   "points": 28,
+   "goals_for": 20,
+   "goals_against": 14,
+   "goal_diff": 6,
+   "points": 31,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Sheffield Wednesday",
+   "team": "Leicester",
    "played": 18,
-   "won": 7,
-   "drawn": 6,
+   "won": 8,
+   "drawn": 5,
    "lost": 5,
-   "goals_for": 29,
-   "goals_against": 21,
-   "goal_diff": 8,
-   "points": 27,
+   "goals_for": 27,
+   "goals_against": 23,
+   "goal_diff": 4,
+   "points": 29,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Cambridge",
-   "played": 17,
-   "won": 7,
-   "drawn": 6,
-   "lost": 4,
-   "goals_for": 26,
-   "goals_against": 25,
-   "goal_diff": 1,
-   "points": 27,
+   "team": "Reading",
+   "played": 19,
+   "won": 8,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 36,
+   "goals_against": 24,
+   "goal_diff": 12,
+   "points": 28,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Leyton Orient",
-   "played": 16,
-   "won": 8,
-   "drawn": 2,
-   "lost": 6,
-   "goals_for": 27,
-   "goals_against": 17,
-   "goal_diff": 10,
-   "points": 26,
+   "team": "Milton Keynes Dons",
+   "played": 18,
+   "won": 6,
+   "drawn": 9,
+   "lost": 3,
+   "goals_for": 34,
+   "goals_against": 25,
+   "goal_diff": 9,
+   "points": 27,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Leicester",
-   "played": 17,
+   "team": "Sheffield Wednesday",
+   "played": 19,
    "won": 7,
-   "drawn": 5,
-   "lost": 5,
-   "goals_for": 25,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 29,
    "goals_against": 23,
-   "goal_diff": 2,
-   "points": 26,
+   "goal_diff": 6,
+   "points": 27,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Reading",
+   "team": "Cambridge",
    "played": 18,
    "won": 7,
-   "drawn": 4,
-   "lost": 7,
-   "goals_for": 31,
-   "goals_against": 22,
-   "goal_diff": 9,
-   "points": 25,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 27,
+   "goals_against": 29,
+   "goal_diff": -2,
+   "points": 27,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Plymouth",
-   "played": 18,
-   "won": 7,
-   "drawn": 4,
+   "team": "Leyton Orient",
+   "played": 17,
+   "won": 8,
+   "drawn": 2,
    "lost": 7,
-   "goals_for": 24,
-   "goals_against": 27,
-   "goal_diff": -3,
-   "points": 25,
+   "goals_for": 27,
+   "goals_against": 18,
+   "goal_diff": 9,
+   "points": 26,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Milton Keynes Dons",
-   "played": 17,
-   "won": 5,
-   "drawn": 9,
-   "lost": 3,
-   "goals_for": 30,
-   "goals_against": 24,
-   "goal_diff": 6,
-   "points": 24,
+   "team": "Plymouth",
+   "played": 19,
+   "won": 7,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 24,
+   "goals_against": 28,
+   "goal_diff": -4,
+   "points": 25,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Stevenage",
-   "played": 16,
+   "team": "Wycombe",
+   "played": 18,
    "won": 5,
-   "drawn": 6,
-   "lost": 5,
-   "goals_for": 18,
-   "goals_against": 14,
-   "goal_diff": 4,
-   "points": 21,
+   "drawn": 9,
+   "lost": 4,
+   "goals_for": 30,
+   "goals_against": 32,
+   "goal_diff": -2,
+   "points": 24,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Wycombe",
+   "team": "Stevenage",
    "played": 17,
-   "won": 4,
-   "drawn": 9,
-   "lost": 4,
-   "goals_for": 29,
-   "goals_against": 32,
-   "goal_diff": -3,
-   "points": 21,
+   "won": 5,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 19,
+   "goals_against": 15,
+   "goal_diff": 4,
+   "points": 22,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Burton",
-   "played": 18,
-   "won": 5,
-   "drawn": 6,
-   "lost": 7,
-   "goals_for": 25,
-   "goals_against": 30,
-   "goal_diff": -5,
-   "points": 21,
+   "team": "Wigan",
+   "played": 19,
+   "won": 6,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 20,
+   "goals_against": 27,
+   "goal_diff": -7,
+   "points": 22,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Mansfield",
-   "played": 16,
+   "team": "Burton",
+   "played": 19,
    "won": 5,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 21,
-   "goals_against": 22,
-   "goal_diff": -1,
-   "points": 20,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 27,
+   "goals_against": 35,
+   "goal_diff": -8,
+   "points": 21,
    "flag": null
   },
   {
    "position": 17,
-   "team": "AFC Wimbledon",
+   "team": "Mansfield",
    "played": 17,
    "won": 5,
    "drawn": 5,
    "lost": 7,
-   "goals_for": 14,
-   "goals_against": 26,
-   "goal_diff": -12,
+   "goals_for": 21,
+   "goals_against": 23,
+   "goal_diff": -2,
    "points": 20,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Wigan",
+   "team": "AFC Wimbledon",
    "played": 18,
    "won": 5,
-   "drawn": 4,
-   "lost": 9,
-   "goals_for": 17,
-   "goals_against": 26,
-   "goal_diff": -9,
-   "points": 19,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 15,
+   "goals_against": 28,
+   "goal_diff": -13,
+   "points": 20,
    "flag": null
   },
   {
    "position": 19,
    "team": "Notts County",
-   "played": 15,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 7,
    "lost": 5,
-   "goals_for": 14,
+   "goals_for": 15,
    "goals_against": 16,
-   "goal_diff": -2,
-   "points": 16,
+   "goal_diff": -1,
+   "points": 19,
    "flag": null
   },
   {
    "position": 20,
    "team": "Doncaster",
-   "played": 16,
+   "played": 17,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 8,
-   "goals_for": 20,
-   "goals_against": 28,
+   "goals_for": 21,
+   "goals_against": 29,
    "goal_diff": -8,
-   "points": 16,
+   "points": 17,
    "flag": null
   },
   {
    "position": 21,
-   "team": "Blackpool",
-   "played": 17,
-   "won": 3,
-   "drawn": 5,
-   "lost": 9,
-   "goals_for": 19,
-   "goals_against": 27,
-   "goal_diff": -8,
-   "points": 14,
-   "flag": null
-  },
-  {
-   "position": 22,
    "team": "Peterboro",
-   "played": 17,
+   "played": 18,
    "won": 3,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 9,
    "goals_for": 16,
    "goals_against": 28,
    "goal_diff": -12,
-   "points": 14,
+   "points": 15,
+   "flag": null
+  },
+  {
+   "position": 22,
+   "team": "Bromley",
+   "played": 18,
+   "won": 3,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 18,
+   "goals_against": 40,
+   "goal_diff": -22,
+   "points": 15,
    "flag": null
   },
   {
    "position": 23,
-   "team": "Bromley",
-   "played": 17,
+   "team": "Blackpool",
+   "played": 18,
    "won": 3,
    "drawn": 5,
-   "lost": 9,
-   "goals_for": 17,
-   "goals_against": 39,
-   "goal_diff": -22,
+   "lost": 10,
+   "goals_for": 20,
+   "goals_against": 30,
+   "goal_diff": -10,
    "points": 14,
    "flag": null
   },
   {
    "position": 24,
    "team": "Barnsley",
-   "played": 17,
+   "played": 18,
    "won": 2,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 11,
    "goals_for": 16,
    "goals_against": 33,
    "goal_diff": -17,
-   "points": 10,
+   "points": 11,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Sheffield Wednesday",
-   "last5": "LLDWW"
+   "last5": "LLLDW"
   },
   {
    "team": "Leicester",
-   "last5": "LWDWD"
+   "last5": "WLWDW"
   },
   {
    "team": "Oxford",
-   "last5": "DWDWW"
-  },
-  {
-   "team": "Plymouth",
-   "last5": "DDLLD"
-  },
-  {
-   "team": "Luton",
    "last5": "WDWDW"
   },
   {
-   "team": "Barnsley",
-   "last5": "DLLLL"
-  },
-  {
-   "team": "Mansfield",
-   "last5": "LLDDL"
-  },
-  {
-   "team": "Reading",
-   "last5": "LWLLL"
-  },
-  {
-   "team": "Burton",
-   "last5": "DWLLL"
-  },
-  {
-   "team": "Blackpool",
+   "team": "Plymouth",
    "last5": "LDDLL"
   },
   {
+   "team": "Luton",
+   "last5": "LWDWD"
+  },
+  {
+   "team": "Barnsley",
+   "last5": "DDLLL"
+  },
+  {
+   "team": "Mansfield",
+   "last5": "LLLDD"
+  },
+  {
+   "team": "Reading",
+   "last5": "WLWLL"
+  },
+  {
+   "team": "Burton",
+   "last5": "LDWLL"
+  },
+  {
+   "team": "Blackpool",
+   "last5": "LLDDL"
+  },
+  {
    "team": "Leyton Orient",
-   "last5": "WWWWL"
+   "last5": "LWWWW"
   },
   {
    "team": "Peterboro",
-   "last5": "DLLWL"
+   "last5": "DDLLW"
   },
   {
    "team": "Huddersfield",
-   "last5": "WWLDW"
+   "last5": "WWWLD"
   },
   {
    "team": "Stevenage",
-   "last5": "LDDWD"
+   "last5": "DLDDW"
   },
   {
    "team": "Stockport",
-   "last5": "WLWWW"
+   "last5": "DWLWW"
   },
   {
    "team": "Cambridge",
-   "last5": "WWLLD"
+   "last5": "LWWLL"
   },
   {
    "team": "Wigan",
-   "last5": "DDWWD"
+   "last5": "WDDWW"
   },
   {
    "team": "Wycombe",
-   "last5": "DDDLW"
+   "last5": "WDDDL"
   },
   {
    "team": "AFC Wimbledon",
-   "last5": "DWLWL"
+   "last5": "LDWLW"
   },
   {
    "team": "Bradford",
-   "last5": "DDWDL"
+   "last5": "WDDWD"
   },
   {
    "team": "Doncaster",
-   "last5": "WLDLL"
+   "last5": "DWLDL"
   },
   {
    "team": "Notts County",
-   "last5": "DDLWD"
+   "last5": "WDDLW"
   },
   {
    "team": "Milton Keynes Dons",
-   "last5": "DDDWW"
+   "last5": "WDDDW"
   },
   {
    "team": "Bromley",
-   "last5": "DLDWL"
+   "last5": "DDLDW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Oxford",
+   "away": "Blackpool",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Luton",
+   "away": "Wigan",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Mansfield",
+   "away": "Wycombe",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Peterboro",
+   "away": "Barnsley",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Huddersfield",
+   "away": "Leyton Orient",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Bradford",
+   "away": "AFC Wimbledon",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Doncaster",
+   "away": "Bromley",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Notts County",
+   "away": "Plymouth",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge",
+   "home_goals": 4,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Burton",
+   "away": "Reading",
+   "home_goals": 2,
+   "away_goals": 5,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Stevenage",
+   "away": "Stockport",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-10",
+   "kickoff_utc": "2026-12-10T20:00:00.000Z",
+   "home": "Leicester",
+   "away": "Sheffield Wednesday",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-12-05",
    "kickoff_utc": "2026-12-05T15:00:00.000Z",
@@ -581,114 +689,6 @@
    "away": "Leyton Orient",
    "home_goals": 1,
    "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Wigan",
-   "away": "Plymouth",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Wycombe",
-   "away": "Bradford",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "AFC Wimbledon",
-   "away": "Barnsley",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Bromley",
-   "away": "Burton",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T12:30:00.000Z",
-   "home": "Peterboro",
-   "away": "Cambridge",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T12:30:00.000Z",
-   "home": "Milton Keynes Dons",
-   "away": "Notts County",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-26",
-   "kickoff_utc": "2026-11-26T20:00:00.000Z",
-   "home": "Doncaster",
-   "away": "Huddersfield",
-   "home_goals": 2,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Blackpool",
-   "away": "Leicester",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Stevenage",
-   "away": "Sheffield Wednesday",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Bradford",
-   "away": "Barnsley",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-24",
-   "kickoff_utc": "2026-11-24T19:45:00.000Z",
-   "home": "Bromley",
-   "away": "Wycombe",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:00:00.000Z",
-   "home": "Oxford",
-   "away": "Wycombe",
-   "home_goals": 4,
-   "away_goals": 3,
    "status": "finished"
   }
  ],

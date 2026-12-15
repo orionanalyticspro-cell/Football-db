@@ -7,265 +7,265 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-14T19:25:01.110Z",
+ "updated": "2026-12-15T01:32:19.048Z",
  "standings": [
   {
    "position": 1,
    "team": "Barcelona",
-   "played": 16,
-   "won": 15,
+   "played": 17,
+   "won": 16,
    "drawn": 0,
    "lost": 1,
-   "goals_for": 62,
+   "goals_for": 68,
    "goals_against": 18,
-   "goal_diff": 44,
-   "points": 45,
+   "goal_diff": 50,
+   "points": 48,
    "flag": null
   },
   {
    "position": 2,
    "team": "Real Madrid",
-   "played": 16,
-   "won": 12,
+   "played": 17,
+   "won": 13,
    "drawn": 1,
    "lost": 3,
-   "goals_for": 39,
+   "goals_for": 44,
    "goals_against": 14,
-   "goal_diff": 25,
-   "points": 37,
+   "goal_diff": 30,
+   "points": 40,
    "flag": null
   },
   {
    "position": 3,
    "team": "Atlético Madrid",
-   "played": 16,
+   "played": 17,
    "won": 11,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
-   "goals_for": 35,
-   "goals_against": 20,
+   "goals_for": 37,
+   "goals_against": 22,
    "goal_diff": 15,
-   "points": 34,
+   "points": 35,
    "flag": null
   },
   {
    "position": 4,
    "team": "Betis",
-   "played": 15,
+   "played": 16,
    "won": 9,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
-   "goals_for": 27,
-   "goals_against": 22,
+   "goals_for": 28,
+   "goals_against": 23,
    "goal_diff": 5,
-   "points": 30,
+   "points": 31,
    "flag": null
   },
   {
    "position": 5,
    "team": "Sevilla",
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 4,
    "goals_for": 28,
    "goals_against": 23,
    "goal_diff": 5,
-   "points": 25,
+   "points": 26,
    "flag": null
   },
   {
    "position": 6,
-   "team": "Athletic Club",
-   "played": 15,
-   "won": 6,
-   "drawn": 5,
-   "lost": 4,
-   "goals_for": 25,
-   "goals_against": 16,
-   "goal_diff": 9,
-   "points": 23,
+   "team": "Real Sociedad",
+   "played": 17,
+   "won": 8,
+   "drawn": 1,
+   "lost": 8,
+   "goals_for": 28,
+   "goals_against": 34,
+   "goal_diff": -6,
+   "points": 25,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Real Sociedad",
+   "team": "Athletic Club",
    "played": 16,
-   "won": 7,
-   "drawn": 1,
-   "lost": 8,
+   "won": 6,
+   "drawn": 6,
+   "lost": 4,
    "goals_for": 26,
-   "goals_against": 34,
-   "goal_diff": -8,
-   "points": 22,
+   "goals_against": 17,
+   "goal_diff": 9,
+   "points": 24,
    "flag": null
   },
   {
    "position": 8,
    "team": "Villarreal",
-   "played": 15,
-   "won": 6,
+   "played": 16,
+   "won": 7,
    "drawn": 3,
    "lost": 6,
-   "goals_for": 24,
+   "goals_for": 26,
    "goals_against": 20,
-   "goal_diff": 4,
-   "points": 21,
+   "goal_diff": 6,
+   "points": 24,
    "flag": null
   },
   {
    "position": 9,
    "team": "Alavés",
-   "played": 15,
+   "played": 16,
    "won": 5,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 5,
-   "goals_for": 22,
-   "goals_against": 21,
+   "goals_for": 25,
+   "goals_against": 24,
    "goal_diff": 1,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
    "position": 10,
    "team": "Santander",
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals_for": 24,
-   "goals_against": 35,
+   "goals_for": 25,
+   "goals_against": 36,
    "goal_diff": -11,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Osasuna",
-   "played": 15,
-   "won": 5,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 16,
+   "team": "La Coruna",
+   "played": 16,
+   "won": 4,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 20,
    "goals_against": 24,
-   "goal_diff": -8,
+   "goal_diff": -4,
    "points": 19,
    "flag": null
   },
   {
    "position": 12,
-   "team": "La Coruna",
-   "played": 15,
-   "won": 4,
-   "drawn": 6,
-   "lost": 5,
-   "goals_for": 19,
-   "goals_against": 23,
-   "goal_diff": -4,
-   "points": 18,
+   "team": "Osasuna",
+   "played": 16,
+   "won": 5,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 16,
+   "goals_against": 29,
+   "goal_diff": -13,
+   "points": 19,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Rayo Vallecano",
-   "played": 15,
-   "won": 5,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 18,
-   "goals_against": 28,
-   "goal_diff": -10,
+   "team": "Espanyol",
+   "played": 16,
+   "won": 4,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 17,
+   "goals_against": 17,
+   "goal_diff": 0,
    "points": 18,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Espanyol",
-   "played": 15,
-   "won": 4,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 16,
-   "goals_against": 16,
-   "goal_diff": 0,
-   "points": 17,
+   "team": "Rayo Vallecano",
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 18,
+   "goals_against": 30,
+   "goal_diff": -12,
+   "points": 18,
    "flag": null
   },
   {
    "position": 15,
    "team": "Valencia",
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals_for": 13,
-   "goals_against": 21,
+   "goals_for": 15,
+   "goals_against": 23,
    "goal_diff": -8,
-   "points": 16,
+   "points": 17,
    "flag": null
   },
   {
    "position": 16,
    "team": "Celta Vigo",
-   "played": 15,
+   "played": 16,
    "won": 2,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 6,
-   "goals_for": 13,
-   "goals_against": 18,
+   "goals_for": 14,
+   "goals_against": 19,
    "goal_diff": -5,
-   "points": 13,
+   "points": 14,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Getafe",
-   "played": 15,
-   "won": 3,
-   "drawn": 4,
-   "lost": 8,
-   "goals_for": 8,
-   "goals_against": 24,
-   "goal_diff": -16,
+   "team": "Levante",
+   "played": 16,
+   "won": 2,
+   "drawn": 7,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 30,
+   "goal_diff": -8,
    "points": 13,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Levante",
-   "played": 15,
-   "won": 2,
-   "drawn": 6,
-   "lost": 7,
-   "goals_for": 19,
-   "goals_against": 27,
-   "goal_diff": -8,
-   "points": 12,
+   "team": "Getafe",
+   "played": 16,
+   "won": 3,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 8,
+   "goals_against": 26,
+   "goal_diff": -18,
+   "points": 13,
    "flag": null
   },
   {
    "position": 19,
    "team": "Elche",
-   "played": 15,
+   "played": 16,
    "won": 2,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 8,
    "goals_for": 17,
    "goals_against": 26,
    "goal_diff": -9,
-   "points": 11,
+   "points": 12,
    "flag": null
   },
   {
    "position": 20,
    "team": "Malaga",
-   "played": 15,
+   "played": 16,
    "won": 0,
    "drawn": 5,
-   "lost": 10,
+   "lost": 11,
    "goals_for": 13,
-   "goals_against": 34,
-   "goal_diff": -21,
+   "goals_against": 40,
+   "goal_diff": -27,
    "points": 5,
    "flag": null
   }
@@ -273,51 +273,51 @@
  "form": [
   {
    "team": "Atlético Madrid",
-   "last5": "LLWWL"
+   "last5": "DLLWW"
   },
   {
    "team": "Athletic Club",
-   "last5": "DWLDW"
+   "last5": "DDWLD"
   },
   {
    "team": "Celta Vigo",
-   "last5": "LLLDL"
+   "last5": "DLLLD"
   },
   {
    "team": "Real Sociedad",
-   "last5": "LLLLW"
+   "last5": "WLLLL"
   },
   {
    "team": "Rayo Vallecano",
-   "last5": "WWLLW"
+   "last5": "LWWLL"
   },
   {
    "team": "Espanyol",
-   "last5": "DDWDW"
+   "last5": "DDDWD"
   },
   {
    "team": "Alavés",
-   "last5": "DWWDL"
+   "last5": "DDWWD"
   },
   {
    "team": "Getafe",
-   "last5": "LDLLW"
+   "last5": "LLDLL"
   },
   {
    "team": "Betis",
-   "last5": "WLDWW"
+   "last5": "DWLDW"
   },
   {
    "team": "Sevilla",
-   "last5": "WWDDL"
+   "last5": "DWWDD"
   },
   {
    "team": "Osasuna",
-   "last5": "WDWDL"
+   "last5": "LWDWD"
   },
   {
    "team": "Valencia",
-   "last5": "WDWLW"
+   "last5": "DWDWL"
   },
   {
    "team": "Barcelona",
@@ -325,27 +325,27 @@
   },
   {
    "team": "Real Madrid",
-   "last5": "DWLWW"
+   "last5": "WDWLW"
   },
   {
    "team": "Villarreal",
-   "last5": "WWLWL"
+   "last5": "WWWLW"
   },
   {
    "team": "Levante",
-   "last5": "LLDDL"
+   "last5": "DLLDD"
   },
   {
    "team": "Elche",
-   "last5": "LLDLL"
+   "last5": "DLLDL"
   },
   {
    "team": "Santander",
-   "last5": "LWWWL"
+   "last5": "DLWWW"
   },
   {
    "team": "La Coruna",
-   "last5": "WLLDW"
+   "last5": "DWLLD"
   },
   {
    "team": "Malaga",
@@ -353,6 +353,96 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-14",
+   "kickoff_utc": "2026-12-14T20:00:00.000Z",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Atlético Madrid",
+   "away": "Valencia",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": "La Coruna",
+   "away": "Athletic Club",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T20:00:00.000Z",
+   "home": "Betis",
+   "away": "Santander",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T17:30:00.000Z",
+   "home": "Malaga",
+   "away": "Barcelona",
+   "home_goals": 0,
+   "away_goals": 6,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:15:00.000Z",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T13:00:00.000Z",
+   "home": "Levante",
+   "away": "Alavés",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T20:00:00.000Z",
+   "home": "Elche",
+   "away": "Sevilla",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-12-07",
    "kickoff_utc": "2026-12-07T20:00:00.000Z",
@@ -532,198 +622,9 @@
    "home_goals": 3,
    "away_goals": 4,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T13:00:00.000Z",
-   "home": "Betis",
-   "away": "Rayo Vallecano",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T20:00:00.000Z",
-   "home": "Levante",
-   "away": "Santander",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-23",
-   "kickoff_utc": "2026-11-23T20:00:00.000Z",
-   "home": "Levante",
-   "away": "Elche",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T11:00:00.000Z",
-   "home": "Getafe",
-   "away": "Atlético Madrid",
-   "home_goals": 0,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T11:00:00.000Z",
-   "home": "Osasuna",
-   "away": "Malaga",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T11:00:00.000Z",
-   "home": "Barcelona",
-   "away": "Villarreal",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T11:00:00.000Z",
-   "home": "Santander",
-   "away": "Real Sociedad",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T20:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Celta Vigo",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T17:30:00.000Z",
-   "home": "Sevilla",
-   "away": "Betis",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-21",
-   "kickoff_utc": "2026-11-21T15:15:00.000Z",
-   "home": "Rayo Vallecano",
-   "away": "Valencia",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Atlético Madrid",
-   "away": "Valencia",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Real Sociedad",
-   "away": "Getafe",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Espanyol",
-   "away": "Celta Vigo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Betis",
-   "away": "Santander",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Levante",
-   "away": "Alavés",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Elche",
-   "away": "Sevilla",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "La Coruna",
-   "away": "Athletic Club",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T11:00:00.000Z",
-   "home": "Malaga",
-   "away": "Barcelona",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-14",
-   "kickoff_utc": "2026-12-14T20:00:00.000Z",
-   "home": "Espanyol",
-   "away": "Celta Vigo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T11:00:00.000Z",
@@ -891,6 +792,105 @@
    "kickoff_utc": "2027-01-03T11:00:00.000Z",
    "home": "Santander",
    "away": "Athletic Club",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": "Malaga",
+   "away": "Elche",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Atlético Madrid",
+   "away": "Santander",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Athletic Club",
+   "away": "Villarreal",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Espanyol",
+   "away": "Betis",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Alavés",
+   "away": "Real Sociedad",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Sevilla",
+   "away": "Celta Vigo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Osasuna",
+   "away": "Barcelona",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Valencia",
+   "away": "Malaga",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Real Madrid",
+   "away": "Levante",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "Elche",
+   "away": "Getafe",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-10",
+   "kickoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": "La Coruna",
+   "away": "Rayo Vallecano",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

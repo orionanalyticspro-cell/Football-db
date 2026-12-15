@@ -7,73 +7,9 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-14T19:24:57.664Z",
+ "updated": "2026-12-15T01:32:15.232Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": [
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T04:00:00.000Z",
-   "home": "Yokohama F. Marinos",
-   "away": "V-Varen Nagasaki",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T05:00:00.000Z",
-   "home": "Sanfrecce Hiroshima",
-   "away": "Kashima Antlers",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T05:00:00.000Z",
-   "home": "Kyoto",
-   "away": "Chiba",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T05:00:00.000Z",
-   "home": "Okayama",
-   "away": "Kashiwa Reysol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T06:00:00.000Z",
-   "home": "Urawa Reds",
-   "away": "Kawasaki Frontale",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T06:00:00.000Z",
-   "home": "Nagoya Grampus",
-   "away": "Mito",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T06:00:00.000Z",
-   "home": "Avispa Fukuoka",
-   "away": "FC Tokyo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

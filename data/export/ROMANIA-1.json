@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-14T19:24:59.493Z",
+ "updated": "2026-12-15T01:32:17.293Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T15:45:00.000Z",
-   "home": "FC Voluntari",
-   "away": "Dinamo Bucuresti",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T18:30:00.000Z",
-   "home": "FC Rapid Bucuresti",
-   "away": "UTA Arad",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T17:30:00.000Z",
