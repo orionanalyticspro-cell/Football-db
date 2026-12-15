@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-15T07:51:43.569Z",
+ "updated": "2026-12-15T13:34:45.000Z",
  "standings": [
   {
    "position": 1,
@@ -522,5 +522,15 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T17:00:00.000Z",
+   "home": "Atromitos",
+   "away": "AEK",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

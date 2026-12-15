@@ -6,10 +6,555 @@
   "country": "Norway",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-15T07:51:44.719Z",
- "standings": [],
- "form": [],
- "recent": [],
+ "season": "2026",
+ "updated": "2026-12-15T13:34:47.090Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "Bodo/Glimt",
+   "played": 30,
+   "won": 24,
+   "drawn": 2,
+   "lost": 4,
+   "goals_for": 78,
+   "goals_against": 26,
+   "goal_diff": 52,
+   "points": 74,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "Viking",
+   "played": 30,
+   "won": 23,
+   "drawn": 2,
+   "lost": 5,
+   "goals_for": 86,
+   "goals_against": 35,
+   "goal_diff": 51,
+   "points": 71,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Rosenborg",
+   "played": 30,
+   "won": 16,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 65,
+   "goals_against": 39,
+   "goal_diff": 26,
+   "points": 54,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Lillestrom",
+   "played": 30,
+   "won": 16,
+   "drawn": 3,
+   "lost": 11,
+   "goals_for": 43,
+   "goals_against": 42,
+   "goal_diff": 1,
+   "points": 51,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Tromso",
+   "played": 30,
+   "won": 14,
+   "drawn": 8,
+   "lost": 8,
+   "goals_for": 56,
+   "goals_against": 44,
+   "goal_diff": 12,
+   "points": 50,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Molde",
+   "played": 30,
+   "won": 13,
+   "drawn": 6,
+   "lost": 11,
+   "goals_for": 72,
+   "goals_against": 57,
+   "goal_diff": 15,
+   "points": 45,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Brann",
+   "played": 30,
+   "won": 12,
+   "drawn": 3,
+   "lost": 15,
+   "goals_for": 55,
+   "goals_against": 52,
+   "goal_diff": 3,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Fredrikstad",
+   "played": 30,
+   "won": 9,
+   "drawn": 8,
+   "lost": 13,
+   "goals_for": 38,
+   "goals_against": 53,
+   "goal_diff": -15,
+   "points": 35,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Sandefjord",
+   "played": 30,
+   "won": 8,
+   "drawn": 10,
+   "lost": 12,
+   "goals_for": 41,
+   "goals_against": 46,
+   "goal_diff": -5,
+   "points": 34,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Sarpsborg 08",
+   "played": 30,
+   "won": 9,
+   "drawn": 7,
+   "lost": 14,
+   "goals_for": 36,
+   "goals_against": 49,
+   "goal_diff": -13,
+   "points": 34,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "KFUM Oslo",
+   "played": 30,
+   "won": 9,
+   "drawn": 7,
+   "lost": 14,
+   "goals_for": 39,
+   "goals_against": 62,
+   "goal_diff": -23,
+   "points": 34,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Valerenga",
+   "played": 30,
+   "won": 9,
+   "drawn": 6,
+   "lost": 15,
+   "goals_for": 49,
+   "goals_against": 62,
+   "goal_diff": -13,
+   "points": 33,
+   "flag": null
+  },
+  {
+   "position": 13,
+   "team": "Kristiansund",
+   "played": 30,
+   "won": 9,
+   "drawn": 6,
+   "lost": 15,
+   "goals_for": 39,
+   "goals_against": 56,
+   "goal_diff": -17,
+   "points": 33,
+   "flag": null
+  },
+  {
+   "position": 14,
+   "team": "HamKam",
+   "played": 30,
+   "won": 8,
+   "drawn": 8,
+   "lost": 14,
+   "goals_for": 41,
+   "goals_against": 61,
+   "goal_diff": -20,
+   "points": 32,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "Aalesund",
+   "played": 30,
+   "won": 6,
+   "drawn": 10,
+   "lost": 14,
+   "goals_for": 53,
+   "goals_against": 70,
+   "goal_diff": -17,
+   "points": 28,
+   "flag": null
+  },
+  {
+   "position": 16,
+   "team": "Start",
+   "played": 30,
+   "won": 7,
+   "drawn": 4,
+   "lost": 19,
+   "goals_for": 32,
+   "goals_against": 69,
+   "goal_diff": -37,
+   "points": 25,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Molde",
+   "last5": "DLLLD"
+  },
+  {
+   "team": "Lillestrom",
+   "last5": "LLWWW"
+  },
+  {
+   "team": "Aalesund",
+   "last5": "WLLDL"
+  },
+  {
+   "team": "Tromso",
+   "last5": "WWDWL"
+  },
+  {
+   "team": "Fredrikstad",
+   "last5": "DLWDD"
+  },
+  {
+   "team": "Valerenga",
+   "last5": "LDLLL"
+  },
+  {
+   "team": "Rosenborg",
+   "last5": "WDWDW"
+  },
+  {
+   "team": "Brann",
+   "last5": "LLWWD"
+  },
+  {
+   "team": "Viking",
+   "last5": "WWWLW"
+  },
+  {
+   "team": "Sarpsborg 08",
+   "last5": "LWLLL"
+  },
+  {
+   "team": "Start",
+   "last5": "LLWWL"
+  },
+  {
+   "team": "Bodo/Glimt",
+   "last5": "WWWWW"
+  },
+  {
+   "team": "Sandefjord",
+   "last5": "WDDDD"
+  },
+  {
+   "team": "Kristiansund",
+   "last5": "WWLDW"
+  },
+  {
+   "team": "HamKam",
+   "last5": "LDLDW"
+  },
+  {
+   "team": "KFUM Oslo",
+   "last5": "LWLLL"
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Lillestrom",
+   "away": "Tromso",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Fredrikstad",
+   "away": "Molde",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Rosenborg",
+   "away": "KFUM Oslo",
+   "home_goals": 5,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Brann",
+   "away": "Aalesund",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Viking",
+   "away": "HamKam",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Start",
+   "away": "Kristiansund",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Bodo/Glimt",
+   "away": "Sarpsborg 08",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T16:00:00.000Z",
+   "home": "Sandefjord",
+   "away": "Valerenga",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T18:15:00.000Z",
+   "home": "HamKam",
+   "away": "Sandefjord",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "Tromso",
+   "away": "Start",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "Kristiansund",
+   "away": "Lillestrom",
+   "home_goals": 4,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T16:00:00.000Z",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:30:00.000Z",
+   "home": "Sarpsborg 08",
+   "away": "Brann",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:00:00.000Z",
+   "home": "Valerenga",
+   "away": "Rosenborg",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Aalesund",
+   "away": "Bodo/Glimt",
+   "home_goals": 1,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T18:00:00.000Z",
+   "home": "Molde",
+   "away": "Viking",
+   "home_goals": 3,
+   "away_goals": 5,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T18:00:00.000Z",
+   "home": "Lillestrom",
+   "away": "HamKam",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T18:15:00.000Z",
+   "home": "Viking",
+   "away": "Valerenga",
+   "home_goals": 7,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T16:00:00.000Z",
+   "home": "Brann",
+   "away": "Kristiansund",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T16:00:00.000Z",
+   "home": "Start",
+   "away": "Sarpsborg 08",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T16:00:00.000Z",
+   "home": "Sandefjord",
+   "away": "Tromso",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T13:30:00.000Z",
+   "home": "Fredrikstad",
+   "away": "Aalesund",
+   "home_goals": 4,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T17:00:00.000Z",
+   "home": "Rosenborg",
+   "away": "Molde",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Bodo/Glimt",
+   "away": "KFUM Oslo",
+   "home_goals": 6,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T18:15:00.000Z",
+   "home": "Sarpsborg 08",
+   "away": "Lillestrom",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T16:00:00.000Z",
+   "home": "Aalesund",
+   "away": "Rosenborg",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T16:00:00.000Z",
+   "home": "Kristiansund",
+   "away": "Sandefjord",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T16:00:00.000Z",
+   "home": "KFUM Oslo",
+   "away": "Brann",
+   "home_goals": 3,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T17:00:00.000Z",
+   "home": "Valerenga",
+   "away": "Start",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T15:00:00.000Z",
+   "home": "HamKam",
+   "away": "Fredrikstad",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  }
+ ],
  "upcoming": []
 }

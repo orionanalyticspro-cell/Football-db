@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-15T07:51:42.257Z",
+ "updated": "2026-12-15T13:34:42.626Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,33 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Peterboro",
+   "away": "Notts County",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Doncaster",
+   "away": "Oxford",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

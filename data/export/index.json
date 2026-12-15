@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T07:51:47.159Z",
+ "updated": "2026-12-15T13:34:51.549Z",
  "competitions": [
   {
    "code": "ARGENTINA-1",
    "name": "Liga Profesional",
    "country": "Argentina",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 30
   },
   {
    "code": "AUSTRIA-1",
@@ -190,8 +190,8 @@
    "name": "Liga MX",
    "country": "Mexico",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 18
   },
   {
    "code": "NETHERLANDS-1",
@@ -206,8 +206,8 @@
    "name": "Eliteserien",
    "country": "Norway",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 16
   },
   {
    "code": "PARAGUAY-1",
@@ -238,8 +238,8 @@
    "name": "Superliga",
    "country": "Romania",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 16
   },
   {
    "code": "RUSSIA-1",
@@ -310,8 +310,8 @@
    "name": "Super League",
    "country": "Switzerland",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 12
   },
   {
    "code": "TURKEY-1",
@@ -326,8 +326,8 @@
    "name": "MLS",
    "country": "USA",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026",
+   "teams": 30
   }
  ]
 }

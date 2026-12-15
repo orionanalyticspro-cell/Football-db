@@ -7,9 +7,28 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-15T07:51:44.224Z",
+ "updated": "2026-12-15T13:34:46.181Z",
  "standings": [],
  "form": [],
  "recent": [],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T10:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T10:00:00.000Z",
+   "home": "Kashima Antlers",
+   "away": "Machida",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

@@ -6,20 +6,555 @@
   "country": "Romania",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-15T07:51:45.367Z",
- "standings": [],
- "form": [],
- "recent": [],
- "upcoming": [
+ "season": "2026/2027",
+ "updated": "2026-12-15T13:34:48.293Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "Univ. Craiova",
+   "played": 18,
+   "won": 13,
+   "drawn": 3,
+   "lost": 2,
+   "goals_for": 44,
+   "goals_against": 13,
+   "goal_diff": 31,
+   "points": 42,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "FC Rapid Bucuresti",
+   "played": 19,
+   "won": 12,
+   "drawn": 5,
+   "lost": 2,
+   "goals_for": 35,
+   "goals_against": 17,
+   "goal_diff": 18,
+   "points": 41,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Dinamo Bucuresti",
+   "played": 19,
+   "won": 12,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 38,
+   "goals_against": 15,
+   "goal_diff": 23,
+   "points": 39,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "U. Cluj",
+   "played": 19,
+   "won": 11,
+   "drawn": 2,
+   "lost": 6,
+   "goals_for": 35,
+   "goals_against": 24,
+   "goal_diff": 11,
+   "points": 35,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Corvinul",
+   "played": 19,
+   "won": 10,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 27,
+   "goals_against": 18,
+   "goal_diff": 9,
+   "points": 34,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "FCSB",
+   "played": 19,
+   "won": 9,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 27,
+   "goals_against": 21,
+   "goal_diff": 6,
+   "points": 31,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Petrolul",
+   "played": 19,
+   "won": 9,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 21,
+   "goals_against": 21,
+   "goal_diff": 0,
+   "points": 30,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Farul Constanta",
+   "played": 19,
+   "won": 6,
+   "drawn": 6,
+   "lost": 7,
+   "goals_for": 28,
+   "goals_against": 31,
+   "goal_diff": -3,
+   "points": 24,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "CFR Cluj",
+   "played": 19,
+   "won": 6,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 23,
+   "goals_against": 26,
+   "goal_diff": -3,
+   "points": 23,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "UTA Arad",
+   "played": 19,
+   "won": 6,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 21,
+   "goals_against": 29,
+   "goal_diff": -8,
+   "points": 22,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Sepsi Sf. Gheorghe",
+   "played": 19,
+   "won": 5,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 13,
+   "goals_against": 28,
+   "goal_diff": -15,
+   "points": 21,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "FC Arges",
+   "played": 18,
+   "won": 5,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 11,
+   "goals_against": 17,
+   "goal_diff": -6,
+   "points": 20,
+   "flag": null
+  },
+  {
+   "position": 13,
+   "team": "Otelul",
+   "played": 19,
+   "won": 4,
+   "drawn": 7,
+   "lost": 8,
+   "goals_for": 21,
+   "goals_against": 29,
+   "goal_diff": -8,
+   "points": 19,
+   "flag": null
+  },
+  {
+   "position": 14,
+   "team": "FC Botosani",
+   "played": 19,
+   "won": 3,
+   "drawn": 7,
+   "lost": 9,
+   "goals_for": 24,
+   "goals_against": 34,
+   "goal_diff": -10,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "FC Voluntari",
+   "played": 19,
+   "won": 2,
+   "drawn": 4,
+   "lost": 13,
+   "goals_for": 18,
+   "goals_against": 39,
+   "goal_diff": -21,
+   "points": 10,
+   "flag": null
+  },
+  {
+   "position": 16,
+   "team": "Csikszereda M. Ciuc",
+   "played": 19,
+   "won": 2,
+   "drawn": 4,
+   "lost": 13,
+   "goals_for": 11,
+   "goals_against": 35,
+   "goal_diff": -24,
+   "points": 10,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "U. Cluj",
+   "last5": "WWLWD"
+  },
+  {
+   "team": "Petrolul",
+   "last5": "LLLWW"
+  },
+  {
+   "team": "CFR Cluj",
+   "last5": "LLDWD"
+  },
+  {
+   "team": "Otelul",
+   "last5": "WLWLD"
+  },
+  {
+   "team": "FC Rapid Bucuresti",
+   "last5": "DWWWD"
+  },
+  {
+   "team": "FCSB",
+   "last5": "WWWDL"
+  },
+  {
+   "team": "FC Botosani",
+   "last5": "LLLDD"
+  },
+  {
+   "team": "FC Voluntari",
+   "last5": "LLDDL"
+  },
+  {
+   "team": "UTA Arad",
+   "last5": "DWLLL"
+  },
+  {
+   "team": "Sepsi Sf. Gheorghe",
+   "last5": "LLWLW"
+  },
+  {
+   "team": "FC Arges",
+   "last5": "DWDWL"
+  },
+  {
+   "team": "Univ. Craiova",
+   "last5": "WWWDW"
+  },
+  {
+   "team": "Farul Constanta",
+   "last5": "LLLLD"
+  },
+  {
+   "team": "Csikszereda M. Ciuc",
+   "last5": "WDLLD"
+  },
+  {
+   "team": "Dinamo Bucuresti",
+   "last5": "WWLLL"
+  },
+  {
+   "team": "Corvinul",
+   "last5": "WWWWW"
+  }
+ ],
+ "recent": [
   {
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T17:30:00.000Z",
    "home": "Otelul",
    "away": "Petrolul",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T18:30:00.000Z",
+   "home": "FC Rapid Bucuresti",
+   "away": "UTA Arad",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T15:45:00.000Z",
+   "home": "FC Voluntari",
+   "away": "Dinamo Bucuresti",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T18:00:00.000Z",
+   "home": "FCSB",
+   "away": "Sepsi Sf. Gheorghe",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": "Corvinul",
+   "away": "FC Botosani",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T12:30:00.000Z",
+   "home": "Csikszereda M. Ciuc",
+   "away": "Farul Constanta",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-11",
+   "kickoff_utc": "2026-12-11T18:00:00.000Z",
+   "home": "U. Cluj",
+   "away": "CFR Cluj",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T18:00:00.000Z",
+   "home": "Dinamo Bucuresti",
+   "away": "Otelul",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-07",
+   "kickoff_utc": "2026-12-07T15:00:00.000Z",
+   "home": "Sepsi Sf. Gheorghe",
+   "away": "Corvinul",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T18:00:00.000Z",
+   "home": "Petrolul",
+   "away": "Univ. Craiova",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:00:00.000Z",
+   "home": "FC Botosani",
+   "away": "U. Cluj",
+   "home_goals": 1,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T12:30:00.000Z",
+   "home": "UTA Arad",
+   "away": "FC Voluntari",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T18:00:00.000Z",
+   "home": "CFR Cluj",
+   "away": "FC Rapid Bucuresti",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": "Csikszereda M. Ciuc",
+   "away": "FC Arges",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-04",
+   "kickoff_utc": "2026-12-04T18:00:00.000Z",
+   "home": "Farul Constanta",
+   "away": "FCSB",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-30",
+   "kickoff_utc": "2026-11-30T18:00:00.000Z",
+   "home": "Univ. Craiova",
+   "away": "Dinamo Bucuresti",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T18:00:00.000Z",
+   "home": "FC Rapid Bucuresti",
+   "away": "FC Botosani",
+   "home_goals": 5,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T13:00:00.000Z",
+   "home": "Otelul",
+   "away": "UTA Arad",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T18:00:00.000Z",
+   "home": "FCSB",
+   "away": "Csikszereda M. Ciuc",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T15:00:00.000Z",
+   "home": "Corvinul",
+   "away": "Farul Constanta",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T12:30:00.000Z",
+   "home": "FC Voluntari",
+   "away": "CFR Cluj",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-27",
+   "kickoff_utc": "2026-11-27T18:30:00.000Z",
+   "home": "Petrolul",
+   "away": "FC Arges",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-27",
+   "kickoff_utc": "2026-11-27T15:30:00.000Z",
+   "home": "U. Cluj",
+   "away": "Sepsi Sf. Gheorghe",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-23",
+   "kickoff_utc": "2026-11-23T18:00:00.000Z",
+   "home": "Sepsi Sf. Gheorghe",
+   "away": "FC Rapid Bucuresti",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T18:30:00.000Z",
+   "home": "FC Arges",
+   "away": "FCSB",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T15:30:00.000Z",
+   "home": "UTA Arad",
+   "away": "Univ. Craiova",
+   "home_goals": 2,
+   "away_goals": 6,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T18:30:00.000Z",
+   "home": "Dinamo Bucuresti",
+   "away": "Petrolul",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T15:30:00.000Z",
+   "home": "CFR Cluj",
+   "away": "Otelul",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T13:00:00.000Z",
+   "home": "Csikszereda M. Ciuc",
+   "away": "Corvinul",
+   "home_goals": 0,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-20",
+   "kickoff_utc": "2026-11-20T18:30:00.000Z",
+   "home": "Farul Constanta",
+   "away": "U. Cluj",
+   "home_goals": 2,
+   "away_goals": 3,
+   "status": "finished"
   }
- ]
+ ],
+ "upcoming": []
 }
