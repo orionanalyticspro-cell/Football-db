@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-16T18:42:00.015Z",
+ "updated": "2026-12-17T00:54:19.863Z",
  "standings": [
   {
    "position": 1,
@@ -77,14 +77,14 @@
   {
    "position": 6,
    "team": "Spartans",
-   "played": 16,
-   "won": 6,
+   "played": 17,
+   "won": 7,
    "drawn": 3,
    "lost": 7,
-   "goals_for": 33,
-   "goals_against": 30,
-   "goal_diff": 3,
-   "points": 21,
+   "goals_for": 36,
+   "goals_against": 32,
+   "goal_diff": 4,
+   "points": 24,
    "flag": null
   },
   {
@@ -103,13 +103,13 @@
   {
    "position": 8,
    "team": "Dumbarton",
-   "played": 16,
+   "played": 17,
    "won": 5,
    "drawn": 2,
-   "lost": 9,
-   "goals_for": 17,
-   "goals_against": 29,
-   "goal_diff": -12,
+   "lost": 10,
+   "goals_for": 19,
+   "goals_against": 32,
+   "goal_diff": -13,
    "points": 17,
    "flag": null
   },
@@ -147,7 +147,7 @@
   },
   {
    "team": "Dumbarton",
-   "last5": "DLLWL"
+   "last5": "LDLLW"
   },
   {
    "team": "Kelty Hearts",
@@ -179,10 +179,19 @@
   },
   {
    "team": "Spartans",
-   "last5": "WLLLW"
+   "last5": "WWLLL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Spartans",
+   "away": "Dumbarton",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T15:00:00.000Z",
@@ -443,26 +452,7 @@
    "home_goals": 1,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-10-17",
-   "kickoff_utc": "2026-10-17T14:00:00.000Z",
-   "home": "Kelty Hearts",
-   "away": "Forfar",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Spartans",
-   "away": "Dumbarton",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

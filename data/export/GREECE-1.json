@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-16T18:41:55.224Z",
+ "updated": "2026-12-17T00:54:16.701Z",
  "standings": [
   {
    "position": 1,
@@ -24,6 +24,19 @@
   },
   {
    "position": 2,
+   "team": "AEK",
+   "played": 13,
+   "won": 10,
+   "drawn": 2,
+   "lost": 1,
+   "goals_for": 34,
+   "goals_against": 8,
+   "goal_diff": 26,
+   "points": 32,
+   "flag": null
+  },
+  {
+   "position": 3,
    "team": "Olympiakos",
    "played": 13,
    "won": 10,
@@ -33,19 +46,6 @@
    "goals_against": 8,
    "goal_diff": 18,
    "points": 32,
-   "flag": null
-  },
-  {
-   "position": 3,
-   "team": "AEK",
-   "played": 12,
-   "won": 9,
-   "drawn": 2,
-   "lost": 1,
-   "goals_for": 31,
-   "goals_against": 8,
-   "goal_diff": 23,
-   "points": 29,
    "flag": null
   },
   {
@@ -168,13 +168,13 @@
   {
    "position": 13,
    "team": "Atromitos",
-   "played": 13,
+   "played": 14,
    "won": 1,
    "drawn": 4,
-   "lost": 8,
+   "lost": 9,
    "goals_for": 12,
-   "goals_against": 21,
-   "goal_diff": -9,
+   "goals_against": 24,
+   "goal_diff": -12,
    "points": 7,
    "flag": null
   },
@@ -219,7 +219,7 @@
   },
   {
    "team": "Atromitos",
-   "last5": "LLLDD"
+   "last5": "LLLLD"
   },
   {
    "team": "Aris",
@@ -227,7 +227,7 @@
   },
   {
    "team": "AEK",
-   "last5": "WWWWL"
+   "last5": "WWWWW"
   },
   {
    "team": "OFI Crete",
@@ -251,6 +251,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T17:00:00.000Z",
+   "home": "Atromitos",
+   "away": "AEK",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
   {
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T17:00:00.000Z",
@@ -511,26 +520,7 @@
    "home_goals": 0,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-08",
-   "kickoff_utc": "2026-11-08T15:30:00.000Z",
-   "home": "Iraklis",
-   "away": "Panathinaikos",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-16",
-   "kickoff_utc": "2026-12-16T17:00:00.000Z",
-   "home": "Atromitos",
-   "away": "AEK",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

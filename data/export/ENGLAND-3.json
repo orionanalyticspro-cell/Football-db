@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-16T18:41:52.868Z",
+ "updated": "2026-12-17T00:54:15.142Z",
  "standings": [
   {
    "position": 1,
@@ -25,13 +25,13 @@
   {
    "position": 2,
    "team": "Oxford",
-   "played": 18,
+   "played": 19,
    "won": 10,
    "drawn": 7,
-   "lost": 1,
+   "lost": 2,
    "goals_for": 34,
-   "goals_against": 19,
-   "goal_diff": 15,
+   "goals_against": 20,
+   "goal_diff": 14,
    "points": 37,
    "flag": null
   },
@@ -103,14 +103,14 @@
   {
    "position": 8,
    "team": "Milton Keynes Dons",
-   "played": 18,
+   "played": 19,
    "won": 6,
-   "drawn": 9,
+   "drawn": 10,
    "lost": 3,
-   "goals_for": 34,
-   "goals_against": 25,
+   "goals_for": 35,
+   "goals_against": 26,
    "goal_diff": 9,
-   "points": 27,
+   "points": 28,
    "flag": null
   },
   {
@@ -193,6 +193,19 @@
   },
   {
    "position": 15,
+   "team": "Notts County",
+   "played": 17,
+   "won": 5,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 19,
+   "goals_against": 17,
+   "goal_diff": 2,
+   "points": 22,
+   "flag": null
+  },
+  {
+   "position": 16,
    "team": "Wigan",
    "played": 19,
    "won": 6,
@@ -205,7 +218,7 @@
    "flag": null
   },
   {
-   "position": 16,
+   "position": 17,
    "team": "Burton",
    "played": 19,
    "won": 5,
@@ -218,7 +231,7 @@
    "flag": null
   },
   {
-   "position": 17,
+   "position": 18,
    "team": "Mansfield",
    "played": 17,
    "won": 5,
@@ -231,7 +244,20 @@
    "flag": null
   },
   {
-   "position": 18,
+   "position": 19,
+   "team": "Doncaster",
+   "played": 18,
+   "won": 5,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 22,
+   "goals_against": 29,
+   "goal_diff": -7,
+   "points": 20,
+   "flag": null
+  },
+  {
+   "position": 20,
    "team": "AFC Wimbledon",
    "played": 18,
    "won": 5,
@@ -244,41 +270,15 @@
    "flag": null
   },
   {
-   "position": 19,
-   "team": "Notts County",
-   "played": 16,
-   "won": 4,
-   "drawn": 7,
-   "lost": 5,
-   "goals_for": 15,
-   "goals_against": 16,
-   "goal_diff": -1,
-   "points": 19,
-   "flag": null
-  },
-  {
-   "position": 20,
-   "team": "Doncaster",
-   "played": 17,
-   "won": 4,
-   "drawn": 5,
-   "lost": 8,
-   "goals_for": 21,
-   "goals_against": 29,
-   "goal_diff": -8,
-   "points": 17,
-   "flag": null
-  },
-  {
    "position": 21,
    "team": "Peterboro",
-   "played": 18,
+   "played": 19,
    "won": 3,
    "drawn": 6,
-   "lost": 9,
-   "goals_for": 16,
-   "goals_against": 28,
-   "goal_diff": -12,
+   "lost": 10,
+   "goals_for": 17,
+   "goals_against": 32,
+   "goal_diff": -15,
    "points": 15,
    "flag": null
   },
@@ -311,14 +311,14 @@
   {
    "position": 24,
    "team": "Barnsley",
-   "played": 18,
+   "played": 19,
    "won": 2,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 11,
-   "goals_for": 16,
-   "goals_against": 33,
+   "goals_for": 17,
+   "goals_against": 34,
    "goal_diff": -17,
-   "points": 11,
+   "points": 12,
    "flag": null
   }
  ],
@@ -333,7 +333,7 @@
   },
   {
    "team": "Oxford",
-   "last5": "WDWDW"
+   "last5": "LWDWD"
   },
   {
    "team": "Plymouth",
@@ -345,7 +345,7 @@
   },
   {
    "team": "Barnsley",
-   "last5": "DDLLL"
+   "last5": "DDDLL"
   },
   {
    "team": "Mansfield",
@@ -369,7 +369,7 @@
   },
   {
    "team": "Peterboro",
-   "last5": "DDLLW"
+   "last5": "LDDLL"
   },
   {
    "team": "Huddersfield",
@@ -405,15 +405,15 @@
   },
   {
    "team": "Doncaster",
-   "last5": "DWLDL"
+   "last5": "WDWLD"
   },
   {
    "team": "Notts County",
-   "last5": "WDDLW"
+   "last5": "WWDDL"
   },
   {
    "team": "Milton Keynes Dons",
-   "last5": "WDDDW"
+   "last5": "DWDDD"
   },
   {
    "team": "Bromley",
@@ -421,6 +421,33 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Peterboro",
+   "away": "Notts County",
+   "home_goals": 1,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Doncaster",
+   "away": "Oxford",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T15:00:00.000Z",
@@ -663,62 +690,7 @@
    "home_goals": 1,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Luton",
-   "away": "Oxford",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Stevenage",
-   "away": "Blackpool",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Stockport",
-   "away": "Leyton Orient",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Barnsley",
-   "away": "Milton Keynes Dons",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Peterboro",
-   "away": "Notts County",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Doncaster",
-   "away": "Oxford",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

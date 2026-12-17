@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-16T18:41:53.163Z",
+ "updated": "2026-12-17T00:54:15.329Z",
  "standings": [
   {
    "position": 1,
@@ -90,13 +90,13 @@
   {
    "position": 7,
    "team": "Port Vale",
-   "played": 18,
+   "played": 19,
    "won": 8,
    "drawn": 4,
-   "lost": 6,
-   "goals_for": 25,
-   "goals_against": 23,
-   "goal_diff": 2,
+   "lost": 7,
+   "goals_for": 26,
+   "goals_against": 25,
+   "goal_diff": 1,
    "points": 28,
    "flag": null
   },
@@ -206,6 +206,19 @@
   },
   {
    "position": 16,
+   "team": "Colchester",
+   "played": 19,
+   "won": 5,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 20,
+   "goals_against": 26,
+   "goal_diff": -6,
+   "points": 21,
+   "flag": null
+  },
+  {
+   "position": 17,
    "team": "Rochdale",
    "played": 19,
    "won": 6,
@@ -218,7 +231,7 @@
    "flag": null
   },
   {
-   "position": 17,
+   "position": 18,
    "team": "Shrewsbury",
    "played": 19,
    "won": 6,
@@ -231,7 +244,7 @@
    "flag": null
   },
   {
-   "position": 18,
+   "position": 19,
    "team": "Oldham",
    "played": 19,
    "won": 5,
@@ -244,7 +257,7 @@
    "flag": null
   },
   {
-   "position": 19,
+   "position": 20,
    "team": "Bristol Rvs",
    "played": 19,
    "won": 6,
@@ -257,7 +270,7 @@
    "flag": null
   },
   {
-   "position": 20,
+   "position": 21,
    "team": "Northampton",
    "played": 19,
    "won": 4,
@@ -270,7 +283,7 @@
    "flag": null
   },
   {
-   "position": 21,
+   "position": 22,
    "team": "Swindon",
    "played": 19,
    "won": 5,
@@ -280,19 +293,6 @@
    "goals_against": 28,
    "goal_diff": -12,
    "points": 19,
-   "flag": null
-  },
-  {
-   "position": 22,
-   "team": "Colchester",
-   "played": 18,
-   "won": 4,
-   "drawn": 6,
-   "lost": 8,
-   "goals_for": 18,
-   "goals_against": 25,
-   "goal_diff": -7,
-   "points": 18,
    "flag": null
   },
   {
@@ -349,7 +349,7 @@
   },
   {
    "team": "Port Vale",
-   "last5": "WWWDL"
+   "last5": "LWWWD"
   },
   {
    "team": "Chesterfield",
@@ -361,7 +361,7 @@
   },
   {
    "team": "Colchester",
-   "last5": "LLWLW"
+   "last5": "WLLWL"
   },
   {
    "team": "Crewe",
@@ -421,6 +421,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Colchester",
+   "away": "Port Vale",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T15:00:00.000Z",
@@ -681,27 +690,9 @@
    "home_goals": 0,
    "away_goals": 2,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Colchester",
-   "away": "York",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Colchester",
-   "away": "Port Vale",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-17",
    "kickoff_utc": "2026-12-17T20:00:00.000Z",

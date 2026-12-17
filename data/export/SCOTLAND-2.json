@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-16T18:41:59.422Z",
+ "updated": "2026-12-17T00:54:19.471Z",
  "standings": [
   {
    "position": 1,
@@ -25,14 +25,14 @@
   {
    "position": 2,
    "team": "Dunfermline",
-   "played": 17,
-   "won": 8,
+   "played": 18,
+   "won": 9,
    "drawn": 8,
    "lost": 1,
-   "goals_for": 23,
+   "goals_for": 24,
    "goals_against": 8,
-   "goal_diff": 15,
-   "points": 32,
+   "goal_diff": 16,
+   "points": 35,
    "flag": null
   },
   {
@@ -116,13 +116,13 @@
   {
    "position": 9,
    "team": "Morton",
-   "played": 16,
+   "played": 17,
    "won": 5,
    "drawn": 1,
-   "lost": 10,
+   "lost": 11,
    "goals_for": 20,
-   "goals_against": 29,
-   "goal_diff": -9,
+   "goals_against": 30,
+   "goal_diff": -10,
    "points": 16,
    "flag": null
   },
@@ -159,7 +159,7 @@
   },
   {
    "team": "Dunfermline",
-   "last5": "WDWDW"
+   "last5": "WWDWD"
   },
   {
    "team": "Partick",
@@ -167,7 +167,7 @@
   },
   {
    "team": "Morton",
-   "last5": "WLLWW"
+   "last5": "LWLLW"
   },
   {
    "team": "Arbroath",
@@ -183,6 +183,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-15",
+   "kickoff_utc": "2026-12-15T19:45:00.000Z",
+   "home": "Dunfermline",
+   "away": "Morton",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
   {
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T15:00:00.000Z",
@@ -443,26 +452,7 @@
    "home_goals": 0,
    "away_goals": 3,
    "status": "finished"
-  },
-  {
-   "date": "2026-10-27",
-   "kickoff_utc": "2026-10-27T19:45:00.000Z",
-   "home": "Stenhousemuir",
-   "away": "Dunfermline",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T19:45:00.000Z",
-   "home": "Dunfermline",
-   "away": "Morton",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
