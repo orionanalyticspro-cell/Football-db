@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-18T12:48:24.888Z",
+ "updated": "2026-12-18T21:50:02.337Z",
  "standings": [
   {
    "position": 1,
@@ -658,5 +658,105 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T13:00:00.000Z",
+   "home": "Sabadell",
+   "away": "Las Palmas",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T15:15:00.000Z",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:30:00.000Z",
+   "home": "Burgos",
+   "away": "Girona",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:30:00.000Z",
+   "home": "Sociedad B",
+   "away": "Cordoba",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T20:00:00.000Z",
+   "home": "Almeria",
+   "away": "Valladolid",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T13:00:00.000Z",
+   "home": "Albacete",
+   "away": "Mallorca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T15:15:00.000Z",
+   "home": "Tenerife",
+   "away": "Oviedo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T17:30:00.000Z",
+   "home": "Sp Gijon",
+   "away": "Leganes",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T17:30:00.000Z",
+   "home": "Andorra",
+   "away": "Cadiz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T20:00:00.000Z",
+   "home": "Castellon",
+   "away": "Granada",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff_utc": "2026-12-21T19:30:00.000Z",
+   "home": "Celta B",
+   "away": "Eldense",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

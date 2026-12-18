@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-18T12:48:20.076Z",
+ "updated": "2026-12-18T21:49:56.955Z",
  "standings": [
   {
    "position": 1,
@@ -522,5 +522,69 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T15:00:00.000Z",
+   "home": "Volos NFC",
+   "away": "Levadeiakos",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:30:00.000Z",
+   "home": "Asteras Tripolis",
+   "away": "PAOK",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T18:00:00.000Z",
+   "home": "Kifisia",
+   "away": "Atromitos",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T15:00:00.000Z",
+   "home": "Olympiakos",
+   "away": "Panetolikos",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T15:30:00.000Z",
+   "home": "Panathinaikos",
+   "away": "Iraklis",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T16:30:00.000Z",
+   "home": "OFI Crete",
+   "away": "Kalamata",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T17:30:00.000Z",
+   "home": "Aris",
+   "away": "AEK",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

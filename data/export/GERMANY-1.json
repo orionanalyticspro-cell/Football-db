@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-18T12:48:19.546Z",
+ "updated": "2026-12-18T21:49:56.363Z",
  "standings": [
   {
    "position": 1,
@@ -592,6 +592,15 @@
  ],
  "upcoming": [
   {
+   "date": "2026-12-18",
+   "kickoff_utc": "2026-12-18T19:30:00.000Z",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
    "home": "Bayer Leverkusen",
@@ -666,6 +675,33 @@
   {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": "Schalke 04",
+   "away": "Borussia Mönchengladbach",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T14:30:00.000Z",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T16:30:00.000Z",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T18:30:00.000Z",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
    "home_goals": null,
@@ -821,42 +857,6 @@
    "kickoff_utc": "2027-01-13T11:00:00.000Z",
    "home": "Elversberg",
    "away": "Eintracht Frankfurt",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-13",
-   "kickoff_utc": "2027-01-13T11:00:00.000Z",
-   "home": "Schalke 04",
-   "away": "Werder Bremen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-16",
-   "kickoff_utc": "2027-01-16T11:00:00.000Z",
-   "home": "Borussia Dortmund",
-   "away": "Freiburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-16",
-   "kickoff_utc": "2027-01-16T11:00:00.000Z",
-   "home": "Borussia Mönchengladbach",
-   "away": "Union Berlin",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-16",
-   "kickoff_utc": "2027-01-16T11:00:00.000Z",
-   "home": "Eintracht Frankfurt",
-   "away": "Bayern Munich",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

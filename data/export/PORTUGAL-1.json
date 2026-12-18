@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-18T12:48:22.742Z",
+ "updated": "2026-12-18T21:49:59.940Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,69 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T18:00:00.000Z",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T20:30:00.000Z",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T15:30:00.000Z",
+   "home": "Nacional",
+   "away": "Moreirense",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T18:00:00.000Z",
+   "home": "Estrela",
+   "away": "Maritimo",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T20:30:00.000Z",
+   "home": "Santa Clara",
+   "away": "Guimaraes",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff_utc": "2026-12-21T18:45:00.000Z",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff_utc": "2026-12-21T20:45:00.000Z",
+   "home": "Famalicao",
+   "away": "Porto",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

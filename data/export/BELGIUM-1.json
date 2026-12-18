@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-18T12:48:15.933Z",
+ "updated": "2026-12-18T21:49:52.351Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-18",
+   "kickoff_utc": "2026-12-18T19:45:00.000Z",
+   "home": "Antwerp",
+   "away": "Oud-Heverlee Leuven",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T15:00:00.000Z",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:15:00.000Z",
+   "home": "Cercle Brugge",
+   "away": "Waregem",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T19:45:00.000Z",
+   "home": "Charleroi",
+   "away": "Genk",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T19:45:00.000Z",
+   "home": "Lommel SK",
+   "away": "RAAL La Louviere",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T12:30:00.000Z",
+   "home": "Standard",
+   "away": "Anderlecht",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T15:00:00.000Z",
+   "home": "St Truiden",
+   "away": "Kortrijk",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T17:30:00.000Z",
+   "home": "St. Gilloise",
+   "away": "Club Brugge",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T18:15:00.000Z",
+   "home": "Westerlo",
+   "away": "Gent",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
