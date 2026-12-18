@@ -7,20 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-17T18:41:55.688Z",
+ "updated": "2026-12-18T00:52:29.142Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-16",
-   "kickoff_utc": "2026-12-16T19:00:00.000Z",
-   "home": "Jagiellonia",
-   "away": "Pogon Szczecin",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-17",
    "kickoff_utc": "2026-12-17T19:00:00.000Z",
