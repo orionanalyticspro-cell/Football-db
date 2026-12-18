@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:54:41.277Z",
+ "updated": "2026-12-18T12:48:26.053Z",
  "competitions": [
   {
    "code": "ARGENTINA-1",
@@ -222,8 +222,8 @@
    "name": "Ekstraklasa",
    "country": "Poland",
    "level": 1,
-   "season": "unknown",
-   "teams": 0
+   "season": "2026/2027",
+   "teams": 18
   },
   {
    "code": "PORTUGAL-1",
@@ -238,8 +238,8 @@
    "name": "Superliga",
    "country": "Romania",
    "level": 1,
-   "season": "2026/2027",
-   "teams": 16
+   "season": "unknown",
+   "teams": 0
   },
   {
    "code": "RUSSIA-1",
@@ -310,8 +310,8 @@
    "name": "Super League",
    "country": "Switzerland",
    "level": 1,
-   "season": "2026/2027",
-   "teams": 12
+   "season": "unknown",
+   "teams": 0
   },
   {
    "code": "TURKEY-1",
@@ -326,8 +326,8 @@
    "name": "MLS",
    "country": "USA",
    "level": 1,
-   "season": "2026",
-   "teams": 30
+   "season": "unknown",
+   "teams": 0
   }
  ]
 }
