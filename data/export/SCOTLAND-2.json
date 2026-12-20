@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-19T21:07:48.050Z",
+ "updated": "2026-12-20T04:35:48.190Z",
  "standings": [
   {
    "position": 1,
@@ -455,15 +455,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T19:30:00.000Z",
-   "home": "Queens Park",
-   "away": "Raith Rvs",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T15:00:00.000Z",

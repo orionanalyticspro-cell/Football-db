@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-19T21:07:46.228Z",
+ "updated": "2026-12-20T04:35:45.561Z",
  "standings": [
   {
    "position": 1,
@@ -626,24 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T17:30:00.000Z",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T19:45:00.000Z",
-   "home": "Lecce",
-   "away": "Inter",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T14:00:00.000Z",
    "home": "Sassuolo",
@@ -891,6 +873,24 @@
    "kickoff_utc": "2027-01-06T11:00:00.000Z",
    "home": "Venezia",
    "away": "Roma",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-06",
+   "kickoff_utc": "2027-01-06T11:00:00.000Z",
+   "home": "Lecce",
+   "away": "Parma",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-06",
+   "kickoff_utc": "2027-01-06T11:00:00.000Z",
+   "home": "Atalanta",
+   "away": "Como",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

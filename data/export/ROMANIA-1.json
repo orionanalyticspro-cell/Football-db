@@ -7,29 +7,11 @@
   "level": 1
  },
  "season": "unknown",
- "updated": "2026-12-19T21:07:47.592Z",
+ "updated": "2026-12-20T04:35:47.539Z",
  "standings": [],
  "form": [],
  "recent": [],
  "upcoming": [
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T15:00:00.000Z",
-   "home": "Farul Constanta",
-   "away": "FC Arges",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T18:00:00.000Z",
-   "home": "CFR Cluj",
-   "away": "Corvinul",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T11:30:00.000Z",

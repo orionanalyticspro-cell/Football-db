@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-19T21:07:44.561Z",
+ "updated": "2026-12-20T04:35:43.150Z",
  "standings": [
   {
    "position": 1,
@@ -694,15 +694,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T20:00:00.000Z",
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T12:00:00.000Z",
    "home": "Southampton",
@@ -959,6 +950,15 @@
    "kickoff_utc": "2026-12-29T12:00:00.000Z",
    "home": "Millwall",
    "away": "Portsmouth",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Watford",
+   "away": "Wolverhampton Wanderers",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

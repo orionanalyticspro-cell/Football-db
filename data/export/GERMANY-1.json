@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-19T21:07:45.621Z",
+ "updated": "2026-12-20T04:35:44.682Z",
  "standings": [
   {
    "position": 1,
@@ -592,15 +592,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T19:30:00.000Z",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T11:00:00.000Z",
    "home": "Bayer Leverkusen",
@@ -857,6 +848,15 @@
    "kickoff_utc": "2027-01-13T11:00:00.000Z",
    "home": "Elversberg",
    "away": "Eintracht Frankfurt",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-13",
+   "kickoff_utc": "2027-01-13T11:00:00.000Z",
+   "home": "Schalke 04",
+   "away": "Werder Bremen",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

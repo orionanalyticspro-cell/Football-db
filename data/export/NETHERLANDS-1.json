@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-19T21:07:46.835Z",
+ "updated": "2026-12-20T04:35:46.443Z",
  "standings": [
   {
    "position": 1,
@@ -591,15 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T19:00:00.000Z",
-   "home": "Telstar",
-   "away": "Willem II",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T15:30:00.000Z",
