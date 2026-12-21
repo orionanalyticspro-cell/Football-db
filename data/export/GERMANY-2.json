@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-20T21:24:22.982Z",
+ "updated": "2026-12-21T05:01:20.776Z",
  "standings": [
   {
    "position": 1,
@@ -591,42 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Wolfsburg",
-   "away": "Bielefeld",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "St Pauli",
-   "away": "Hertha",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Karlsruhe",
-   "away": "Dresden",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T19:30:00.000Z",
-   "home": "Bochum",
-   "away": "Magdeburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T12:30:00.000Z",

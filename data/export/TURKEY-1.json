@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-20T21:24:27.387Z",
+ "updated": "2026-12-21T05:01:27.413Z",
  "standings": [
   {
    "position": 1,
@@ -591,33 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T10:30:00.000Z",
-   "home": "Konyaspor",
-   "away": "Eyupspor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T13:00:00.000Z",
-   "home": "Buyuksehyr",
-   "away": "Erzurumspor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T16:00:00.000Z",
-   "home": "Galatasaray",
-   "away": "Alanyaspor",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T10:30:00.000Z",

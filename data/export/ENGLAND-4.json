@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-20T21:24:21.825Z",
+ "updated": "2026-12-21T05:01:18.963Z",
  "standings": [
   {
    "position": 1,
@@ -693,96 +693,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:30:00.000Z",
-   "home": "Northampton",
-   "away": "Exeter",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Port Vale",
-   "away": "Rotherham",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Swindon",
-   "away": "Tranmere",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Newport County",
-   "away": "Oldham",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Accrington",
-   "away": "Chesterfield",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Grimsby",
-   "away": "Barnet",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Gillingham",
-   "away": "Cheltenham",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Walsall",
-   "away": "Shrewsbury",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "Rochdale",
-   "away": "Bristol Rvs",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T15:00:00.000Z",
-   "home": "York",
-   "away": "Crawley Town",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T13:00:00.000Z",

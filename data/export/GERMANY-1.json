@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-20T21:24:22.782Z",
+ "updated": "2026-12-21T05:01:20.475Z",
  "standings": [
   {
    "position": 1,
@@ -592,87 +592,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Bayer Leverkusen",
-   "away": "Eintracht Frankfurt",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Augsburg",
-   "away": "Paderborn",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Freiburg",
-   "away": "Stuttgart",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Mainz",
-   "away": "1. FC Köln",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Union Berlin",
-   "away": "Hoffenheim",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "RB Leipzig",
-   "away": "Borussia Dortmund",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Elversberg",
-   "away": "Hamburg",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T11:00:00.000Z",
-   "home": "Schalke 04",
-   "away": "Borussia Mönchengladbach",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T14:30:00.000Z",
    "home": "Freiburg",
@@ -857,6 +776,87 @@
    "kickoff_utc": "2027-01-13T11:00:00.000Z",
    "home": "Schalke 04",
    "away": "Werder Bremen",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Borussia Dortmund",
+   "away": "Freiburg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Borussia Mönchengladbach",
+   "away": "Union Berlin",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Eintracht Frankfurt",
+   "away": "Bayern Munich",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Bayer Leverkusen",
+   "away": "Schalke 04",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Werder Bremen",
+   "away": "Elversberg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Stuttgart",
+   "away": "Mainz",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Hoffenheim",
+   "away": "RB Leipzig",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Hamburg",
+   "away": "Augsburg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": "Paderborn",
+   "away": "1. FC Köln",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
