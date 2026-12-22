@@ -6,38 +6,487 @@
   "country": "Switzerland",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-21T14:49:56.198Z",
- "standings": [],
- "form": [],
- "recent": [],
- "upcoming": [
+ "season": "2026/2027",
+ "updated": "2026-12-22T00:21:11.139Z",
+ "standings": [
   {
-   "date": "2026-12-20",
-   "kickoff_utc": "2026-12-20T13:00:00.000Z",
-   "home": "Vaduz",
-   "away": "Lugano",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "position": 1,
+   "team": "Young Boys",
+   "played": 18,
+   "won": 13,
+   "drawn": 4,
+   "lost": 1,
+   "goals_for": 53,
+   "goals_against": 29,
+   "goal_diff": 24,
+   "points": 43,
+   "flag": null
   },
+  {
+   "position": 2,
+   "team": "Lugano",
+   "played": 18,
+   "won": 13,
+   "drawn": 4,
+   "lost": 1,
+   "goals_for": 45,
+   "goals_against": 22,
+   "goal_diff": 23,
+   "points": 43,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Sion",
+   "played": 18,
+   "won": 11,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 37,
+   "goals_against": 23,
+   "goal_diff": 14,
+   "points": 36,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "St. Gallen",
+   "played": 18,
+   "won": 8,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 32,
+   "goals_against": 31,
+   "goal_diff": 1,
+   "points": 27,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Zurich",
+   "played": 17,
+   "won": 6,
+   "drawn": 7,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 33,
+   "goal_diff": -1,
+   "points": 25,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Luzern",
+   "played": 18,
+   "won": 5,
+   "drawn": 6,
+   "lost": 7,
+   "goals_for": 34,
+   "goals_against": 38,
+   "goal_diff": -4,
+   "points": 21,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Servette",
+   "played": 18,
+   "won": 5,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 21,
+   "goals_against": 25,
+   "goal_diff": -4,
+   "points": 19,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Thun",
+   "played": 18,
+   "won": 5,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 35,
+   "goals_against": 46,
+   "goal_diff": -11,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Grasshoppers",
+   "played": 18,
+   "won": 4,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 25,
+   "goals_against": 39,
+   "goal_diff": -14,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Vaduz",
+   "played": 18,
+   "won": 4,
+   "drawn": 4,
+   "lost": 10,
+   "goals_for": 32,
+   "goals_against": 37,
+   "goal_diff": -5,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Basel",
+   "played": 17,
+   "won": 4,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 25,
+   "goals_against": 33,
+   "goal_diff": -8,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Lausanne",
+   "played": 18,
+   "won": 1,
+   "drawn": 8,
+   "lost": 9,
+   "goals_for": 19,
+   "goals_against": 34,
+   "goal_diff": -15,
+   "points": 11,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Servette",
+   "last5": "LLDDL"
+  },
+  {
+   "team": "Basel",
+   "last5": "LDLLD"
+  },
+  {
+   "team": "Thun",
+   "last5": "LLDWL"
+  },
+  {
+   "team": "Lausanne",
+   "last5": "DLDDD"
+  },
+  {
+   "team": "Grasshoppers",
+   "last5": "WDLWL"
+  },
+  {
+   "team": "Sion",
+   "last5": "WWDLW"
+  },
+  {
+   "team": "Luzern",
+   "last5": "LWDDW"
+  },
+  {
+   "team": "Zurich",
+   "last5": "DDDDD"
+  },
+  {
+   "team": "St. Gallen",
+   "last5": "DLWLD"
+  },
+  {
+   "team": "Young Boys",
+   "last5": "WWWWW"
+  },
+  {
+   "team": "Vaduz",
+   "last5": "DWLDD"
+  },
+  {
+   "team": "Lugano",
+   "last5": "DWDDW"
+  }
+ ],
+ "recent": [
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T15:30:00.000Z",
    "home": "Servette",
    "away": "Young Boys",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
   },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T15:30:00.000Z",
    "home": "Thun",
    "away": "Sion",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-20",
+   "kickoff_utc": "2026-12-20T13:00:00.000Z",
+   "home": "Vaduz",
+   "away": "Lugano",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:00:00.000Z",
+   "home": "Lausanne",
+   "away": "St. Gallen",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T17:00:00.000Z",
+   "home": "Grasshoppers",
+   "away": "Luzern",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T15:30:00.000Z",
+   "home": "Sion",
+   "away": "Basel",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T15:30:00.000Z",
+   "home": "Lugano",
+   "away": "Thun",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T13:00:00.000Z",
+   "home": "Luzern",
+   "away": "Servette",
+   "home_goals": 4,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T19:30:00.000Z",
+   "home": "Young Boys",
+   "away": "Lausanne",
+   "home_goals": 5,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T17:00:00.000Z",
+   "home": "Zurich",
+   "away": "Grasshoppers",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T17:00:00.000Z",
+   "home": "St. Gallen",
+   "away": "Vaduz",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:30:00.000Z",
+   "home": "Lausanne",
+   "away": "Sion",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T15:30:00.000Z",
+   "home": "St. Gallen",
+   "away": "Grasshoppers",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T13:00:00.000Z",
+   "home": "Basel",
+   "away": "Servette",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T19:30:00.000Z",
+   "home": "Zurich",
+   "away": "Lugano",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:00:00.000Z",
+   "home": "Thun",
+   "away": "Luzern",
+   "home_goals": 3,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T17:00:00.000Z",
+   "home": "Vaduz",
+   "away": "Young Boys",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T15:30:00.000Z",
+   "home": "Thun",
+   "away": "St. Gallen",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T15:30:00.000Z",
+   "home": "Sion",
+   "away": "Young Boys",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-29",
+   "kickoff_utc": "2026-11-29T13:00:00.000Z",
+   "home": "Luzern",
+   "away": "Lugano",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T19:30:00.000Z",
+   "home": "Servette",
+   "away": "Lausanne",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T17:00:00.000Z",
+   "home": "Grasshoppers",
+   "away": "Basel",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-28",
+   "kickoff_utc": "2026-11-28T17:00:00.000Z",
+   "home": "Vaduz",
+   "away": "Zurich",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T15:30:00.000Z",
+   "home": "Basel",
+   "away": "Luzern",
+   "home_goals": 0,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T15:30:00.000Z",
+   "home": "Lausanne",
+   "away": "Vaduz",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-22",
+   "kickoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": "Zurich",
+   "away": "St. Gallen",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T19:30:00.000Z",
+   "home": "Sion",
+   "away": "Servette",
+   "home_goals": 2,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T17:00:00.000Z",
+   "home": "Young Boys",
+   "away": "Thun",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-21",
+   "kickoff_utc": "2026-11-21T17:00:00.000Z",
+   "home": "Lugano",
+   "away": "Grasshoppers",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-11-08",
+   "kickoff_utc": "2026-11-08T15:30:00.000Z",
+   "home": "Servette",
+   "away": "Zurich",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
   }
- ]
+ ],
+ "upcoming": []
 }

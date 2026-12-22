@@ -6,10 +6,623 @@
   "country": "Japan",
   "level": 1
  },
- "season": "unknown",
- "updated": "2026-12-21T14:49:53.002Z",
- "standings": [],
- "form": [],
- "recent": [],
+ "season": "2026/2027",
+ "updated": "2026-12-22T00:21:08.449Z",
+ "standings": [
+  {
+   "position": 1,
+   "team": "FC Tokyo",
+   "played": 19,
+   "won": 13,
+   "drawn": 5,
+   "lost": 1,
+   "goals_for": 41,
+   "goals_against": 10,
+   "goal_diff": 31,
+   "points": 44,
+   "flag": null
+  },
+  {
+   "position": 2,
+   "team": "Kashiwa Reysol",
+   "played": 20,
+   "won": 12,
+   "drawn": 2,
+   "lost": 6,
+   "goals_for": 35,
+   "goals_against": 27,
+   "goal_diff": 8,
+   "points": 38,
+   "flag": null
+  },
+  {
+   "position": 3,
+   "team": "Sanfrecce Hiroshima",
+   "played": 19,
+   "won": 11,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 42,
+   "goals_against": 17,
+   "goal_diff": 25,
+   "points": 37,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Machida",
+   "played": 20,
+   "won": 10,
+   "drawn": 7,
+   "lost": 3,
+   "goals_for": 37,
+   "goals_against": 15,
+   "goal_diff": 22,
+   "points": 37,
+   "flag": null
+  },
+  {
+   "position": 5,
+   "team": "Vissel Kobe",
+   "played": 19,
+   "won": 11,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 32,
+   "goals_against": 21,
+   "goal_diff": 11,
+   "points": 36,
+   "flag": null
+  },
+  {
+   "position": 6,
+   "team": "Kawasaki Frontale",
+   "played": 19,
+   "won": 9,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 37,
+   "goals_against": 27,
+   "goal_diff": 10,
+   "points": 31,
+   "flag": null
+  },
+  {
+   "position": 7,
+   "team": "Kashima Antlers",
+   "played": 20,
+   "won": 9,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 37,
+   "goals_against": 33,
+   "goal_diff": 4,
+   "points": 31,
+   "flag": null
+  },
+  {
+   "position": 8,
+   "team": "Yokohama F. Marinos",
+   "played": 19,
+   "won": 6,
+   "drawn": 10,
+   "lost": 3,
+   "goals_for": 26,
+   "goals_against": 20,
+   "goal_diff": 6,
+   "points": 28,
+   "flag": null
+  },
+  {
+   "position": 9,
+   "team": "Kyoto",
+   "played": 19,
+   "won": 7,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 31,
+   "goals_against": 30,
+   "goal_diff": 1,
+   "points": 25,
+   "flag": null
+  },
+  {
+   "position": 10,
+   "team": "Chiba",
+   "played": 19,
+   "won": 7,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 25,
+   "goals_against": 30,
+   "goal_diff": -5,
+   "points": 25,
+   "flag": null
+  },
+  {
+   "position": 11,
+   "team": "Gamba Osaka",
+   "played": 20,
+   "won": 6,
+   "drawn": 7,
+   "lost": 7,
+   "goals_for": 21,
+   "goals_against": 26,
+   "goal_diff": -5,
+   "points": 25,
+   "flag": null
+  },
+  {
+   "position": 12,
+   "team": "Urawa Reds",
+   "played": 19,
+   "won": 7,
+   "drawn": 3,
+   "lost": 9,
+   "goals_for": 25,
+   "goals_against": 36,
+   "goal_diff": -11,
+   "points": 24,
+   "flag": null
+  },
+  {
+   "position": 13,
+   "team": "Okayama",
+   "played": 19,
+   "won": 6,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 20,
+   "goals_against": 29,
+   "goal_diff": -9,
+   "points": 23,
+   "flag": null
+  },
+  {
+   "position": 14,
+   "team": "Shimizu S-Pulse",
+   "played": 19,
+   "won": 6,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 18,
+   "goals_against": 29,
+   "goal_diff": -11,
+   "points": 23,
+   "flag": null
+  },
+  {
+   "position": 15,
+   "team": "Nagoya Grampus",
+   "played": 19,
+   "won": 5,
+   "drawn": 5,
+   "lost": 9,
+   "goals_for": 17,
+   "goals_against": 28,
+   "goal_diff": -11,
+   "points": 20,
+   "flag": null
+  },
+  {
+   "position": 16,
+   "team": "Mito",
+   "played": 19,
+   "won": 4,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 17,
+   "goals_against": 29,
+   "goal_diff": -12,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 17,
+   "team": "Verdy",
+   "played": 19,
+   "won": 4,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 15,
+   "goals_against": 29,
+   "goal_diff": -14,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 18,
+   "team": "Cerezo Osaka",
+   "played": 19,
+   "won": 4,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 19,
+   "goals_against": 36,
+   "goal_diff": -17,
+   "points": 18,
+   "flag": null
+  },
+  {
+   "position": 19,
+   "team": "V-Varen Nagasaki",
+   "played": 19,
+   "won": 3,
+   "drawn": 7,
+   "lost": 9,
+   "goals_for": 20,
+   "goals_against": 27,
+   "goal_diff": -7,
+   "points": 16,
+   "flag": null
+  },
+  {
+   "position": 20,
+   "team": "Avispa Fukuoka",
+   "played": 19,
+   "won": 2,
+   "drawn": 3,
+   "lost": 14,
+   "goals_for": 16,
+   "goals_against": 32,
+   "goal_diff": -16,
+   "points": 9,
+   "flag": null
+  }
+ ],
+ "form": [
+  {
+   "team": "Gamba Osaka",
+   "last5": "WWWDW"
+  },
+  {
+   "team": "Vissel Kobe",
+   "last5": "WLWWL"
+  },
+  {
+   "team": "Sanfrecce Hiroshima",
+   "last5": "WWLLD"
+  },
+  {
+   "team": "Urawa Reds",
+   "last5": "DLDLL"
+  },
+  {
+   "team": "Nagoya Grampus",
+   "last5": "LDDWD"
+  },
+  {
+   "team": "Shimizu S-Pulse",
+   "last5": "DWDWD"
+  },
+  {
+   "team": "Cerezo Osaka",
+   "last5": "LLDLL"
+  },
+  {
+   "team": "Kashima Antlers",
+   "last5": "WWLLD"
+  },
+  {
+   "team": "Kawasaki Frontale",
+   "last5": "WWLLW"
+  },
+  {
+   "team": "FC Tokyo",
+   "last5": "DWWDW"
+  },
+  {
+   "team": "Kashiwa Reysol",
+   "last5": "LLDWW"
+  },
+  {
+   "team": "Yokohama F. Marinos",
+   "last5": "LWDDD"
+  },
+  {
+   "team": "Avispa Fukuoka",
+   "last5": "DLLLL"
+  },
+  {
+   "team": "V-Varen Nagasaki",
+   "last5": "DLDLD"
+  },
+  {
+   "team": "Verdy",
+   "last5": "LLWLD"
+  },
+  {
+   "team": "Kyoto",
+   "last5": "WLLWW"
+  },
+  {
+   "team": "Okayama",
+   "last5": "LDDDW"
+  },
+  {
+   "team": "Machida",
+   "last5": "LLWDW"
+  },
+  {
+   "team": "Mito",
+   "last5": "DDDWW"
+  },
+  {
+   "team": "Chiba",
+   "last5": "WWWLW"
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T07:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Machida",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T07:00:00.000Z",
+   "home": "Kawasaki Frontale",
+   "away": "Kashiwa Reysol",
+   "home_goals": 4,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T06:00:00.000Z",
+   "home": "Vissel Kobe",
+   "away": "Yokohama F. Marinos",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T06:00:00.000Z",
+   "home": "Kashima Antlers",
+   "away": "Verdy",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T05:30:00.000Z",
+   "home": "Avispa Fukuoka",
+   "away": "Shimizu S-Pulse",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T05:30:00.000Z",
+   "home": "V-Varen Nagasaki",
+   "away": "Urawa Reds",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T05:00:00.000Z",
+   "home": "Nagoya Grampus",
+   "away": "Sanfrecce Hiroshima",
+   "home_goals": 0,
+   "away_goals": 4,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T05:00:00.000Z",
+   "home": "Mito",
+   "away": "FC Tokyo",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T04:00:00.000Z",
+   "home": "Kyoto",
+   "away": "Okayama",
+   "home_goals": 5,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff_utc": "2026-12-19T04:00:00.000Z",
+   "home": "Chiba",
+   "away": "Cerezo Osaka",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T10:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff_utc": "2026-12-16T10:00:00.000Z",
+   "home": "Kashima Antlers",
+   "away": "Machida",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T06:00:00.000Z",
+   "home": "Urawa Reds",
+   "away": "Kawasaki Frontale",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T06:00:00.000Z",
+   "home": "Nagoya Grampus",
+   "away": "Mito",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T06:00:00.000Z",
+   "home": "Avispa Fukuoka",
+   "away": "FC Tokyo",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T05:00:00.000Z",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Kashima Antlers",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T05:00:00.000Z",
+   "home": "Kyoto",
+   "away": "Chiba",
+   "home_goals": 1,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T05:00:00.000Z",
+   "home": "Okayama",
+   "away": "Kashiwa Reysol",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-13",
+   "kickoff_utc": "2026-12-13T04:00:00.000Z",
+   "home": "Yokohama F. Marinos",
+   "away": "V-Varen Nagasaki",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T07:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Verdy",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T05:00:00.000Z",
+   "home": "Shimizu S-Pulse",
+   "away": "Vissel Kobe",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-12",
+   "kickoff_utc": "2026-12-12T05:00:00.000Z",
+   "home": "Cerezo Osaka",
+   "away": "Machida",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T07:00:00.000Z",
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T07:00:00.000Z",
+   "home": "Machida",
+   "away": "Okayama",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T06:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Yokohama F. Marinos",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-06",
+   "kickoff_utc": "2026-12-06T05:00:00.000Z",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Vissel Kobe",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T06:00:00.000Z",
+   "home": "Cerezo Osaka",
+   "away": "Mito",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T06:00:00.000Z",
+   "home": "V-Varen Nagasaki",
+   "away": "Shimizu S-Pulse",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T05:00:00.000Z",
+   "home": "Urawa Reds",
+   "away": "Nagoya Grampus",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-05",
+   "kickoff_utc": "2026-12-05T05:00:00.000Z",
+   "home": "Verdy",
+   "away": "Kyoto",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  }
+ ],
  "upcoming": []
 }
