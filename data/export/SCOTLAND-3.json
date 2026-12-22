@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-22T00:21:10.307Z",
+ "updated": "2026-12-22T13:49:38.234Z",
  "standings": [
   {
    "position": 1,
@@ -454,5 +454,24 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-23",
+   "kickoff_utc": "2026-12-23T19:45:00.000Z",
+   "home": "Ross County",
+   "away": "Montrose",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-23",
+   "kickoff_utc": "2026-12-23T19:45:00.000Z",
+   "home": "Alloa",
+   "away": "East Fife",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
