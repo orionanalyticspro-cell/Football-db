@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-24T05:43:44.586Z",
+ "updated": "2026-12-24T13:39:26.739Z",
  "standings": [
   {
    "position": 1,
@@ -142,14 +142,14 @@
   {
    "position": 11,
    "team": "Leyton Orient",
-   "played": 18,
+   "played": 19,
    "won": 8,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 8,
-   "goals_for": 27,
-   "goals_against": 19,
+   "goals_for": 28,
+   "goals_against": 20,
    "goal_diff": 8,
-   "points": 26,
+   "points": 27,
    "flag": null
   },
   {
@@ -246,14 +246,14 @@
   {
    "position": 19,
    "team": "Mansfield",
-   "played": 18,
+   "played": 19,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 7,
-   "goals_for": 23,
-   "goals_against": 25,
+   "goals_for": 24,
+   "goals_against": 26,
    "goal_diff": -2,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
@@ -349,7 +349,7 @@
   },
   {
    "team": "Mansfield",
-   "last5": "DLLLD"
+   "last5": "DDLLL"
   },
   {
    "team": "Reading",
@@ -365,7 +365,7 @@
   },
   {
    "team": "Leyton Orient",
-   "last5": "LLWWW"
+   "last5": "DLLWW"
   },
   {
    "team": "Peterboro",
@@ -421,6 +421,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-22",
+   "kickoff_utc": "2026-12-22T19:45:00.000Z",
+   "home": "Mansfield",
+   "away": "Leyton Orient",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-19",
    "kickoff_utc": "2026-12-19T15:00:00.000Z",
@@ -680,15 +689,6 @@
    "away": "Doncaster",
    "home_goals": 1,
    "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-01",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "home": "Oxford",
-   "away": "Sheffield Wednesday",
-   "home_goals": 2,
-   "away_goals": 1,
    "status": "finished"
   }
  ],

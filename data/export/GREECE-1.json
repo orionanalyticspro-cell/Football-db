@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-24T05:43:46.331Z",
+ "updated": "2026-12-24T13:39:28.840Z",
  "standings": [
   {
    "position": 1,
@@ -25,27 +25,27 @@
   {
    "position": 2,
    "team": "Olympiakos",
-   "played": 14,
+   "played": 15,
    "won": 11,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 1,
-   "goals_for": 30,
-   "goals_against": 8,
+   "goals_for": 31,
+   "goals_against": 9,
    "goal_diff": 22,
-   "points": 35,
+   "points": 36,
    "flag": null
   },
   {
    "position": 3,
    "team": "AEK",
-   "played": 14,
+   "played": 15,
    "won": 10,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 1,
-   "goals_for": 34,
-   "goals_against": 8,
+   "goals_for": 35,
+   "goals_against": 9,
    "goal_diff": 26,
-   "points": 33,
+   "points": 34,
    "flag": null
   },
   {
@@ -203,7 +203,7 @@
   },
   {
    "team": "Olympiakos",
-   "last5": "WWWWD"
+   "last5": "DWWWW"
   },
   {
    "team": "Levadeiakos",
@@ -227,7 +227,7 @@
   },
   {
    "team": "AEK",
-   "last5": "DWWWW"
+   "last5": "DDWWW"
   },
   {
    "team": "OFI Crete",
@@ -251,6 +251,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-23",
+   "kickoff_utc": "2026-12-23T18:00:00.000Z",
+   "home": "Olympiakos",
+   "away": "AEK",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T17:30:00.000Z",
@@ -511,26 +520,7 @@
    "home_goals": 0,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T17:30:00.000Z",
-   "home": "PAOK",
-   "away": "Kifisia",
-   "home_goals": 4,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-23",
-   "kickoff_utc": "2026-12-23T18:00:00.000Z",
-   "home": "Olympiakos",
-   "away": "AEK",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
