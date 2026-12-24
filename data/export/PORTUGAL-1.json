@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-23T22:48:08.337Z",
+ "updated": "2026-12-24T05:43:48.541Z",
  "standings": [
   {
    "position": 1,
@@ -590,24 +590,5 @@
    "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-22",
-   "kickoff_utc": "2026-12-22T18:45:00.000Z",
-   "home": "Sporting Braga",
-   "away": "Academico Viseu",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-22",
-   "kickoff_utc": "2026-12-22T20:45:00.000Z",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
