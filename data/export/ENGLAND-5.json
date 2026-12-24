@@ -7,7 +7,7 @@
   "level": 5
  },
  "season": "2026/2027",
- "updated": "2026-12-24T13:39:27.262Z",
+ "updated": "2026-12-24T22:42:28.205Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,114 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:30:00.000Z",
+   "home": "Aldershot",
+   "away": "Woking",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:30:00.000Z",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Barrow",
+   "away": "Fylde",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Harrogate",
+   "away": "Halifax",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Solihull",
+   "away": "Tamworth",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Gateshead",
+   "away": "Carlisle",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Southend",
+   "away": "Hornchurch",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Yeovil",
+   "away": "Sutton",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Hartlepool",
+   "away": "Boston Utd",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Scunthorpe",
+   "away": "Altrincham",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Kidderminster",
+   "away": "Forest Green",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

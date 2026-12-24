@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-24T13:39:31.481Z",
+ "updated": "2026-12-24T22:42:31.711Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,42 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2026-12-27",
+   "kickoff_utc": "2026-12-27T15:30:00.000Z",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-28",
+   "kickoff_utc": "2026-12-28T18:00:00.000Z",
+   "home": "Maritimo",
+   "away": "Sporting Braga",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-28",
+   "kickoff_utc": "2026-12-28T18:45:00.000Z",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-28",
+   "kickoff_utc": "2026-12-28T20:45:00.000Z",
+   "home": "Porto",
+   "away": "Nacional",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
