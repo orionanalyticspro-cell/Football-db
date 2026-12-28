@@ -7,7 +7,7 @@
   "level": 3
  },
  "season": "2026/2027",
- "updated": "2026-12-27T22:03:17.793Z",
+ "updated": "2026-12-28T05:47:47.977Z",
  "standings": [
   {
    "position": 1,
@@ -454,33 +454,5 @@
    "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Hamilton",
-   "away": "Airdrie Utd",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Cove Rangers",
-   "away": "Peterhead",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "East Kilbride",
-   "away": "Queen of Sth",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

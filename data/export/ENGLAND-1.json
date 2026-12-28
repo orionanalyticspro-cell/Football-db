@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-27T22:03:10.803Z",
+ "updated": "2026-12-28T05:47:41.388Z",
  "standings": [
   {
    "position": 1,
@@ -626,69 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T12:00:00.000Z",
-   "home": "Tottenham Hotspur",
-   "away": "Bournemouth",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T12:00:00.000Z",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T12:00:00.000Z",
-   "home": "Ipswich",
-   "away": "Brentford",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T12:30:00.000Z",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Everton",
-   "away": "Sunderland",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T17:30:00.000Z",
-   "home": "Hull",
-   "away": "Liverpool",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T20:00:00.000Z",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-27",
    "kickoff_utc": "2026-12-27T14:00:00.000Z",
    "home": "Coventry",
@@ -891,6 +828,69 @@
    "kickoff_utc": "2027-01-03T16:30:00.000Z",
    "home": "Manchester City",
    "away": "Tottenham Hotspur",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_utc": "2027-01-05T12:00:00.000Z",
+   "home": "Nottingham Forest",
+   "away": "Hull",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_utc": "2027-01-05T12:00:00.000Z",
+   "home": "Brighton & Hove Albion",
+   "away": "Bournemouth",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_utc": "2027-01-05T12:00:00.000Z",
+   "home": "Everton",
+   "away": "Aston Villa",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_utc": "2027-01-05T19:30:00.000Z",
+   "home": "Arsenal",
+   "away": "Brentford",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_utc": "2027-01-05T20:15:00.000Z",
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-06",
+   "kickoff_utc": "2027-01-06T12:00:00.000Z",
+   "home": "Ipswich",
+   "away": "Coventry",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-06",
+   "kickoff_utc": "2027-01-06T12:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Chelsea",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

@@ -7,7 +7,7 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-27T22:03:18.074Z",
+ "updated": "2026-12-28T05:47:48.241Z",
  "standings": [
   {
    "position": 1,
@@ -454,33 +454,5 @@
    "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Dumbarton",
-   "away": "Clyde",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Kelty Hearts",
-   "away": "Stirling",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T15:00:00.000Z",
-   "home": "Spartans",
-   "away": "Edinburgh City",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
