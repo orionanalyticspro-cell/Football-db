@@ -7,19 +7,19 @@
   "level": 4
  },
  "season": "2026/2027",
- "updated": "2026-12-28T16:06:36.244Z",
+ "updated": "2026-12-29T01:43:20.780Z",
  "standings": [
   {
    "position": 1,
    "team": "Clyde",
-   "played": 18,
+   "played": 19,
    "won": 12,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 2,
-   "goals_for": 51,
-   "goals_against": 28,
+   "goals_for": 52,
+   "goals_against": 29,
    "goal_diff": 23,
-   "points": 40,
+   "points": 41,
    "flag": null
   },
   {
@@ -37,6 +37,32 @@
   },
   {
    "position": 3,
+   "team": "Spartans",
+   "played": 19,
+   "won": 8,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 41,
+   "goals_against": 36,
+   "goal_diff": 5,
+   "points": 28,
+   "flag": null
+  },
+  {
+   "position": 4,
+   "team": "Kelty Hearts",
+   "played": 19,
+   "won": 9,
+   "drawn": 1,
+   "lost": 9,
+   "goals_for": 24,
+   "goals_against": 32,
+   "goal_diff": -8,
+   "points": 28,
+   "flag": null
+  },
+  {
+   "position": 5,
    "team": "Elgin",
    "played": 19,
    "won": 7,
@@ -49,55 +75,29 @@
    "flag": null
   },
   {
-   "position": 4,
+   "position": 6,
    "team": "Edinburgh City",
-   "played": 18,
+   "played": 19,
    "won": 7,
    "drawn": 5,
-   "lost": 6,
-   "goals_for": 29,
-   "goals_against": 32,
-   "goal_diff": -3,
-   "points": 26,
-   "flag": null
-  },
-  {
-   "position": 5,
-   "team": "Spartans",
-   "played": 18,
-   "won": 7,
-   "drawn": 4,
    "lost": 7,
-   "goals_for": 39,
-   "goals_against": 35,
-   "goal_diff": 4,
-   "points": 25,
-   "flag": null
-  },
-  {
-   "position": 6,
-   "team": "Kelty Hearts",
-   "played": 18,
-   "won": 8,
-   "drawn": 1,
-   "lost": 9,
-   "goals_for": 23,
-   "goals_against": 32,
-   "goal_diff": -9,
-   "points": 25,
+   "goals_for": 30,
+   "goals_against": 34,
+   "goal_diff": -4,
+   "points": 26,
    "flag": null
   },
   {
    "position": 7,
    "team": "Dumbarton",
-   "played": 18,
+   "played": 19,
    "won": 6,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 10,
-   "goals_for": 22,
-   "goals_against": 33,
+   "goals_for": 23,
+   "goals_against": 34,
    "goal_diff": -11,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
@@ -129,13 +129,13 @@
   {
    "position": 10,
    "team": "Stirling",
-   "played": 18,
+   "played": 19,
    "won": 5,
    "drawn": 3,
-   "lost": 10,
+   "lost": 11,
    "goals_for": 28,
-   "goals_against": 43,
-   "goal_diff": -15,
+   "goals_against": 44,
+   "goal_diff": -16,
    "points": 18,
    "flag": null
   }
@@ -147,19 +147,19 @@
   },
   {
    "team": "Dumbarton",
-   "last5": "WLDLL"
+   "last5": "DWLDL"
   },
   {
    "team": "Kelty Hearts",
-   "last5": "LDWWL"
+   "last5": "WLDWW"
   },
   {
    "team": "Edinburgh City",
-   "last5": "LWWLL"
+   "last5": "LLWWL"
   },
   {
    "team": "Stirling",
-   "last5": "LLLLW"
+   "last5": "LLLLL"
   },
   {
    "team": "Elgin",
@@ -171,7 +171,7 @@
   },
   {
    "team": "Clyde",
-   "last5": "WDWWW"
+   "last5": "DWDWW"
   },
   {
    "team": "Stranraer",
@@ -179,10 +179,37 @@
   },
   {
    "team": "Spartans",
-   "last5": "DWWLL"
+   "last5": "WDWWL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Dumbarton",
+   "away": "Clyde",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Kelty Hearts",
+   "away": "Stirling",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Spartans",
+   "away": "Edinburgh City",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-23",
    "kickoff_utc": "2026-12-23T19:45:00.000Z",
@@ -423,33 +450,6 @@
    "home": "Annan Athletic",
    "away": "Kelty Hearts",
    "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Elgin",
-   "away": "Dumbarton",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Forfar",
-   "away": "Edinburgh City",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Clyde",
-   "away": "Spartans",
-   "home_goals": 3,
    "away_goals": 2,
    "status": "finished"
   }

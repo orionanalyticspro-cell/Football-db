@@ -7,58 +7,58 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-28T16:06:35.800Z",
+ "updated": "2026-12-29T01:43:20.381Z",
  "standings": [
   {
    "position": 1,
    "team": "Partick",
-   "played": 19,
-   "won": 12,
+   "played": 20,
+   "won": 13,
    "drawn": 5,
    "lost": 2,
-   "goals_for": 30,
-   "goals_against": 12,
-   "goal_diff": 18,
-   "points": 41,
+   "goals_for": 33,
+   "goals_against": 13,
+   "goal_diff": 20,
+   "points": 44,
    "flag": null
   },
   {
    "position": 2,
    "team": "Dunfermline",
-   "played": 19,
-   "won": 10,
+   "played": 20,
+   "won": 11,
    "drawn": 8,
    "lost": 1,
-   "goals_for": 26,
+   "goals_for": 27,
    "goals_against": 8,
-   "goal_diff": 18,
-   "points": 38,
+   "goal_diff": 19,
+   "points": 41,
    "flag": null
   },
   {
    "position": 3,
-   "team": "Stenhousemuir",
-   "played": 19,
+   "team": "Livingston",
+   "played": 20,
    "won": 10,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 7,
-   "goals_for": 22,
-   "goals_against": 25,
-   "goal_diff": -3,
-   "points": 32,
+   "goals_for": 31,
+   "goals_against": 20,
+   "goal_diff": 11,
+   "points": 33,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Livingston",
-   "played": 19,
-   "won": 9,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 28,
-   "goals_against": 18,
-   "goal_diff": 10,
-   "points": 30,
+   "team": "Stenhousemuir",
+   "played": 20,
+   "won": 10,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 24,
+   "goals_against": 28,
+   "goal_diff": -4,
+   "points": 32,
    "flag": null
   },
   {
@@ -77,13 +77,13 @@
   {
    "position": 6,
    "team": "Raith Rvs",
-   "played": 19,
+   "played": 20,
    "won": 7,
    "drawn": 5,
-   "lost": 7,
+   "lost": 8,
    "goals_for": 25,
-   "goals_against": 21,
-   "goal_diff": 4,
+   "goals_against": 22,
+   "goal_diff": 3,
    "points": 26,
    "flag": null
   },
@@ -129,13 +129,13 @@
   {
    "position": 10,
    "team": "Queens Park",
-   "played": 19,
+   "played": 20,
    "won": 2,
    "drawn": 2,
-   "lost": 15,
-   "goals_for": 11,
-   "goals_against": 36,
-   "goal_diff": -25,
+   "lost": 16,
+   "goals_for": 12,
+   "goals_against": 39,
+   "goal_diff": -27,
    "points": 8,
    "flag": null
   }
@@ -143,15 +143,15 @@
  "form": [
   {
    "team": "Livingston",
-   "last5": "LLWWW"
+   "last5": "WLLWW"
   },
   {
    "team": "Queens Park",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Raith Rvs",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Ayr",
@@ -159,11 +159,11 @@
   },
   {
    "team": "Dunfermline",
-   "last5": "WWWDW"
+   "last5": "WWWWD"
   },
   {
    "team": "Partick",
-   "last5": "WWDWW"
+   "last5": "WWWDW"
   },
   {
    "team": "Morton",
@@ -179,10 +179,37 @@
   },
   {
    "team": "Stenhousemuir",
-   "last5": "WLWLW"
+   "last5": "LWLWL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Livingston",
+   "away": "Stenhousemuir",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Dunfermline",
+   "away": "Raith Rvs",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Partick",
+   "away": "Queens Park",
+   "home_goals": 3,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-23",
    "kickoff_utc": "2026-12-23T19:45:00.000Z",
@@ -424,33 +451,6 @@
    "away": "Queens Park",
    "home_goals": 2,
    "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Queens Park",
-   "away": "Partick",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Morton",
-   "away": "Stenhousemuir",
-   "home_goals": 4,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-07",
-   "kickoff_utc": "2026-11-07T15:00:00.000Z",
-   "home": "Arbroath",
-   "away": "Ayr",
-   "home_goals": 4,
-   "away_goals": 1,
    "status": "finished"
   }
  ],

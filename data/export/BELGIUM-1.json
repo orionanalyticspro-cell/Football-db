@@ -7,239 +7,239 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-28T16:06:29.184Z",
+ "updated": "2026-12-29T01:43:14.476Z",
  "standings": [
   {
    "position": 1,
    "team": "St. Gilloise",
-   "played": 15,
-   "won": 12,
+   "played": 16,
+   "won": 13,
    "drawn": 3,
    "lost": 0,
-   "goals_for": 40,
+   "goals_for": 43,
    "goals_against": 10,
-   "goal_diff": 30,
-   "points": 39,
+   "goal_diff": 33,
+   "points": 42,
    "flag": null
   },
   {
    "position": 2,
    "team": "Club Brugge",
-   "played": 15,
+   "played": 16,
    "won": 11,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 2,
-   "goals_for": 37,
-   "goals_against": 16,
+   "goals_for": 39,
+   "goals_against": 18,
    "goal_diff": 21,
-   "points": 35,
+   "points": 36,
    "flag": null
   },
   {
    "position": 3,
    "team": "Anderlecht",
-   "played": 15,
+   "played": 16,
    "won": 10,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 3,
-   "goals_for": 21,
-   "goals_against": 12,
+   "goals_for": 23,
+   "goals_against": 14,
    "goal_diff": 9,
-   "points": 32,
+   "points": 33,
    "flag": null
   },
   {
    "position": 4,
    "team": "Gent",
-   "played": 15,
-   "won": 9,
+   "played": 16,
+   "won": 10,
    "drawn": 2,
    "lost": 4,
-   "goals_for": 25,
+   "goals_for": 28,
    "goals_against": 15,
-   "goal_diff": 10,
-   "points": 29,
+   "goal_diff": 13,
+   "points": 32,
    "flag": null
   },
   {
    "position": 5,
    "team": "Charleroi",
-   "played": 15,
+   "played": 16,
    "won": 9,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goals_for": 30,
-   "goals_against": 21,
+   "goals_for": 32,
+   "goals_against": 23,
    "goal_diff": 9,
-   "points": 29,
+   "points": 30,
    "flag": null
   },
   {
    "position": 6,
    "team": "Genk",
-   "played": 15,
+   "played": 16,
    "won": 6,
    "drawn": 4,
-   "lost": 5,
+   "lost": 6,
    "goals_for": 27,
-   "goals_against": 22,
-   "goal_diff": 5,
+   "goals_against": 23,
+   "goal_diff": 4,
    "points": 22,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Standard",
-   "played": 15,
-   "won": 6,
-   "drawn": 3,
-   "lost": 6,
-   "goals_for": 25,
-   "goals_against": 24,
+   "team": "Lommel SK",
+   "played": 16,
+   "won": 5,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 21,
+   "goals_against": 20,
    "goal_diff": 1,
    "points": 21,
    "flag": null
   },
   {
    "position": 8,
-   "team": "Waregem",
-   "played": 15,
-   "won": 5,
-   "drawn": 4,
-   "lost": 6,
-   "goals_for": 23,
+   "team": "Standard",
+   "played": 16,
+   "won": 6,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 25,
    "goals_against": 27,
-   "goal_diff": -4,
-   "points": 19,
+   "goal_diff": -2,
+   "points": 21,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Lommel SK",
-   "played": 15,
-   "won": 4,
-   "drawn": 6,
-   "lost": 5,
-   "goals_for": 20,
-   "goals_against": 20,
-   "goal_diff": 0,
-   "points": 18,
+   "team": "Beveren",
+   "played": 16,
+   "won": 6,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 19,
+   "goals_against": 24,
+   "goal_diff": -5,
+   "points": 21,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Beveren",
-   "played": 15,
+   "team": "Waregem",
+   "played": 16,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 18,
-   "goals_against": 24,
-   "goal_diff": -6,
-   "points": 18,
+   "goals_for": 24,
+   "goals_against": 29,
+   "goal_diff": -5,
+   "points": 19,
    "flag": null
   },
   {
    "position": 11,
-   "team": "St Truiden",
-   "played": 15,
-   "won": 4,
-   "drawn": 5,
-   "lost": 6,
-   "goals_for": 34,
-   "goals_against": 30,
-   "goal_diff": 4,
-   "points": 17,
+   "team": "Cercle Brugge",
+   "played": 16,
+   "won": 5,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 29,
+   "goal_diff": -7,
+   "points": 19,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Westerlo",
-   "played": 15,
-   "won": 5,
-   "drawn": 2,
-   "lost": 8,
-   "goals_for": 30,
-   "goals_against": 37,
-   "goal_diff": -7,
-   "points": 17,
+   "team": "St Truiden",
+   "played": 16,
+   "won": 4,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 36,
+   "goals_against": 32,
+   "goal_diff": 4,
+   "points": 18,
    "flag": null
   },
   {
    "position": 13,
-   "team": "Oud-Heverlee Leuven",
-   "played": 15,
-   "won": 4,
-   "drawn": 4,
-   "lost": 7,
-   "goals_for": 16,
-   "goals_against": 21,
-   "goal_diff": -5,
-   "points": 16,
+   "team": "Westerlo",
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 30,
+   "goals_against": 37,
+   "goal_diff": -7,
+   "points": 18,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Antwerp",
-   "played": 15,
+   "team": "Oud-Heverlee Leuven",
+   "played": 16,
    "won": 4,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 7,
-   "goals_for": 23,
-   "goals_against": 29,
-   "goal_diff": -6,
-   "points": 16,
+   "goals_for": 16,
+   "goals_against": 21,
+   "goal_diff": -5,
+   "points": 17,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Cercle Brugge",
-   "played": 15,
+   "team": "Antwerp",
+   "played": 16,
    "won": 4,
    "drawn": 4,
-   "lost": 7,
-   "goals_for": 21,
-   "goals_against": 29,
-   "goal_diff": -8,
+   "lost": 8,
+   "goals_for": 23,
+   "goals_against": 32,
+   "goal_diff": -9,
    "points": 16,
    "flag": null
   },
   {
    "position": 16,
    "team": "Mechelen",
-   "played": 15,
-   "won": 3,
+   "played": 16,
+   "won": 4,
    "drawn": 4,
    "lost": 8,
-   "goals_for": 16,
-   "goals_against": 33,
-   "goal_diff": -17,
-   "points": 13,
+   "goals_for": 18,
+   "goals_against": 34,
+   "goal_diff": -16,
+   "points": 16,
    "flag": null
   },
   {
    "position": 17,
    "team": "RAAL La Louviere",
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 3,
-   "lost": 9,
+   "lost": 10,
    "goals_for": 20,
-   "goals_against": 32,
-   "goal_diff": -12,
+   "goals_against": 33,
+   "goal_diff": -13,
    "points": 12,
    "flag": null
   },
   {
    "position": 18,
    "team": "Kortrijk",
-   "played": 15,
+   "played": 16,
    "won": 1,
    "drawn": 3,
-   "lost": 11,
+   "lost": 12,
    "goals_for": 8,
-   "goals_against": 32,
-   "goal_diff": -24,
+   "goals_against": 33,
+   "goal_diff": -25,
    "points": 6,
    "flag": null
   }
@@ -247,78 +247,159 @@
  "form": [
   {
    "team": "Anderlecht",
-   "last5": "WWWWD"
-  },
-  {
-   "team": "St Truiden",
-   "last5": "WDDDW"
-  },
-  {
-   "team": "Oud-Heverlee Leuven",
-   "last5": "LWDLW"
-  },
-  {
-   "team": "Charleroi",
-   "last5": "LLDDW"
-  },
-  {
-   "team": "Antwerp",
-   "last5": "WDLDD"
-  },
-  {
-   "team": "Club Brugge",
-   "last5": "DWLWD"
-  },
-  {
-   "team": "Mechelen",
-   "last5": "DLLLL"
-  },
-  {
-   "team": "St. Gilloise",
    "last5": "DWWWW"
   },
   {
+   "team": "St Truiden",
+   "last5": "DWDDD"
+  },
+  {
+   "team": "Oud-Heverlee Leuven",
+   "last5": "DLWDL"
+  },
+  {
+   "team": "Charleroi",
+   "last5": "DLLDD"
+  },
+  {
+   "team": "Antwerp",
+   "last5": "LWDLD"
+  },
+  {
+   "team": "Club Brugge",
+   "last5": "DDWLW"
+  },
+  {
+   "team": "Mechelen",
+   "last5": "WDLLL"
+  },
+  {
+   "team": "St. Gilloise",
+   "last5": "WDWWW"
+  },
+  {
    "team": "Genk",
-   "last5": "WLDWL"
+   "last5": "LWLDW"
   },
   {
    "team": "Standard",
-   "last5": "LLWWW"
+   "last5": "LLLWW"
   },
   {
    "team": "Kortrijk",
-   "last5": "LDDLL"
+   "last5": "LLDDL"
   },
   {
    "team": "Gent",
-   "last5": "LDLLW"
+   "last5": "WLDLL"
   },
   {
    "team": "Westerlo",
-   "last5": "WLLLL"
+   "last5": "DWLLL"
   },
   {
    "team": "Cercle Brugge",
-   "last5": "DLWWW"
+   "last5": "WDLWW"
   },
   {
    "team": "Waregem",
-   "last5": "DWWDL"
+   "last5": "LDWWD"
   },
   {
    "team": "RAAL La Louviere",
-   "last5": "DDWLL"
+   "last5": "LDDWL"
   },
   {
    "team": "Lommel SK",
-   "last5": "DDLLD"
+   "last5": "WDDLL"
   },
   {
    "team": "Beveren",
-   "last5": "DWDWL"
+   "last5": "WDWDW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-27",
+   "kickoff_utc": "2026-12-27T18:15:00.000Z",
+   "home": "Mechelen",
+   "away": "Waregem",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-27",
+   "kickoff_utc": "2026-12-27T17:30:00.000Z",
+   "home": "Gent",
+   "away": "Antwerp",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-27",
+   "kickoff_utc": "2026-12-27T15:00:00.000Z",
+   "home": "Genk",
+   "away": "Lommel SK",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-27",
+   "kickoff_utc": "2026-12-27T12:30:00.000Z",
+   "home": "Anderlecht",
+   "away": "St Truiden",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T19:45:00.000Z",
+   "home": "Standard",
+   "away": "St. Gilloise",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T19:45:00.000Z",
+   "home": "RAAL La Louviere",
+   "away": "Beveren",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T17:15:00.000Z",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T15:00:00.000Z",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T12:30:00.000Z",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
   {
    "date": "2026-12-20",
    "kickoff_utc": "2026-12-20T18:15:00.000Z",
@@ -507,125 +588,7 @@
    "home_goals": 0,
    "away_goals": 1,
    "status": "finished"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T12:30:00.000Z",
-   "home": "St Truiden",
-   "away": "Genk",
-   "home_goals": 3,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:45:00.000Z",
-   "home": "Charleroi",
-   "away": "Beveren",
-   "home_goals": 0,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T19:45:00.000Z",
-   "home": "Lommel SK",
-   "away": "Waregem",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:15:00.000Z",
-   "home": "Cercle Brugge",
-   "away": "Mechelen",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T15:00:00.000Z",
-   "home": "Westerlo",
-   "away": "RAAL La Louviere",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-27",
-   "kickoff_utc": "2026-11-27T19:45:00.000Z",
-   "home": "Oud-Heverlee Leuven",
-   "away": "Kortrijk",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T18:15:00.000Z",
-   "home": "Lommel SK",
-   "away": "Standard",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T17:30:00.000Z",
-   "home": "Anderlecht",
-   "away": "Oud-Heverlee Leuven",
-   "home_goals": 1,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-22",
-   "kickoff_utc": "2026-11-22T15:00:00.000Z",
-   "home": "Kortrijk",
-   "away": "St. Gilloise",
-   "home_goals": 0,
-   "away_goals": 1,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T12:30:00.000Z",
-   "home": "Anderlecht",
-   "away": "St Truiden",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T15:00:00.000Z",
-   "home": "Genk",
-   "away": "Lommel SK",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T17:30:00.000Z",
-   "home": "Gent",
-   "away": "Antwerp",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T18:15:00.000Z",
-   "home": "Mechelen",
-   "away": "Waregem",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }
