@@ -7,169 +7,169 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-31T05:54:15.005Z",
+ "updated": "2026-12-31T14:15:17.753Z",
  "standings": [
   {
    "position": 1,
    "team": "Rangers",
-   "played": 19,
-   "won": 15,
+   "played": 20,
+   "won": 16,
    "drawn": 3,
    "lost": 1,
-   "goals_for": 41,
+   "goals_for": 44,
    "goals_against": 16,
-   "goal_diff": 25,
-   "points": 48,
+   "goal_diff": 28,
+   "points": 51,
    "flag": null
   },
   {
    "position": 2,
    "team": "Celtic",
-   "played": 19,
-   "won": 14,
+   "played": 20,
+   "won": 15,
    "drawn": 2,
    "lost": 3,
-   "goals_for": 45,
-   "goals_against": 17,
-   "goal_diff": 28,
-   "points": 44,
+   "goals_for": 47,
+   "goals_against": 18,
+   "goal_diff": 29,
+   "points": 47,
    "flag": null
   },
   {
    "position": 3,
    "team": "Hearts",
-   "played": 19,
+   "played": 20,
    "won": 12,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 5,
    "goals_for": 51,
    "goals_against": 28,
    "goal_diff": 23,
-   "points": 38,
+   "points": 39,
    "flag": null
   },
   {
    "position": 4,
    "team": "Dundee United",
-   "played": 19,
+   "played": 20,
    "won": 8,
    "drawn": 5,
-   "lost": 6,
-   "goals_for": 27,
-   "goals_against": 30,
-   "goal_diff": -3,
+   "lost": 7,
+   "goals_for": 28,
+   "goals_against": 32,
+   "goal_diff": -4,
    "points": 29,
    "flag": null
   },
   {
    "position": 5,
    "team": "Falkirk",
-   "played": 20,
+   "played": 21,
    "won": 7,
    "drawn": 6,
-   "lost": 7,
-   "goals_for": 26,
-   "goals_against": 22,
-   "goal_diff": 4,
+   "lost": 8,
+   "goals_for": 27,
+   "goals_against": 24,
+   "goal_diff": 3,
    "points": 27,
    "flag": null
   },
   {
    "position": 6,
    "team": "Dundee",
-   "played": 20,
+   "played": 21,
    "won": 7,
    "drawn": 2,
-   "lost": 11,
+   "lost": 12,
    "goals_for": 25,
-   "goals_against": 37,
-   "goal_diff": -12,
+   "goals_against": 40,
+   "goal_diff": -15,
    "points": 23,
    "flag": null
   },
   {
    "position": 7,
    "team": "Motherwell",
-   "played": 20,
+   "played": 21,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 9,
-   "goals_for": 23,
-   "goals_against": 29,
+   "goals_for": 24,
+   "goals_against": 30,
    "goal_diff": -6,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 8,
    "team": "St Johnstone",
-   "played": 19,
+   "played": 20,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 8,
    "goals_for": 31,
    "goals_against": 38,
    "goal_diff": -7,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 9,
    "team": "Aberdeen",
-   "played": 20,
+   "played": 21,
    "won": 6,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 11,
-   "goals_for": 25,
-   "goals_against": 34,
+   "goals_for": 26,
+   "goals_against": 35,
    "goal_diff": -9,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 10,
-   "team": "St Mirren",
+   "team": "Hibernian",
    "played": 20,
    "won": 6,
    "drawn": 3,
    "lost": 11,
-   "goals_for": 24,
-   "goals_against": 41,
-   "goal_diff": -17,
+   "goals_for": 23,
+   "goals_against": 31,
+   "goal_diff": -8,
    "points": 21,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Hibernian",
-   "played": 19,
-   "won": 5,
+   "team": "Kilmarnock",
+   "played": 21,
+   "won": 6,
    "drawn": 3,
-   "lost": 11,
-   "goals_for": 22,
-   "goals_against": 31,
-   "goal_diff": -9,
-   "points": 18,
+   "lost": 12,
+   "goals_for": 27,
+   "goals_against": 43,
+   "goal_diff": -16,
+   "points": 21,
    "flag": null
   },
   {
    "position": 12,
-   "team": "Kilmarnock",
-   "played": 20,
-   "won": 5,
+   "team": "St Mirren",
+   "played": 21,
+   "won": 6,
    "drawn": 3,
    "lost": 12,
-   "goals_for": 25,
+   "goals_for": 24,
    "goals_against": 42,
-   "goal_diff": -17,
-   "points": 18,
+   "goal_diff": -18,
+   "points": 21,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Hearts",
-   "last5": "WLWWW"
+   "last5": "DWLWW"
   },
   {
    "team": "Rangers",
@@ -177,46 +177,100 @@
   },
   {
    "team": "Motherwell",
-   "last5": "DWLLD"
+   "last5": "DDWLL"
   },
   {
    "team": "Dundee United",
-   "last5": "WWLWL"
+   "last5": "LWWLW"
   },
   {
    "team": "Dundee",
-   "last5": "WLLWL"
+   "last5": "LWLLW"
   },
   {
    "team": "St Mirren",
-   "last5": "LDWLW"
+   "last5": "LLDWL"
   },
   {
    "team": "Hibernian",
-   "last5": "LDLWL"
+   "last5": "WLDLW"
   },
   {
    "team": "Celtic",
-   "last5": "DWWWL"
+   "last5": "WDWWW"
   },
   {
    "team": "Kilmarnock",
-   "last5": "LLWWL"
+   "last5": "WLLWW"
   },
   {
    "team": "St Johnstone",
-   "last5": "LDLLW"
+   "last5": "DLDLL"
   },
   {
    "team": "Aberdeen",
-   "last5": "WLDLL"
+   "last5": "DWLDL"
   },
   {
    "team": "Falkirk",
-   "last5": "LDDLD"
+   "last5": "LLDDL"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "Rangers",
+   "away": "Dundee",
+   "home_goals": 3,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "home_goals": 1,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "home_goals": 2,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "St Johnstone",
+   "away": "Hearts",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_utc": "2026-12-30T19:45:00.000Z",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "home_goals": 1,
+   "away_goals": 1,
+   "status": "finished"
+  },
   {
    "date": "2026-12-27",
    "kickoff_utc": "2026-12-27T12:00:00.000Z",
@@ -432,116 +486,7 @@
    "home_goals": 3,
    "away_goals": 0,
    "status": "finished"
-  },
-  {
-   "date": "2026-12-02",
-   "kickoff_utc": "2026-12-02T19:45:00.000Z",
-   "home": "Dundee",
-   "away": "Celtic",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-02",
-   "kickoff_utc": "2026-12-02T19:45:00.000Z",
-   "home": "Kilmarnock",
-   "away": "Hibernian",
-   "home_goals": 1,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-02",
-   "kickoff_utc": "2026-12-02T19:45:00.000Z",
-   "home": "St Johnstone",
-   "away": "St Mirren",
-   "home_goals": 1,
-   "away_goals": 4,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-02",
-   "kickoff_utc": "2026-12-02T19:45:00.000Z",
-   "home": "Falkirk",
-   "away": "Motherwell",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-29",
-   "kickoff_utc": "2026-11-29T15:00:00.000Z",
-   "home": "Hearts",
-   "away": "Celtic",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-11-28",
-   "kickoff_utc": "2026-11-28T17:45:00.000Z",
-   "home": "Motherwell",
-   "away": "Hibernian",
-   "home_goals": 3,
-   "away_goals": 0,
-   "status": "finished"
   }
  ],
- "upcoming": [
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "Rangers",
-   "away": "Dundee",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "Dundee United",
-   "away": "Celtic",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "Kilmarnock",
-   "away": "Falkirk",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "St Johnstone",
-   "away": "Hearts",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-30",
-   "kickoff_utc": "2026-12-30T19:45:00.000Z",
-   "home": "Aberdeen",
-   "away": "Motherwell",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  }
- ]
+ "upcoming": []
 }

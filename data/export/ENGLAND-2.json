@@ -7,420 +7,528 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-31T05:54:10.078Z",
+ "updated": "2026-12-31T14:15:11.823Z",
  "standings": [
   {
    "position": 1,
    "team": "Middlesbrough",
-   "played": 23,
-   "won": 13,
+   "played": 24,
+   "won": 14,
    "drawn": 6,
    "lost": 4,
-   "goals_for": 41,
-   "goals_against": 25,
-   "goal_diff": 16,
-   "points": 45,
+   "goals_for": 44,
+   "goals_against": 27,
+   "goal_diff": 17,
+   "points": 48,
    "flag": null
   },
   {
    "position": 2,
-   "team": "Wolverhampton Wanderers",
-   "played": 23,
-   "won": 12,
-   "drawn": 7,
-   "lost": 4,
-   "goals_for": 40,
-   "goals_against": 26,
-   "goal_diff": 14,
-   "points": 43,
+   "team": "Stoke",
+   "played": 24,
+   "won": 14,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 36,
+   "goals_against": 27,
+   "goal_diff": 9,
+   "points": 45,
    "flag": null
   },
   {
    "position": 3,
-   "team": "West Bromwich Albion",
-   "played": 23,
+   "team": "Wolverhampton Wanderers",
+   "played": 24,
    "won": 12,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 4,
-   "goals_for": 34,
-   "goals_against": 20,
+   "goals_for": 40,
+   "goals_against": 26,
    "goal_diff": 14,
-   "points": 43,
+   "points": 44,
    "flag": null
   },
   {
    "position": 4,
-   "team": "Stoke",
-   "played": 23,
-   "won": 13,
-   "drawn": 3,
-   "lost": 7,
-   "goals_for": 33,
-   "goals_against": 27,
-   "goal_diff": 6,
-   "points": 42,
+   "team": "West Bromwich Albion",
+   "played": 24,
+   "won": 12,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 34,
+   "goals_against": 26,
+   "goal_diff": 8,
+   "points": 43,
    "flag": null
   },
   {
    "position": 5,
    "team": "Birmingham",
-   "played": 23,
+   "played": 24,
    "won": 11,
    "drawn": 6,
-   "lost": 6,
-   "goals_for": 39,
-   "goals_against": 26,
-   "goal_diff": 13,
+   "lost": 7,
+   "goals_for": 42,
+   "goals_against": 30,
+   "goal_diff": 12,
    "points": 39,
    "flag": null
   },
   {
    "position": 6,
    "team": "Southampton",
-   "played": 23,
+   "played": 24,
    "won": 11,
    "drawn": 6,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 41,
-   "goals_against": 29,
-   "goal_diff": 12,
+   "goals_against": 32,
+   "goal_diff": 9,
    "points": 39,
    "flag": null
   },
   {
    "position": 7,
-   "team": "Swansea",
-   "played": 23,
+   "team": "West Ham United",
+   "played": 24,
    "won": 10,
-   "drawn": 6,
-   "lost": 7,
-   "goals_for": 37,
-   "goals_against": 30,
-   "goal_diff": 7,
-   "points": 36,
+   "drawn": 8,
+   "lost": 6,
+   "goals_for": 48,
+   "goals_against": 29,
+   "goal_diff": 19,
+   "points": 38,
    "flag": null
   },
   {
    "position": 8,
-   "team": "West Ham United",
-   "played": 23,
-   "won": 9,
-   "drawn": 8,
-   "lost": 6,
-   "goals_for": 45,
-   "goals_against": 29,
-   "goal_diff": 16,
-   "points": 35,
+   "team": "Swansea",
+   "played": 24,
+   "won": 10,
+   "drawn": 7,
+   "lost": 7,
+   "goals_for": 39,
+   "goals_against": 32,
+   "goal_diff": 7,
+   "points": 37,
    "flag": null
   },
   {
    "position": 9,
-   "team": "Sheffield United",
-   "played": 23,
-   "won": 9,
-   "drawn": 8,
-   "lost": 6,
-   "goals_for": 34,
-   "goals_against": 26,
-   "goal_diff": 8,
-   "points": 35,
+   "team": "Norwich",
+   "played": 24,
+   "won": 10,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 46,
+   "goals_against": 34,
+   "goal_diff": 12,
+   "points": 36,
    "flag": null
   },
   {
    "position": 10,
-   "team": "Wrexham",
-   "played": 23,
+   "team": "Sheffield United",
+   "played": 24,
    "won": 9,
-   "drawn": 8,
+   "drawn": 9,
    "lost": 6,
-   "goals_for": 28,
-   "goals_against": 25,
-   "goal_diff": 3,
-   "points": 35,
+   "goals_for": 36,
+   "goals_against": 28,
+   "goal_diff": 8,
+   "points": 36,
    "flag": null
   },
   {
    "position": 11,
-   "team": "Norwich",
-   "played": 23,
+   "team": "Wrexham",
+   "played": 24,
    "won": 9,
-   "drawn": 6,
-   "lost": 8,
-   "goals_for": 45,
-   "goals_against": 34,
-   "goal_diff": 11,
-   "points": 33,
+   "drawn": 8,
+   "lost": 7,
+   "goals_for": 28,
+   "goals_against": 26,
+   "goal_diff": 2,
+   "points": 35,
    "flag": null
   },
   {
    "position": 12,
    "team": "QPR",
-   "played": 23,
+   "played": 24,
    "won": 8,
-   "drawn": 9,
+   "drawn": 10,
    "lost": 6,
-   "goals_for": 32,
-   "goals_against": 27,
+   "goals_for": 34,
+   "goals_against": 29,
    "goal_diff": 5,
-   "points": 33,
+   "points": 34,
    "flag": null
   },
   {
    "position": 13,
    "team": "Bolton",
-   "played": 23,
+   "played": 24,
    "won": 10,
    "drawn": 3,
-   "lost": 10,
-   "goals_for": 36,
-   "goals_against": 41,
-   "goal_diff": -5,
+   "lost": 11,
+   "goals_for": 38,
+   "goals_against": 44,
+   "goal_diff": -6,
    "points": 33,
    "flag": null
   },
   {
    "position": 14,
-   "team": "Portsmouth",
-   "played": 23,
-   "won": 8,
-   "drawn": 6,
-   "lost": 9,
-   "goals_for": 27,
-   "goals_against": 28,
-   "goal_diff": -1,
-   "points": 30,
+   "team": "Blackburn",
+   "played": 24,
+   "won": 9,
+   "drawn": 5,
+   "lost": 10,
+   "goals_for": 32,
+   "goals_against": 36,
+   "goal_diff": -4,
+   "points": 32,
    "flag": null
   },
   {
    "position": 15,
-   "team": "Blackburn",
-   "played": 23,
+   "team": "Cardiff",
+   "played": 24,
    "won": 8,
-   "drawn": 5,
-   "lost": 10,
-   "goals_for": 31,
-   "goals_against": 36,
-   "goal_diff": -5,
-   "points": 29,
+   "drawn": 7,
+   "lost": 9,
+   "goals_for": 44,
+   "goals_against": 45,
+   "goal_diff": -1,
+   "points": 31,
    "flag": null
   },
   {
    "position": 16,
-   "team": "Cardiff",
-   "played": 23,
-   "won": 7,
-   "drawn": 7,
-   "lost": 9,
-   "goals_for": 40,
-   "goals_against": 42,
-   "goal_diff": -2,
-   "points": 28,
+   "team": "Millwall",
+   "played": 24,
+   "won": 8,
+   "drawn": 6,
+   "lost": 10,
+   "goals_for": 35,
+   "goals_against": 38,
+   "goal_diff": -3,
+   "points": 30,
    "flag": null
   },
   {
    "position": 17,
-   "team": "Charlton",
-   "played": 23,
-   "won": 7,
-   "drawn": 7,
-   "lost": 9,
-   "goals_for": 24,
+   "team": "Portsmouth",
+   "played": 24,
+   "won": 8,
+   "drawn": 6,
+   "lost": 10,
+   "goals_for": 29,
    "goals_against": 32,
-   "goal_diff": -8,
-   "points": 28,
+   "goal_diff": -3,
+   "points": 30,
    "flag": null
   },
   {
    "position": 18,
-   "team": "Millwall",
-   "played": 23,
+   "team": "Charlton",
+   "played": 24,
    "won": 7,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 10,
-   "goals_for": 31,
-   "goals_against": 36,
-   "goal_diff": -5,
-   "points": 27,
+   "goals_for": 24,
+   "goals_against": 33,
+   "goal_diff": -9,
+   "points": 28,
    "flag": null
   },
   {
    "position": 19,
-   "team": "Lincoln",
-   "played": 23,
+   "team": "Watford",
+   "played": 24,
    "won": 5,
    "drawn": 7,
-   "lost": 11,
-   "goals_for": 22,
-   "goals_against": 37,
-   "goal_diff": -15,
+   "lost": 12,
+   "goals_for": 26,
+   "goals_against": 42,
+   "goal_diff": -16,
    "points": 22,
    "flag": null
   },
   {
    "position": 20,
-   "team": "Watford",
-   "played": 23,
+   "team": "Lincoln",
+   "played": 24,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 12,
-   "goals_for": 26,
-   "goals_against": 42,
+   "goals_for": 22,
+   "goals_against": 38,
    "goal_diff": -16,
-   "points": 21,
+   "points": 22,
    "flag": null
   },
   {
    "position": 21,
    "team": "Derby",
-   "played": 23,
+   "played": 24,
    "won": 4,
-   "drawn": 8,
+   "drawn": 9,
    "lost": 11,
-   "goals_for": 21,
-   "goals_against": 38,
+   "goals_for": 23,
+   "goals_against": 40,
    "goal_diff": -17,
-   "points": 20,
+   "points": 21,
    "flag": null
   },
   {
    "position": 22,
-   "team": "Bristol City",
-   "played": 23,
-   "won": 5,
-   "drawn": 5,
-   "lost": 13,
-   "goals_for": 21,
-   "goals_against": 42,
-   "goal_diff": -21,
+   "team": "Burnley",
+   "played": 24,
+   "won": 3,
+   "drawn": 11,
+   "lost": 10,
+   "goals_for": 32,
+   "goals_against": 45,
+   "goal_diff": -13,
    "points": 20,
    "flag": null
   },
   {
    "position": 23,
-   "team": "Burnley",
-   "played": 23,
-   "won": 2,
-   "drawn": 11,
-   "lost": 10,
-   "goals_for": 31,
+   "team": "Bristol City",
+   "played": 24,
+   "won": 5,
+   "drawn": 5,
+   "lost": 14,
+   "goals_for": 21,
    "goals_against": 45,
-   "goal_diff": -14,
-   "points": 17,
+   "goal_diff": -24,
+   "points": 20,
    "flag": null
   },
   {
    "position": 24,
    "team": "Preston",
-   "played": 23,
-   "won": 3,
+   "played": 24,
+   "won": 4,
    "drawn": 7,
    "lost": 13,
-   "goals_for": 23,
+   "goals_for": 29,
    "goals_against": 39,
-   "goal_diff": -16,
-   "points": 16,
+   "goal_diff": -10,
+   "points": 19,
    "flag": null
   }
  ],
  "form": [
   {
    "team": "Wolverhampton Wanderers",
-   "last5": "DLDWW"
+   "last5": "DDLDW"
   },
   {
    "team": "West Ham United",
-   "last5": "DWWLD"
+   "last5": "WDWWL"
   },
   {
    "team": "West Bromwich Albion",
-   "last5": "DWLDW"
+   "last5": "LDWLD"
   },
   {
    "team": "Sheffield United",
-   "last5": "WLWDD"
+   "last5": "DWLWD"
   },
   {
    "team": "Southampton",
-   "last5": "LWLDL"
+   "last5": "LLWLD"
   },
   {
    "team": "Burnley",
-   "last5": "LDLDD"
+   "last5": "WLDLD"
   },
   {
    "team": "Blackburn",
-   "last5": "LLLDL"
+   "last5": "WLLLD"
   },
   {
    "team": "Derby",
-   "last5": "DDWWD"
+   "last5": "DDDWW"
   },
   {
    "team": "Preston",
-   "last5": "DDLLD"
+   "last5": "WDDLL"
   },
   {
    "team": "Cardiff",
-   "last5": "LWWDW"
+   "last5": "WLWWD"
   },
   {
    "team": "Bristol City",
-   "last5": "DLLLL"
+   "last5": "LDLLL"
   },
   {
    "team": "Portsmouth",
-   "last5": "DLLWL"
+   "last5": "LDLLW"
   },
   {
    "team": "Middlesbrough",
-   "last5": "LWWWD"
-  },
-  {
-   "team": "Swansea",
-   "last5": "DDDLW"
-  },
-  {
-   "team": "Millwall",
-   "last5": "WDDDW"
-  },
-  {
-   "team": "Watford",
-   "last5": "DWLDL"
-  },
-  {
-   "team": "Norwich",
-   "last5": "DWDDD"
-  },
-  {
-   "team": "QPR",
-   "last5": "DLWLL"
-  },
-  {
-   "team": "Stoke",
-   "last5": "LDWLW"
-  },
-  {
-   "team": "Birmingham",
-   "last5": "WLWDL"
-  },
-  {
-   "team": "Charlton",
-   "last5": "WDDLW"
-  },
-  {
-   "team": "Wrexham",
-   "last5": "WWLWD"
-  },
-  {
-   "team": "Bolton",
    "last5": "WLWWW"
   },
   {
+   "team": "Swansea",
+   "last5": "DDDDL"
+  },
+  {
+   "team": "Millwall",
+   "last5": "WWDDD"
+  },
+  {
+   "team": "Watford",
+   "last5": "DDWLD"
+  },
+  {
+   "team": "Norwich",
+   "last5": "WDWDD"
+  },
+  {
+   "team": "QPR",
+   "last5": "DDLWL"
+  },
+  {
+   "team": "Stoke",
+   "last5": "WLDWL"
+  },
+  {
+   "team": "Birmingham",
+   "last5": "LWLWD"
+  },
+  {
+   "team": "Charlton",
+   "last5": "LWDDL"
+  },
+  {
+   "team": "Wrexham",
+   "last5": "LWWLW"
+  },
+  {
+   "team": "Bolton",
+   "last5": "LWLWW"
+  },
+  {
    "team": "Lincoln",
-   "last5": "DDDWL"
+   "last5": "LDDDW"
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T20:15:00.000Z",
+   "home": "Southampton",
+   "away": "West Ham United",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T19:45:00.000Z",
+   "home": "West Bromwich Albion",
+   "away": "Preston",
+   "home_goals": 0,
+   "away_goals": 6,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T18:00:00.000Z",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "home_goals": 0,
+   "away_goals": 1,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Derby",
+   "away": "Sheffield United",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "home_goals": 0,
+   "away_goals": 3,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "home_goals": 3,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Swansea",
+   "away": "QPR",
+   "home_goals": 2,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "home_goals": 4,
+   "away_goals": 2,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Watford",
+   "away": "Wolverhampton Wanderers",
+   "home_goals": 0,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Norwich",
+   "away": "Charlton",
+   "home_goals": 1,
+   "away_goals": 0,
+   "status": "finished"
+  },
+  {
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T12:00:00.000Z",
+   "home": "Birmingham",
+   "away": "Cardiff",
+   "home_goals": 3,
+   "away_goals": 4,
+   "status": "finished"
+  },
   {
    "date": "2026-12-26",
    "kickoff_utc": "2026-12-26T15:00:00.000Z",
@@ -581,114 +689,6 @@
    "away": "Preston",
    "home_goals": 1,
    "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Millwall",
-   "away": "Charlton",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Watford",
-   "away": "Bolton",
-   "home_goals": 3,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Norwich",
-   "away": "Wolverhampton Wanderers",
-   "home_goals": 3,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Birmingham",
-   "away": "West Ham United",
-   "home_goals": 0,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-19",
-   "kickoff_utc": "2026-12-19T12:00:00.000Z",
-   "home": "Wrexham",
-   "away": "QPR",
-   "home_goals": 2,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T20:00:00.000Z",
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-13",
-   "kickoff_utc": "2026-12-13T14:00:00.000Z",
-   "home": "Lincoln",
-   "away": "Norwich",
-   "home_goals": 2,
-   "away_goals": 2,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "home": "Charlton",
-   "away": "Swansea",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:30:00.000Z",
-   "home": "Preston",
-   "away": "Middlesbrough",
-   "home_goals": 1,
-   "away_goals": 3,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Wolverhampton Wanderers",
-   "away": "Millwall",
-   "home_goals": 1,
-   "away_goals": 1,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "West Ham United",
-   "away": "Bristol City",
-   "home_goals": 2,
-   "away_goals": 0,
-   "status": "finished"
-  },
-  {
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "home": "Sheffield United",
-   "away": "Burnley",
-   "home_goals": 3,
-   "away_goals": 0,
    "status": "finished"
   }
  ],
