@@ -7,7 +7,7 @@
   "level": 2
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:18.024Z",
+ "updated": "2026-12-31T23:23:37.655Z",
  "standings": [
   {
    "position": 1,
@@ -454,5 +454,51 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Queens Park",
+   "away": "Ayr",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Raith Rvs",
+   "away": "Arbroath",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Morton",
+   "away": "Livingston",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Inverness C",
+   "away": "Dunfermline",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Stenhousemuir",
+   "away": "Partick",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

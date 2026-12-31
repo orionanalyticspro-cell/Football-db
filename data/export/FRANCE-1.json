@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:13.178Z",
+ "updated": "2026-12-31T23:23:33.737Z",
  "standings": [
   {
    "position": 1,
@@ -590,5 +590,87 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T16:00:00.000Z",
+   "home": "Brest",
+   "away": "Marseille",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T20:00:00.000Z",
+   "home": "Monaco",
+   "away": "Nice",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T20:00:00.000Z",
+   "home": "Toulouse",
+   "away": "Angers",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T20:00:00.000Z",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T20:00:00.000Z",
+   "home": "Troyes",
+   "away": "Rennes",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T14:00:00.000Z",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T16:15:00.000Z",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T16:15:00.000Z",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T19:45:00.000Z",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

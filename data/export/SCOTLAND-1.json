@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:17.753Z",
+ "updated": "2026-12-31T23:23:37.439Z",
  "standings": [
   {
    "position": 1,
@@ -488,5 +488,60 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T12:30:00.000Z",
+   "home": "Dundee",
+   "away": "Dundee United",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Hearts",
+   "away": "Kilmarnock",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Motherwell",
+   "away": "St Johnstone",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T12:00:00.000Z",
+   "home": "Rangers",
+   "away": "Celtic",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-03",
+   "kickoff_utc": "2027-01-03T14:30:00.000Z",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }

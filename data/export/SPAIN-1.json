@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:18.821Z",
+ "updated": "2026-12-31T23:23:38.306Z",
  "standings": [
   {
    "position": 1,
@@ -626,6 +626,42 @@
  ],
  "upcoming": [
   {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T13:00:00.000Z",
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:15:00.000Z",
+   "home": "Levante",
+   "away": "Valencia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T17:30:00.000Z",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T20:00:00.000Z",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
    "date": "2027-01-03",
    "kickoff_utc": "2027-01-03T11:00:00.000Z",
    "home": "Celta Vigo",
@@ -711,6 +747,15 @@
    "kickoff_utc": "2027-01-03T11:00:00.000Z",
    "home": "Malaga",
    "away": "Elche",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-04",
+   "kickoff_utc": "2027-01-04T20:00:00.000Z",
+   "home": "Betis",
+   "away": "Alavés",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
@@ -846,51 +891,6 @@
    "kickoff_utc": "2027-01-17T11:00:00.000Z",
    "home": "Betis",
    "away": "La Coruna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-17",
-   "kickoff_utc": "2027-01-17T11:00:00.000Z",
-   "home": "Barcelona",
-   "away": "Elche",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-17",
-   "kickoff_utc": "2027-01-17T11:00:00.000Z",
-   "home": "Villarreal",
-   "away": "Alavés",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-17",
-   "kickoff_utc": "2027-01-17T11:00:00.000Z",
-   "home": "Levante",
-   "away": "Espanyol",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-17",
-   "kickoff_utc": "2027-01-17T11:00:00.000Z",
-   "home": "Santander",
-   "away": "Osasuna",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-17",
-   "kickoff_utc": "2027-01-17T11:00:00.000Z",
-   "home": "Malaga",
-   "away": "Real Madrid",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

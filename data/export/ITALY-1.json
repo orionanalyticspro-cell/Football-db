@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:14.801Z",
+ "updated": "2026-12-31T23:23:35.037Z",
  "standings": [
   {
    "position": 1,
@@ -626,6 +626,51 @@
  ],
  "upcoming": [
   {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T11:30:00.000Z",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T14:00:00.000Z",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T14:00:00.000Z",
+   "home": "Torino",
+   "away": "Venezia",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T17:00:00.000Z",
+   "home": "Roma",
+   "away": "Frosinone",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T19:45:00.000Z",
+   "home": "Monza",
+   "away": "Milan",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
    "date": "2027-01-03",
    "kickoff_utc": "2027-01-03T11:00:00.000Z",
    "home": "Inter",
@@ -846,51 +891,6 @@
    "kickoff_utc": "2027-01-10T11:00:00.000Z",
    "home": "Torino",
    "away": "Atalanta",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-10",
-   "kickoff_utc": "2027-01-10T11:00:00.000Z",
-   "home": "Bologna",
-   "away": "Genoa",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-10",
-   "kickoff_utc": "2027-01-10T11:00:00.000Z",
-   "home": "Udinese",
-   "away": "Napoli",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-10",
-   "kickoff_utc": "2027-01-10T11:00:00.000Z",
-   "home": "Cagliari",
-   "away": "Sassuolo",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-10",
-   "kickoff_utc": "2027-01-10T11:00:00.000Z",
-   "home": "Roma",
-   "away": "Milan",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2027-01-10",
-   "kickoff_utc": "2027-01-10T11:00:00.000Z",
-   "home": "Como",
-   "away": "Lazio",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"

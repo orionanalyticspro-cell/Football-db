@@ -7,7 +7,7 @@
   "level": 5
  },
  "season": "2026/2027",
- "updated": "2026-12-31T14:15:12.645Z",
+ "updated": "2026-12-31T23:23:33.303Z",
  "standings": [
   {
    "position": 1,
@@ -692,5 +692,114 @@
    "status": "finished"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T13:00:00.000Z",
+   "home": "Wealdstone",
+   "away": "Aldershot",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Carlisle",
+   "away": "Solihull",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Forest Green",
+   "away": "Barrow",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Altrincham",
+   "away": "Yeovil",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Woking",
+   "away": "Scunthorpe",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Boston Utd",
+   "away": "Eastleigh",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Fylde",
+   "away": "Boreham Wood",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Halifax",
+   "away": "Southend",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Tamworth",
+   "away": "Gateshead",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Sutton",
+   "away": "Harrogate",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Worthing",
+   "away": "Kidderminster",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_utc": "2027-01-02T15:00:00.000Z",
+   "home": "Hornchurch",
+   "away": "Hartlepool",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  }
+ ]
 }
