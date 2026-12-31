@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-30T23:30:33.253Z",
+ "updated": "2026-12-31T05:54:14.333Z",
  "standings": [
   {
    "position": 1,
@@ -591,24 +591,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T18:45:00.000Z",
-   "home": "Casa Pia",
-   "away": "Famalicao",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T20:45:00.000Z",
-   "home": "Benfica",
-   "away": "Sporting CP",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
   {
    "date": "2026-12-30",
    "kickoff_utc": "2026-12-30T20:15:00.000Z",

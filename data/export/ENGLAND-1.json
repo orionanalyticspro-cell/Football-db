@@ -7,7 +7,7 @@
   "level": 1
  },
  "season": "2026/2027",
- "updated": "2026-12-30T23:30:29.521Z",
+ "updated": "2026-12-31T05:54:09.864Z",
  "standings": [
   {
    "position": 1,
@@ -626,33 +626,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T12:00:00.000Z",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton & Hove Albion",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T19:30:00.000Z",
-   "home": "Hull",
-   "away": "Leeds United",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T20:15:00.000Z",
-   "home": "Everton",
-   "away": "Manchester City",
-   "home_goals": null,
-   "away_goals": null,
-   "status": "scheduled"
-  },
-  {
    "date": "2026-12-30",
    "kickoff_utc": "2026-12-30T12:00:00.000Z",
    "home": "Manchester United",
@@ -891,6 +864,33 @@
    "kickoff_utc": "2027-01-07T20:00:00.000Z",
    "home": "Manchester United",
    "away": "Newcastle United",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T12:00:00.000Z",
+   "home": "Manchester City",
+   "away": "Nottingham Forest",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T12:00:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "Leeds United",
+   "home_goals": null,
+   "away_goals": null,
+   "status": "scheduled"
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_utc": "2027-01-16T12:00:00.000Z",
+   "home": "Newcastle United",
+   "away": "Fulham",
    "home_goals": null,
    "away_goals": null,
    "status": "scheduled"
